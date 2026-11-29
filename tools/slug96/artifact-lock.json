@@ -1,0 +1,491 @@
+{
+  "production_receipt": "97779078655a21e0580569bd278c5e9a2319071550959ace4621a041b7dc5301",
+  "production_manifest": "133df6b049acfc4959341d22b256e1a389096acdd7aeaaf3b63a0eab4e9324e3",
+  "production_tar": "18c68df148c6e4f9c51c9b035c5cebaa83d8cb5f8e9deb38122ddee61f26e253",
+  "rollback_fallbacks": [
+    {
+      "old_path": "de/news/apple-services-outage-icloud-apple-pay-2026/index.html",
+      "new_path": "de/news/apple-ausfall-icloud-apple-pay-2026/index.html",
+      "sha256": "97b586c427c269869604580a246460162b4c15e2bad3ca2a327ed03fa91f40fa"
+    },
+    {
+      "old_path": "hr/news/apple-services-outage-icloud-apple-pay-2026/index.html",
+      "new_path": "hr/news/apple-prekid-icloud-apple-pay-2026/index.html",
+      "sha256": "eb646fbcd4ab5f782f608613fc5829a711bfee829dbdb11369ea6b316133362d"
+    },
+    {
+      "old_path": "de/news/gold-silver-oil-selloff-fed-2026-11-18/index.html",
+      "new_path": "de/news/gold-silber-oel-ausverkauf-fed-2026/index.html",
+      "sha256": "fb1f0d22c9b755b78a4b7a3716aab5fbb836c81506481d0b96b06f709d91de4d"
+    },
+    {
+      "old_path": "hr/news/gold-silver-oil-selloff-fed-2026-11-18/index.html",
+      "new_path": "hr/news/zlato-srebro-nafta-rasprodaja-fed-2026/index.html",
+      "sha256": "fc266fba7a31b04e77d8b0e8a25926598eba85faf21ed11c740b20bbe5af2d2f"
+    },
+    {
+      "old_path": "de/news/market-focus-fed-bitcoin-healthcare-gold-2026-11-18/index.html",
+      "new_path": "de/news/marktfokus-fed-bitcoin-gesundheitssektor-gold-2026/index.html",
+      "sha256": "c47e4ff6e40dbc400f8b180c07fa43f9d69227b4c3bd1b8c843854a025fcb5c2"
+    },
+    {
+      "old_path": "hr/news/market-focus-fed-bitcoin-healthcare-gold-2026-11-18/index.html",
+      "new_path": "hr/news/trzisni-fokus-fed-bitcoin-zdravstvo-zlato-2026/index.html",
+      "sha256": "fccca6ed264dbffd5e129c09bf5321b48cf9c9271b40116de07598686adb9063"
+    },
+    {
+      "old_path": "de/news/robinhood-insider-hyperliquid-secret-trades/index.html",
+      "new_path": "de/news/robinhood-insiderhandel-hyperliquid/index.html",
+      "sha256": "4454a35c34e3984f101e570ad7db08a4f788795205d3f290f322856a42702b2b"
+    },
+    {
+      "old_path": "hr/news/robinhood-insider-hyperliquid-secret-trades/index.html",
+      "new_path": "hr/news/robinhood-insajdersko-trgovanje-hyperliquid/index.html",
+      "sha256": "e842b4255b23d6799efada7d6aa93ad905f0e713c85e00fb8ae6770347f961ad"
+    },
+    {
+      "old_path": "de/news/anthropic-record-81-billion-ipo-2026/index.html",
+      "new_path": "de/news/anthropic-boersengang-rekord-81-milliarden-2026/index.html",
+      "sha256": "d877097b1c1ae2b368b4d5d5e57ab9459b3d0b382b1f4ed4a9effaf92b791733"
+    },
+    {
+      "old_path": "hr/news/anthropic-record-81-billion-ipo-2026/index.html",
+      "new_path": "hr/news/anthropic-rekordna-burzovna-ponuda-81-milijarda-2026/index.html",
+      "sha256": "a52cfb03ca28f1fb81e2fc36d31efbc26a92617eabac33c3455679a6fa9736de"
+    },
+    {
+      "old_path": "de/news/asian-chip-selloff-taiwan-investors-cut-risk-2026/index.html",
+      "new_path": "de/news/asiatische-chipaktien-ausverkauf-taiwan-2026/index.html",
+      "sha256": "4ec512b0c7cb3a4532c080b0d9dd9675977e0635f857f8a1fa79e729cd526d22"
+    },
+    {
+      "old_path": "hr/news/asian-chip-selloff-taiwan-investors-cut-risk-2026/index.html",
+      "new_path": "hr/news/azijske-dionice-cipova-rasprodaja-tajvan-2026/index.html",
+      "sha256": "e9242cbd406ddba685e843df7d246d9eec47e66ef723c09a25002b24b3fdfd9b"
+    },
+    {
+      "old_path": "de/news/binance-hackers-move-248-million-stolen-eth-2026/index.html",
+      "new_path": "de/news/binance-hacker-verschieben-gestohlene-ether-248-millionen-2026/index.html",
+      "sha256": "0dcdd119c21a2e807b4af63c5c5b14d2c87b7759e5a8645de024407b5c49c209"
+    },
+    {
+      "old_path": "hr/news/binance-hackers-move-248-million-stolen-eth-2026/index.html",
+      "new_path": "hr/news/binance-hakeri-premjestili-ukradeni-eth-248-milijuna-2026/index.html",
+      "sha256": "4a66afffb38d4925e14488cd1431d02725bad6d75345eba6fa2bda0869ba6861"
+    },
+    {
+      "old_path": "de/news/nvidia-record-revenue-ai-surge-2026/index.html",
+      "new_path": "de/news/nvidia-rekordumsatz-ki-nachfrage-2026/index.html",
+      "sha256": "9b4632067a1f2deb9f656777ada29d94a19c419aba48a27b665447626d0e03b2"
+    },
+    {
+      "old_path": "hr/news/nvidia-record-revenue-ai-surge-2026/index.html",
+      "new_path": "hr/news/nvidia-rekordni-prihodi-ai-potraznja-2026/index.html",
+      "sha256": "1e632bbb8100364a1e195b00a6232a801fbb33c633ac90742dfb690db1e4782d"
+    },
+    {
+      "old_path": "de/news/bitcoin-below-59000-wall-street-under-pressure-2026/index.html",
+      "new_path": "de/news/bitcoin-unter-59000-dollar-wall-street-unter-druck-2026/index.html",
+      "sha256": "d95cf718c63da6be8190cb27c26b9e4c0fc5a2078e05de4707890eb16609f8a5"
+    },
+    {
+      "old_path": "hr/news/bitcoin-below-59000-wall-street-under-pressure-2026/index.html",
+      "new_path": "hr/news/bitcoin-ispod-59000-dolara-wall-street-pod-pritiskom-2026/index.html",
+      "sha256": "d00fc13075f97a99547016b5235108cb7e3d316f74acbba5f9e5280f85428668"
+    },
+    {
+      "old_path": "de/news/nvidia-sec-accounting-investigation-2026/index.html",
+      "new_path": "de/news/nvidia-sec-untersuchung-rechnungslegung-2026/index.html",
+      "sha256": "8488a3053eb27c6198945f1ac4c18fc83c93fd52efd0681c016c8680e8d9fd6a"
+    },
+    {
+      "old_path": "hr/news/nvidia-sec-accounting-investigation-2026/index.html",
+      "new_path": "hr/news/nvidia-istraga-sec-racunovodstvo-2026/index.html",
+      "sha256": "7dfccce246b4f185b79710a75466feee98cbddbd1f69545541b51e902815fbbd"
+    },
+    {
+      "old_path": "de/news/european-tech-stocks-asml-stmicroelectronics-down-2026/index.html",
+      "new_path": "de/news/europaeische-tech-aktien-asml-stmicroelectronics-kurssturz-2026/index.html",
+      "sha256": "996fbeb09f6452759ac96b21fcf528e4309de7d7dd1f52d8ce0d3675354b4077"
+    },
+    {
+      "old_path": "hr/news/european-tech-stocks-asml-stmicroelectronics-down-2026/index.html",
+      "new_path": "hr/news/pad-europskih-tehnoloskih-dionica-asml-stmicroelectronics-2026/index.html",
+      "sha256": "b8fc868f77808320fad39bcc855b83de02ab3fa1b9e0dbb5e8b00e79c88e4d61"
+    },
+    {
+      "old_path": "de/news/microsoft-fixes-new-outlook-attachment-issues-2026/index.html",
+      "new_path": "de/news/microsoft-behebt-anhangfehler-im-neuen-outlook-2026/index.html",
+      "sha256": "3a1f0edcd2ef8871eee3bd95230557cf2dac873cc788a92fd7a408fb56403149"
+    },
+    {
+      "old_path": "hr/news/microsoft-fixes-new-outlook-attachment-issues-2026/index.html",
+      "new_path": "hr/news/microsoft-rijesio-problem-privitaka-u-novom-outlooku-2026/index.html",
+      "sha256": "52331335a417347a36acb41c66391b15fabb5adbb81dbeaa1a6ac4ae591af42e"
+    },
+    {
+      "old_path": "de/news/us-tightens-ai-chip-controls-europe-between-us-china-2026/index.html",
+      "new_path": "de/news/usa-verschaerfen-ki-chipkontrollen-europa-china-2026/index.html",
+      "sha256": "09f5b5d10684cea2acd129f184e34e3b4ec8f0d2bef18ea36d2008f9fe14a34b"
+    },
+    {
+      "old_path": "hr/news/us-tightens-ai-chip-controls-europe-between-us-china-2026/index.html",
+      "new_path": "hr/news/sad-poostrava-kontrolu-ai-cipova-europa-kina-2026/index.html",
+      "sha256": "844b97bfe26c487dcd0c4ecf93a3f14bd6e0dcff017833bc090b4bb72bc43359"
+    },
+    {
+      "old_path": "de/news/kraken-bitcoin-flash-crash-17000-cad-trades-2026/index.html",
+      "new_path": "de/news/kraken-bitcoin-kurssturz-auf-17000-kanadische-dollar-2026/index.html",
+      "sha256": "b07e09b77a997725c7dc1af8cda6f2b2f4aadee20697c65e82b6aa92fb65df21"
+    },
+    {
+      "old_path": "hr/news/kraken-bitcoin-flash-crash-17000-cad-trades-2026/index.html",
+      "new_path": "hr/news/kraken-nagli-pad-bitcoina-na-17000-kanadskih-dolara-2026/index.html",
+      "sha256": "1c537d5a7b80702a88d1016032e88c0774c714bb669853e96e28cfe137b6bb84"
+    },
+    {
+      "old_path": "de/news/ai-agents-hong-kong-kya-agentic-commerce-2026/index.html",
+      "new_path": "de/news/ki-agenten-zahlungen-hongkong-kya-2026/index.html",
+      "sha256": "2dcf4edc0463b2dd8ff391fb2f97d7aa1ef323aab73313c3ad1a11ffe4bff5e3"
+    },
+    {
+      "old_path": "hr/news/ai-agents-hong-kong-kya-agentic-commerce-2026/index.html",
+      "new_path": "hr/news/ai-agenti-placanja-hong-kong-kya-2026/index.html",
+      "sha256": "855fe6d2247c405f90f54308107ff9f22b820fd78d36eb8186a276e94b5514a1"
+    },
+    {
+      "old_path": "de/news/chainflip-validator-crypto-vault-heist-12-million-2026/index.html",
+      "new_path": "de/news/chainflip-validator-diebstahl-12-millionen-aus-kryptotresor-2026/index.html",
+      "sha256": "6da1fe05c14222e70ee352dd3a440bb31cbc55c212e3a262c44e3fe5092f371b"
+    },
+    {
+      "old_path": "hr/news/chainflip-validator-crypto-vault-heist-12-million-2026/index.html",
+      "new_path": "hr/news/chainflip-validator-kradja-12-milijuna-iz-kriptotrezora-2026/index.html",
+      "sha256": "2f19bc3387b2a37621b170694195170c2c6b090408c70c5299a56fb3b60695fc"
+    },
+    {
+      "old_path": "de/news/middle-east-oil-exports-drop-33-percent-2026/index.html",
+      "new_path": "de/news/oelausfuhren-nahost-rueckgang-33-prozent-2026/index.html",
+      "sha256": "57d7a79854a8c48f3114b47fc2b0f581060bb2ceb93a5d0f743245a7fa4dc055"
+    },
+    {
+      "old_path": "hr/news/middle-east-oil-exports-drop-33-percent-2026/index.html",
+      "new_path": "hr/news/izvoz-nafte-bliski-istok-pad-33-posto-2026/index.html",
+      "sha256": "85f6dede1ecec5409095d9240ac6c570bcc9e2a4e9850c061cbbdbc2ac1d2d47"
+    },
+    {
+      "old_path": "de/news/hyperliquid-hylpreliquid-fake-verified-account-2026/index.html",
+      "new_path": "de/news/hyperliquid-hylpreliquid-gefaelschtes-verifiziertes-konto-2026/index.html",
+      "sha256": "b687d5d165314f51d646c8f46dab4aa5abb967045f5c903d4f4d5dcc33464ea9"
+    },
+    {
+      "old_path": "hr/news/hyperliquid-hylpreliquid-fake-verified-account-2026/index.html",
+      "new_path": "hr/news/hyperliquid-hylpreliquid-lazni-verificirani-racun-2026/index.html",
+      "sha256": "77e797361c34c549b350a4d6b93d609298891c139147b844409a8839cba6a88b"
+    },
+    {
+      "old_path": "de/news/hyperliquid-hype-down-abraxas-capital-exit-2026/index.html",
+      "new_path": "de/news/hyperliquid-hype-kursrueckgang-abraxas-capital-ausstieg-2026/index.html",
+      "sha256": "d713790a02216d8e35f08fd078cf79032bad58f3c53b36a5b908478f0778def9"
+    },
+    {
+      "old_path": "hr/news/hyperliquid-hype-down-abraxas-capital-exit-2026/index.html",
+      "new_path": "hr/news/hyperliquid-pad-hype-abraxas-capital-izlazak-2026/index.html",
+      "sha256": "8b30c618c21274aa4814667c19a0e548a43c44714edc3a8f6f8d5d4b304bb159"
+    },
+    {
+      "old_path": "de/news/norway-oil-conocophillips-var-energi-acquisition-2026/index.html",
+      "new_path": "de/news/norwegisches-oel-conocophillips-verkauf-var-energi-2026/index.html",
+      "sha256": "6be08626f815356ad9504f01ae4d1a83c33d40ec867ad83991bf128ed6181ad4"
+    },
+    {
+      "old_path": "hr/news/norway-oil-conocophillips-var-energi-acquisition-2026/index.html",
+      "new_path": "hr/news/norveska-nafta-conocophillips-prodaja-var-energi-2026/index.html",
+      "sha256": "932f35fe6970a21d182f36ad0fa63a61dc265d0d598c64df5993d1f3e9a33f19"
+    },
+    {
+      "old_path": "de/news/sandisk-stock-split-memory-chip-selloff-2026/index.html",
+      "new_path": "de/news/sandisk-aktiensplit-kursrueckgang-speicherchips-2026/index.html",
+      "sha256": "3f8d8a309cf64a0fcc20118eea8eb76d289c3d9a104a1e381c690e463c5ecc6d"
+    },
+    {
+      "old_path": "hr/news/sandisk-stock-split-memory-chip-selloff-2026/index.html",
+      "new_path": "hr/news/sandisk-podjela-dionica-pad-cijene-memorijskih-cipova-2026/index.html",
+      "sha256": "a2376c4a21ad2c5c4da6c96d79f6b01a7a4def10bf0dec53fa7c1e6c45e6ced0"
+    },
+    {
+      "old_path": "de/news/windows-11-screen-recording-privacy-permissions-2026/index.html",
+      "new_path": "de/news/windows-11-bildschirmaufzeichnung-datenschutz-berechtigungen-2026/index.html",
+      "sha256": "3857d7e0486c3331ab9ca0f3f17c0970b354fd6225d59fe69c43d279ad07c6a0"
+    },
+    {
+      "old_path": "hr/news/windows-11-screen-recording-privacy-permissions-2026/index.html",
+      "new_path": "hr/news/windows-11-snimanje-zaslona-privatnost-dozvole-2026/index.html",
+      "sha256": "7903fa1b60d1059f5e1e63df4f8108ae59af23a46b63ec9606e7d4d6c9fe96a3"
+    },
+    {
+      "old_path": "de/news/apple-account-locked-decision-final-whatsapp-ios-update-2026/index.html",
+      "new_path": "de/news/apple-konto-gesperrt-endgueltige-entscheidung-whatsapp-ios-2026/index.html",
+      "sha256": "b7a790f0641e4f68b97ed3474acb06c09cb5032eb96c9926c416caea7772a193"
+    },
+    {
+      "old_path": "hr/news/apple-account-locked-decision-final-whatsapp-ios-update-2026/index.html",
+      "new_path": "hr/news/apple-racun-zakljucan-konacna-odluka-whatsapp-ios-2026/index.html",
+      "sha256": "dc3929f27f900dde5e6ee2e5e912c7ea20c7abd00df47b3ec0659631dd3e22c7"
+    },
+    {
+      "old_path": "de/news/google-ai-data-centers-finland-deforestation-environmental-cost-2026/index.html",
+      "new_path": "de/news/google-ki-rechenzentren-waldrodung-finnland-2026/index.html",
+      "sha256": "29d23dc1bf2aa202a95d52c723337b439f53b1c858dc1979975e3e9b831b838f"
+    },
+    {
+      "old_path": "hr/news/google-ai-data-centers-finland-deforestation-environmental-cost-2026/index.html",
+      "new_path": "hr/news/google-ai-podatkovni-centri-sjeca-suma-finska-2026/index.html",
+      "sha256": "ff509b3d6d93269f09be9a5e1b16c09a558489ba4093108a921d6d1924a9829a"
+    },
+    {
+      "old_path": "de/news/norway-oil-production-equinor-outages-supply-risks-2026/index.html",
+      "new_path": "de/news/norwegen-oelfoerderung-equinor-ausfaelle-versorgung-risiken-2026/index.html",
+      "sha256": "fed22d8ee041f0e56bc83fa5bddc384a923c7ac3bc235cf0c5b9ed619070dfd7"
+    },
+    {
+      "old_path": "hr/news/norway-oil-production-equinor-outages-supply-risks-2026/index.html",
+      "new_path": "hr/news/norveska-proizvodnja-nafte-equinor-zastoji-rizici-opskrbe-2026/index.html",
+      "sha256": "5a321d5151e2ddc9cff97bf844004667e278c542232e9363c482e3c2106d9410"
+    },
+    {
+      "old_path": "hr/news/ordi-first-brc-20-token-on-bitcoin-gains-historical-value-status/index.html",
+      "new_path": "hr/news/ordi-prvi-brc-20-token-na-bitcoinu-povijesna-vrijednost/index.html",
+      "sha256": "73c907764a1704948802999da949659c0061081dc9878400e43731bece86d1da"
+    },
+    {
+      "old_path": "hr/news/defi-development-corp-grows-solana-treasury-above-400m/index.html",
+      "new_path": "hr/news/defi-development-corp-solana-trezor-iznad-400-milijuna-dolara/index.html",
+      "sha256": "101a29c4881de352f35716845ba52ed98b444c95ec613736c3a310d896070601"
+    },
+    {
+      "old_path": "hr/news/just-buy-a-bitcoin-etf-btc-treasury-model-faces-reality-check/index.html",
+      "new_path": "hr/news/bitcoin-etf-model-btc-trezora-na-kusnji/index.html",
+      "sha256": "f47be689973b1728fd08324517945c00c00fd0e54d76c75deb87796368441efb"
+    },
+    {
+      "old_path": "hr/news/some-crypto-goers-dont-seem-to-fancy-stripes-new-blockchain/index.html",
+      "new_path": "hr/news/kripto-zajednica-skepticna-prema-stripeovu-blockchainu/index.html",
+      "sha256": "803f11840ed08c56c1251dce45c601058c25a9ea9bc3b5ec45c8278c30084733"
+    },
+    {
+      "old_path": "hr/news/jupiter-jupusd-launch/index.html",
+      "new_path": "hr/news/jupiter-lansira-jupusd-stablecoin-na-solani/index.html",
+      "sha256": "5eeb6be6e2e06a17f693a44e34b488dcb848cf5a4be7008e9a5257d151c8ed51"
+    },
+    {
+      "old_path": "hr/news/north-dakota-coin/index.html",
+      "new_path": "hr/news/banka-sjeverne-dakote-lansira-roughrider-coin/index.html",
+      "sha256": "c21a83a904a08886a10fa7d6174d0ff5155fde0e28bf8fdb41638eb4a27b000f"
+    },
+    {
+      "old_path": "hr/news/openai-nick-turley-chatgpt-operating-system/index.html",
+      "new_path": "hr/news/openai-nick-turley-chatgpt-operativni-sustav/index.html",
+      "sha256": "c78bca731073ae4c7296352f13a8c1c9f355cb9a2c9d333e2d682420cf89bf3e"
+    },
+    {
+      "old_path": "hr/news/price-predictions-108-btc-eth-bnb-xrp-sol-doge-ada-hype-link-sui/index.html",
+      "new_path": "hr/news/prognoze-cijena-8-listopada-btc-eth-bnb-xrp-sol-doge-ada-hype-link-sui/index.html",
+      "sha256": "3a32d3c10684860fa90d58b1e56a198b822509a6506e827ee5854d5ed1927636"
+    },
+    {
+      "old_path": "hr/news/square-btc-main-street/index.html",
+      "new_path": "hr/news/square-uvodi-bitcoin-placanja-za-mala-poduzeca-u-sad-u/index.html",
+      "sha256": "d2330a70844f811b0d4287ea06bc465b3bcc01b8b7d74e616003c838e2d0b4eb"
+    },
+    {
+      "old_path": "hr/news/monero-privacy-fluorine-fermi/index.html",
+      "new_path": "hr/news/monero-fluorine-fermi-zastita-od-spijunskih-cvorova/index.html",
+      "sha256": "de47afb029608d395e7ae11d3de1038e8e7dccdfb414e03bbbf2dabf7b52c21f"
+    },
+    {
+      "old_path": "hr/news/china-renaissance-600-mil-usd-bnb-trezor-yzi-labs/index.html",
+      "new_path": "hr/news/china-renaissance-bnb-trezor-600-milijuna-dolara-yzi-labs/index.html",
+      "sha256": "73f1212b173de244fdba9d0fdf55b0b5c54ee45907ef1c3e5ad4021860d7c5ef"
+    },
+    {
+      "old_path": "hr/news/us-bank-pwc-stablecoin-stellar-xlm-test/index.html",
+      "new_path": "hr/news/us-bank-i-pwc-testiraju-stablecoin-na-stellaru-xlm/index.html",
+      "sha256": "0e8dd7ee887e53f9eac8fc866ec5ccd820b1944d6bca8046c20a448338698ac5"
+    },
+    {
+      "old_path": "hr/news/bitcoin-up-down-85000-89000/index.html",
+      "new_path": "hr/news/bitcoin-izmedu-85000-i-89000-dolara/index.html",
+      "sha256": "6e1d3fe3e344f658da50b486777703bc4423d2da12f34510904f12caf073d72d"
+    },
+    {
+      "old_path": "hr/news/tinder-ai-swipe-fatigue-burnout-chemistry/index.html",
+      "new_path": "hr/news/tinder-ai-chemistry-protiv-zamora-od-listanja-profila/index.html",
+      "sha256": "278860c36f232e34ad2e43d0ca8b8b50e4cc317d8a9ff180c463c1a7c3862e3a"
+    },
+    {
+      "old_path": "hr/news/trump-coin-t1-phone-mobile-mvno-ecosystem/index.html",
+      "new_path": "hr/news/trump-coin-i-zlatni-t1-phone-mobilni-ekosustav-mvno/index.html",
+      "sha256": "3bf611140443893e165f5f06fb7b4b7e5ddafbae305366e0aaa6492e8e524123"
+    },
+    {
+      "old_path": "hr/news/anthropic-ipo-2026-ai-boom-openai-spacex-stripe/index.html",
+      "new_path": "hr/news/anthropic-ipo-2026-claude-i-rast-ai-sektora/index.html",
+      "sha256": "79e7fdbdb195a2ce3c085a9e53c4dd945606633969c32d6699598d9e4efb5bc5"
+    },
+    {
+      "old_path": "hr/news/market-focus-04-06-2026-bitcoin-ether-dow-broadcom/index.html",
+      "new_path": "hr/news/trzisni-fokus-04-06-2026-bitcoin-ether-dow-nasdaq-broadcom/index.html",
+      "sha256": "b3235f1977b71990fc12ffa36011bafb294dfedd9035485f155cd832fb7f01c9"
+    },
+    {
+      "old_path": "hr/news/bitcoin-80000-coinbase-premium-etf-fed-warsh/index.html",
+      "new_path": "hr/news/bitcoin-oko-80000-dolara-coinbase-premija-etf-fed-warsh/index.html",
+      "sha256": "f70bba754d043767fb3b930d2f9e72b9253bbfe6e09394cff21f17847795a266"
+    },
+    {
+      "old_path": "hr/news/tesla-roadster-flying-car-musk-demonstration-ai-memes-2026/index.html",
+      "new_path": "hr/news/tesla-roadster-muskova-demonstracija-i-ai-memovi-2026/index.html",
+      "sha256": "36b4405996a3fbcb8583099bcda63474ed5a4407f6ca076498c91b19bdc4511d"
+    },
+    {
+      "old_path": "hr/news/google-alphabet-stock-decline-ai-spending-2026/index.html",
+      "new_path": "hr/news/google-alphabet-pad-dionica-uz-rast-i-ulaganja-u-ai-2026/index.html",
+      "sha256": "4e38ec2c8b86180f35a6933ca09842f81a68ba242d02a9aca876051c5f7fc36f"
+    },
+    {
+      "old_path": "de/news/world-liberty-burns-47m-tokens-in-bid-to-pump-price-as-slide-continues-metaadvisor/index.html",
+      "new_path": "de/news/world-liberty-verbrennt-47-millionen-token-kurs-faellt/index.html",
+      "sha256": "6f6e51448d8ef81c4be4e87f72fc25e0678b2193a4621643c6ebd98cae54384c"
+    },
+    {
+      "old_path": "de/news/defi-development-corp-grows-solana-treasury-above-400m/index.html",
+      "new_path": "de/news/defi-development-corp-solana-bestaende-ueber-400-millionen-dollar/index.html",
+      "sha256": "679fc5690709d1468723b27852f085f98c1d792ed8e66d2e6fb726cb51c98614"
+    },
+    {
+      "old_path": "de/news/just-buy-a-bitcoin-etf-btc-treasury-model-faces-reality-check/index.html",
+      "new_path": "de/news/bitcoin-etf-btc-treasury-modell-auf-dem-pruefstand/index.html",
+      "sha256": "03c4ddbb9c1db3882e9ad6854e50308ae96fcb9021ca703bec2828dcba3a67b8"
+    },
+    {
+      "old_path": "de/news/some-crypto-goers-dont-seem-to-fancy-stripes-new-blockchain/index.html",
+      "new_path": "de/news/krypto-szene-skeptisch-gegenueber-stripes-blockchain/index.html",
+      "sha256": "51e490d2da66ce06f5d2f01cd1d1c0252f721122e834e87ee01f3dda5dbcfc21"
+    },
+    {
+      "old_path": "de/news/jupiter-jupusd-launch/index.html",
+      "new_path": "de/news/jupiter-startet-jupusd-stablecoin-auf-solana/index.html",
+      "sha256": "2002f7b558caf5bd2b1be8e13e9f49dda37072a1048967655e3648b180c788c2"
+    },
+    {
+      "old_path": "de/news/north-dakota-coin/index.html",
+      "new_path": "de/news/staatsbank-von-north-dakota-startet-roughrider-coin/index.html",
+      "sha256": "f80722ad2b2d411738491f2aae32eee40437efbc3ad5751c96f502bae471e9b0"
+    },
+    {
+      "old_path": "de/news/openai-nick-turley-chatgpt-operating-system/index.html",
+      "new_path": "de/news/openai-nick-turley-chatgpt-betriebssystem-mit-apps/index.html",
+      "sha256": "bbed9da5d02dae6a7e988d1a37697ca796be06151a49605363d5e20ea62b1e30"
+    },
+    {
+      "old_path": "de/news/price-predictions-108-btc-eth-bnb-xrp-sol-doge-ada-hype-link-sui/index.html",
+      "new_path": "de/news/kursprognosen-8-oktober-btc-eth-bnb-xrp-sol-doge-ada-hype-link-sui/index.html",
+      "sha256": "570b9801e327652c1322b9aa261f89e4e19cc76b0e66be39dce224115f347c33"
+    },
+    {
+      "old_path": "de/news/square-btc-main-street/index.html",
+      "new_path": "de/news/square-bringt-bitcoin-zahlungen-zu-kleinen-us-unternehmen/index.html",
+      "sha256": "b139699200d3a265831efc7eee04aa2a7f840506cb04f2057e653ab03d81803f"
+    },
+    {
+      "old_path": "de/news/monero-privacy-fluorine-fermi/index.html",
+      "new_path": "de/news/monero-fluorine-fermi-schutz-vor-spionageknoten/index.html",
+      "sha256": "04fe614d42e2b330ddaf00288770802040a354f2b31b9fb02efe71d834ef9a55"
+    },
+    {
+      "old_path": "de/news/og-whale-3600btc-short-hyperliquid/index.html",
+      "new_path": "de/news/bitcoin-wal-og-3600-btc-short-auf-hyperliquid-vor-marktcrash/index.html",
+      "sha256": "796ce10ed3247f337cf067b61e5abf81f703383fad15e79f1b8df33770dd1a0e"
+    },
+    {
+      "old_path": "de/news/china-renaissance-600-mil-usd-bnb-trezor-yzi-labs/index.html",
+      "new_path": "de/news/china-renaissance-bnb-reserve-600-millionen-dollar-yzi-labs/index.html",
+      "sha256": "fc44d855e28201b68d73bd8abf2b4787a4596cafb2b9d9ed1a6ee4b21c17fe02"
+    },
+    {
+      "old_path": "de/news/bitcoin-whale-long-1957-eth/index.html",
+      "new_path": "de/news/bitcoin-wal-ethereum-longposition-195-7-millionen-dollar/index.html",
+      "sha256": "3f4f7a4fec20950129e0b50d57c23200bd4452b3aba79d16d0e1aa71d6476c2b"
+    },
+    {
+      "old_path": "de/news/ethereum-glamsterdam-upgrade-mev-fairness/index.html",
+      "new_path": "de/news/ethereum-glamsterdam-upgrade-fuer-faireren-mev/index.html",
+      "sha256": "945f2774d46498eb3167f765a445303e07f597d6ddb7924ee8992d58bcd23f81"
+    },
+    {
+      "old_path": "de/news/altcoins-comeback-2026-eth-bnb-xrp-sol-doge/index.html",
+      "new_path": "de/news/altcoins-2026-rueckkehr-eth-bnb-xrp-sol-doge/index.html",
+      "sha256": "10a0f858ddab0eff81fafd6d067c2c5c28beeb62b982c3918e8f11fd201d6d63"
+    },
+    {
+      "old_path": "de/news/trump-media-djt-crypto-com-cro-token-distribution/index.html",
+      "new_path": "de/news/trump-media-djt-crypto-com-cro-token-ausschuettung/index.html",
+      "sha256": "0923e81bc7ea70e0fd0fe3dfa824008fdb8721df18253bb06829e548120cd922"
+    },
+    {
+      "old_path": "de/news/bitcoin-whales-sharks-fish-accumulation-institutional-capital/index.html",
+      "new_path": "de/news/bitcoin-wale-haie-fische-stockten-bestaende-auf/index.html",
+      "sha256": "fe70eca3f7928cf96085e54ba192377b250ac81d8d44209637360285c635901f"
+    },
+    {
+      "old_path": "de/news/oleary-musk-idiot-ryanair-ticket-promo/index.html",
+      "new_path": "de/news/oleary-nennt-musk-idioten-ryanair-startet-ticketaktion/index.html",
+      "sha256": "24067c12c6580a4a32d73a1f0d13721aa7e2578b96a7e1af083b98cbe744314e"
+    },
+    {
+      "old_path": "de/news/robotaxis-waymo-san-francisco-airport-sfo/index.html",
+      "new_path": "de/news/waymo-robotaxis-zum-flughafen-san-francisco-sfo/index.html",
+      "sha256": "44347b19ce36be3212b7a8d78445efad2d64c1497df63509f8bb1438445834a0"
+    },
+    {
+      "old_path": "de/news/moonpay-ai-agent-wallet-agent-economy-blockchain/index.html",
+      "new_path": "de/news/moonpay-startet-wallet-fuer-ki-agenten-auf-der-blockchain/index.html",
+      "sha256": "342bf047021ed0ce59c78ef24b8073d79224c06195a3508e5210aa4ac902e6f1"
+    },
+    {
+      "old_path": "de/news/layerzero-kelpdao-290m-hack-lazarus/index.html",
+      "new_path": "de/news/layerzero-kelpdao-hack-290-millionen-dollar-lazarus-verdacht/index.html",
+      "sha256": "bf5f59a33791a3b7f7c25f5fa2dbef9f4039c4e2ca15a5edc2e0c4851f96a99d"
+    },
+    {
+      "old_path": "de/news/bitcoin-hard-fork-ecash-august-paul-sztorc-satoshi-wallets/index.html",
+      "new_path": "de/news/paul-sztorc-bitcoin-hard-fork-ecash-im-august-satoshi-wallets/index.html",
+      "sha256": "a8804c65396cc1abc18259cbc90561cbb15d7d3cbde659b153499887b8017fa7"
+    },
+    {
+      "old_path": "de/news/anthropic-ipo-2026-ai-boom-openai-spacex-stripe/index.html",
+      "new_path": "de/news/anthropic-boersengang-2026-claude-und-ki-boom/index.html",
+      "sha256": "9446f45c032ba66f1ca5b6fe92918f83ddba33e6c02eb9e230657054deccf226"
+    },
+    {
+      "old_path": "de/news/market-focus-04-06-2026-bitcoin-ether-dow-broadcom/index.html",
+      "new_path": "de/news/marktfokus-04-06-2026-bitcoin-ether-dow-nasdaq-broadcom/index.html",
+      "sha256": "b5e91677fc91b5ee40e4aee97e0af120949839e38217e83260bf4804adfddcdb"
+    },
+    {
+      "old_path": "de/news/xstocks-spacex-ipo-bybit-binance-wallet-bitget-kraken-refunds-coinbase-perps/index.html",
+      "new_path": "de/news/xstocks-spacex-boersengang-erstattungen-bybit-binance-bitget-kraken/index.html",
+      "sha256": "5f8ff531bd2f2b8326192f7f8003cf123f8780b174b0774e057a52bf3d9ff9f1"
+    },
+    {
+      "old_path": "de/news/bitcoin-80000-coinbase-premium-etf-fed-warsh/index.html",
+      "new_path": "de/news/bitcoin-bei-80000-dollar-coinbase-kursaufschlag-etf-fed-warsh/index.html",
+      "sha256": "58fe0150882081f982843c7384b4602098c3f3af13053fb4e3c165bb3f28699d"
+    }
+  ],
+  "source_trees": {
+    "baseline": "b5a9f26e003e3dc413476ede34523e6b83c29f9781b1e3c31a1552664a381319",
+    "synchronized": "86dc76beb4f84b249265cc6a8e02f165fc596e31f4cbd9ee6f90318aef7bbf15"
+  }
+}

@@ -1,0 +1,72 @@
+name: MetaAdvisor slug migration (temporary)
+on:
+  workflow_dispatch:
+    inputs:
+      phase:
+        description: Approved package to publish
+        type: choice
+        options: [transition, rollback]
+        required: true
+
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    if: github.repository == 'Web99-web/metaadvisor.eu' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify current main and production ancestry
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(gh api repos/Web99-web/metaadvisor.eu/git/ref/heads/main --jq .object.sha)" = "$GITHUB_SHA"
+          git merge-base --is-ancestor 30fceec100a23b308f62c269f116e0591c047326 HEAD
+      - if: inputs.phase == 'transition'
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 46268473052
+          name: metaadvisor-linux-QA-build-NOT-DEPLOYED-4ce68c438db5ef77519e97c7f3707431d4ec99c5
+          path: ${{ runner.temp }}/slug96-input
+      - if: inputs.phase == 'rollback'
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 46144962205
+          name: editorial-verified-30fceec100a23b308f62c269f116e0591c047326
+          path: ${{ runner.temp }}/slug96-input
+      - name: Verify and materialize Pages files
+        env:
+          PHASE: ${{ inputs.phase }}
+        run: python3 -B tools/slug96/package.py "$PHASE" "$RUNNER_TEMP/slug96-input" --check-main --output "$RUNNER_TEMP/slug96-pages"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/slug96-pages
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: prepare
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - name: Check main again
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: test "$(gh api repos/Web99-web/metaadvisor.eu/git/ref/heads/main --jq .object.sha)" = "$GITHUB_SHA"
+      - id: pages
+        uses: actions/deploy-pages@v4

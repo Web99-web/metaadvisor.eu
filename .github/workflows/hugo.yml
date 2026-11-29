@@ -2,6 +2,11 @@ name: Deploy Hugo site to Pages
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - '.github/workflows/hugo.yml'
+      - '.github/workflows/slug96-pages.yml'
+      - 'tools/slug96/artifact-lock.json'
+      - 'tools/slug96/package.py'
   workflow_dispatch:
     inputs:
       mode:
