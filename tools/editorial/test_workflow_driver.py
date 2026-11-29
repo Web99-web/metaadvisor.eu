@@ -3,6 +3,7 @@ from pathlib import Path
 import hashlib,json,os,shutil,subprocess,sys,tempfile,unittest
 from unittest.mock import patch
 import workflow_driver as d
+from localization_guard import review_digest
 G='C:/Users/User/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd/git.exe'
 if Path(G).exists():os.environ['PATH']=str(Path(G).parent)+os.pathsep+os.environ['PATH']
 BASE=Path(os.environ.get('RUNNER_TEMP',str(Path(__file__).resolve().parent/'test-temp'))).resolve();BASE.mkdir(parents=True,exist_ok=True)
@@ -14,7 +15,12 @@ class DriverTests(unittest.TestCase):
   for name,value in {'config.toml':'baseURL="https://metaadvisor.eu/"\n','migration/release-approvals.json':'{}','content/news/old.md':'old'}.items():
    p=self.root/name;p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(value.encode())
   self.commit();self.base=d.git(self.root,'rev-parse','HEAD').decode().strip()
-  new=self.root/'content/news/2026/11/01/new.md';new.parent.mkdir(parents=True);new.write_bytes(b'---\nslug: "new"\ndate: "2026-11-01T07:00:00Z"\n---\nnew');self.commit()
+  for lang,prefix,title,slug in [('en','','New report','new-report'),('hr','hr/','Novo izvjesce','novo-izvjesce'),('de','de/','Neuer Bericht','neuer-bericht')]:
+   meta={'title':title,'slug':slug,'translationKey':'fixture-report','date':'2026-11-01T07:00:00Z'}
+   meta['localization_review_sha256']=review_digest(lang,meta)
+   new=self.root/f'content/{prefix}news/2026/11/01/{slug}.md'
+   new.parent.mkdir(parents=True);new.write_text('---\n'+''.join(f'{k}: {json.dumps(v)}\n' for k,v in meta.items())+'---\nArticle',encoding='utf-8')
+  self.commit()
  def tearDown(self):
   self.assertTrue(self.temp.resolve().is_relative_to(BASE))
   def remove_readonly(fn,path,error):

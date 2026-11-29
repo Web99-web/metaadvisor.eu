@@ -1,0 +1,758 @@
+[
+  {
+    "source": "https://metaadvisor.eu/de/news/apple-services-outage-icloud-apple-pay-2026/",
+    "target": "https://metaadvisor.eu/de/news/apple-ausfall-icloud-apple-pay-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/apple-services-outage-icloud-apple-pay-2026/",
+    "target": "https://metaadvisor.eu/hr/news/apple-prekid-icloud-apple-pay-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/gold-silver-oil-selloff-fed-2026-11-18/",
+    "target": "https://metaadvisor.eu/de/news/gold-silber-oel-ausverkauf-fed-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/gold-silver-oil-selloff-fed-2026-11-18/",
+    "target": "https://metaadvisor.eu/hr/news/zlato-srebro-nafta-rasprodaja-fed-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/market-focus-fed-bitcoin-healthcare-gold-2026-11-18/",
+    "target": "https://metaadvisor.eu/de/news/marktfokus-fed-bitcoin-gesundheitssektor-gold-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/market-focus-fed-bitcoin-healthcare-gold-2026-11-18/",
+    "target": "https://metaadvisor.eu/hr/news/trzisni-fokus-fed-bitcoin-zdravstvo-zlato-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/robinhood-insider-hyperliquid-secret-trades/",
+    "target": "https://metaadvisor.eu/de/news/robinhood-insiderhandel-hyperliquid/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/robinhood-insider-hyperliquid-secret-trades/",
+    "target": "https://metaadvisor.eu/hr/news/robinhood-insajdersko-trgovanje-hyperliquid/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/anthropic-record-81-billion-ipo-2026/",
+    "target": "https://metaadvisor.eu/de/news/anthropic-boersengang-rekord-81-milliarden-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/anthropic-record-81-billion-ipo-2026/",
+    "target": "https://metaadvisor.eu/hr/news/anthropic-rekordna-burzovna-ponuda-81-milijarda-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/asian-chip-selloff-taiwan-investors-cut-risk-2026/",
+    "target": "https://metaadvisor.eu/de/news/asiatische-chipaktien-ausverkauf-taiwan-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/asian-chip-selloff-taiwan-investors-cut-risk-2026/",
+    "target": "https://metaadvisor.eu/hr/news/azijske-dionice-cipova-rasprodaja-tajvan-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/binance-hackers-move-248-million-stolen-eth-2026/",
+    "target": "https://metaadvisor.eu/de/news/binance-hacker-verschieben-gestohlene-ether-248-millionen-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/binance-hackers-move-248-million-stolen-eth-2026/",
+    "target": "https://metaadvisor.eu/hr/news/binance-hakeri-premjestili-ukradeni-eth-248-milijuna-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/nvidia-record-revenue-ai-surge-2026/",
+    "target": "https://metaadvisor.eu/de/news/nvidia-rekordumsatz-ki-nachfrage-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/nvidia-record-revenue-ai-surge-2026/",
+    "target": "https://metaadvisor.eu/hr/news/nvidia-rekordni-prihodi-ai-potraznja-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/bitcoin-below-59000-wall-street-under-pressure-2026/",
+    "target": "https://metaadvisor.eu/de/news/bitcoin-unter-59000-dollar-wall-street-unter-druck-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/bitcoin-below-59000-wall-street-under-pressure-2026/",
+    "target": "https://metaadvisor.eu/hr/news/bitcoin-ispod-59000-dolara-wall-street-pod-pritiskom-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/nvidia-sec-accounting-investigation-2026/",
+    "target": "https://metaadvisor.eu/de/news/nvidia-sec-untersuchung-rechnungslegung-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/nvidia-sec-accounting-investigation-2026/",
+    "target": "https://metaadvisor.eu/hr/news/nvidia-istraga-sec-racunovodstvo-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/european-tech-stocks-asml-stmicroelectronics-down-2026/",
+    "target": "https://metaadvisor.eu/de/news/europaeische-tech-aktien-asml-stmicroelectronics-kurssturz-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/european-tech-stocks-asml-stmicroelectronics-down-2026/",
+    "target": "https://metaadvisor.eu/hr/news/pad-europskih-tehnoloskih-dionica-asml-stmicroelectronics-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/microsoft-fixes-new-outlook-attachment-issues-2026/",
+    "target": "https://metaadvisor.eu/de/news/microsoft-behebt-anhangfehler-im-neuen-outlook-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/microsoft-fixes-new-outlook-attachment-issues-2026/",
+    "target": "https://metaadvisor.eu/hr/news/microsoft-rijesio-problem-privitaka-u-novom-outlooku-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/us-tightens-ai-chip-controls-europe-between-us-china-2026/",
+    "target": "https://metaadvisor.eu/de/news/usa-verschaerfen-ki-chipkontrollen-europa-china-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/us-tightens-ai-chip-controls-europe-between-us-china-2026/",
+    "target": "https://metaadvisor.eu/hr/news/sad-poostrava-kontrolu-ai-cipova-europa-kina-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/kraken-bitcoin-flash-crash-17000-cad-trades-2026/",
+    "target": "https://metaadvisor.eu/de/news/kraken-bitcoin-kurssturz-auf-17000-kanadische-dollar-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/kraken-bitcoin-flash-crash-17000-cad-trades-2026/",
+    "target": "https://metaadvisor.eu/hr/news/kraken-nagli-pad-bitcoina-na-17000-kanadskih-dolara-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/ai-agents-hong-kong-kya-agentic-commerce-2026/",
+    "target": "https://metaadvisor.eu/de/news/ki-agenten-zahlungen-hongkong-kya-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/ai-agents-hong-kong-kya-agentic-commerce-2026/",
+    "target": "https://metaadvisor.eu/hr/news/ai-agenti-placanja-hong-kong-kya-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/chainflip-validator-crypto-vault-heist-12-million-2026/",
+    "target": "https://metaadvisor.eu/de/news/chainflip-validator-diebstahl-12-millionen-aus-kryptotresor-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/chainflip-validator-crypto-vault-heist-12-million-2026/",
+    "target": "https://metaadvisor.eu/hr/news/chainflip-validator-kradja-12-milijuna-iz-kriptotrezora-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/middle-east-oil-exports-drop-33-percent-2026/",
+    "target": "https://metaadvisor.eu/de/news/oelausfuhren-nahost-rueckgang-33-prozent-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/middle-east-oil-exports-drop-33-percent-2026/",
+    "target": "https://metaadvisor.eu/hr/news/izvoz-nafte-bliski-istok-pad-33-posto-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/hyperliquid-hylpreliquid-fake-verified-account-2026/",
+    "target": "https://metaadvisor.eu/de/news/hyperliquid-hylpreliquid-gefaelschtes-verifiziertes-konto-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/hyperliquid-hylpreliquid-fake-verified-account-2026/",
+    "target": "https://metaadvisor.eu/hr/news/hyperliquid-hylpreliquid-lazni-verificirani-racun-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/hyperliquid-hype-down-abraxas-capital-exit-2026/",
+    "target": "https://metaadvisor.eu/de/news/hyperliquid-hype-kursrueckgang-abraxas-capital-ausstieg-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/hyperliquid-hype-down-abraxas-capital-exit-2026/",
+    "target": "https://metaadvisor.eu/hr/news/hyperliquid-pad-hype-abraxas-capital-izlazak-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/norway-oil-conocophillips-var-energi-acquisition-2026/",
+    "target": "https://metaadvisor.eu/de/news/norwegisches-oel-conocophillips-verkauf-var-energi-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/norway-oil-conocophillips-var-energi-acquisition-2026/",
+    "target": "https://metaadvisor.eu/hr/news/norveska-nafta-conocophillips-prodaja-var-energi-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/sandisk-stock-split-memory-chip-selloff-2026/",
+    "target": "https://metaadvisor.eu/de/news/sandisk-aktiensplit-kursrueckgang-speicherchips-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/sandisk-stock-split-memory-chip-selloff-2026/",
+    "target": "https://metaadvisor.eu/hr/news/sandisk-podjela-dionica-pad-cijene-memorijskih-cipova-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/windows-11-screen-recording-privacy-permissions-2026/",
+    "target": "https://metaadvisor.eu/de/news/windows-11-bildschirmaufzeichnung-datenschutz-berechtigungen-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/windows-11-screen-recording-privacy-permissions-2026/",
+    "target": "https://metaadvisor.eu/hr/news/windows-11-snimanje-zaslona-privatnost-dozvole-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/apple-account-locked-decision-final-whatsapp-ios-update-2026/",
+    "target": "https://metaadvisor.eu/de/news/apple-konto-gesperrt-endgueltige-entscheidung-whatsapp-ios-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/apple-account-locked-decision-final-whatsapp-ios-update-2026/",
+    "target": "https://metaadvisor.eu/hr/news/apple-racun-zakljucan-konacna-odluka-whatsapp-ios-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/google-ai-data-centers-finland-deforestation-environmental-cost-2026/",
+    "target": "https://metaadvisor.eu/de/news/google-ki-rechenzentren-waldrodung-finnland-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/google-ai-data-centers-finland-deforestation-environmental-cost-2026/",
+    "target": "https://metaadvisor.eu/hr/news/google-ai-podatkovni-centri-sjeca-suma-finska-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/norway-oil-production-equinor-outages-supply-risks-2026/",
+    "target": "https://metaadvisor.eu/de/news/norwegen-oelfoerderung-equinor-ausfaelle-versorgung-risiken-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/norway-oil-production-equinor-outages-supply-risks-2026/",
+    "target": "https://metaadvisor.eu/hr/news/norveska-proizvodnja-nafte-equinor-zastoji-rizici-opskrbe-2026/",
+    "status": 301
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/ordi-first-brc-20-token-on-bitcoin-gains-historical-value-status/",
+    "target": "https://metaadvisor.eu/hr/news/ordi-prvi-brc-20-token-na-bitcoinu-povijesna-vrijednost/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/hr/news/2025-09-03-ordi-first-brc20-token-on-bitcoin-gains-historical-value-status.md",
+      "new_path": "content/hr/news/2025/09/03/ordi-prvi-brc-20-token-na-bitcoinu-povijesna-vrijednost.md",
+      "translation_key": "c41a9bc8dfb28a3f6c5b1a5b6b4d2a11",
+      "legacy_source": "https://metaadvisor.eu/hr/news/2025-09-03-ordi-first-brc20-token-on-bitcoin-gains-historical-value-status/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/defi-development-corp-grows-solana-treasury-above-400m/",
+    "target": "https://metaadvisor.eu/hr/news/defi-development-corp-solana-trezor-iznad-400-milijuna-dolara/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/hr/news/2025-09-05-defi-development-corp-grows-solana-treasury-above-400m.md",
+      "new_path": "content/hr/news/2025/09/05/defi-development-corp-solana-trezor-iznad-400-milijuna-dolara.md",
+      "translation_key": "886eb61c42ba38bc632475a43efb3af1",
+      "legacy_source": "https://metaadvisor.eu/hr/news/2025-09-05-defi-development-corp-grows-solana-treasury-above-400m/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/just-buy-a-bitcoin-etf-btc-treasury-model-faces-reality-check/",
+    "target": "https://metaadvisor.eu/hr/news/bitcoin-etf-model-btc-trezora-na-kusnji/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/hr/news/2025-09-05-just-buy-a-bitcoin-etf-btc-treasury-model-faces-reality-check.md",
+      "new_path": "content/hr/news/2025/09/05/bitcoin-etf-model-btc-trezora-na-kusnji.md",
+      "translation_key": "93c6e7e0fa04ffa3fbbfc0528e292b01",
+      "legacy_source": "https://metaadvisor.eu/hr/news/2025-09-05-just-buy-a-bitcoin-etf-btc-treasury-model-faces-reality-check/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/some-crypto-goers-dont-seem-to-fancy-stripes-new-blockchain/",
+    "target": "https://metaadvisor.eu/hr/news/kripto-zajednica-skepticna-prema-stripeovu-blockchainu/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/hr/news/2025-09-05-some-crypto-goers-dont-seem-to-fancy-stripes-new-blockchain.md",
+      "new_path": "content/hr/news/2025/09/05/kripto-zajednica-skepticna-prema-stripeovu-blockchainu.md",
+      "translation_key": "3a4a3a80e4780afb5cd90dcea92fbff9",
+      "legacy_source": "https://metaadvisor.eu/hr/news/2025-09-05-some-crypto-goers-dont-seem-to-fancy-stripes-new-blockchain/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/jupiter-jupusd-launch/",
+    "target": "https://metaadvisor.eu/hr/news/jupiter-lansira-jupusd-stablecoin-na-solani/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/hr/news/2025/10/09/jupiter-jupusd-launch.md",
+      "new_path": "content/hr/news/2025/10/08/jupiter-lansira-jupusd-stablecoin-na-solani.md",
+      "translation_key": "a82e61f7d9c04a0e9f4a9818d2c9jupusd",
+      "legacy_source": "https://metaadvisor.eu/hr/news/2025/10/09/jupiter-jupusd-launch/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/north-dakota-coin/",
+    "target": "https://metaadvisor.eu/hr/news/banka-sjeverne-dakote-lansira-roughrider-coin/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/hr/news/2025/10/08/north-dakota-coin.md",
+      "new_path": "content/hr/news/2025/10/08/banka-sjeverne-dakote-lansira-roughrider-coin.md",
+      "translation_key": "b58705a4c72c28b4180d98cf0111e6b5",
+      "legacy_source": "https://metaadvisor.eu/hr/news/2025/10/08/north-dakota-coin/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/openai-nick-turley-chatgpt-operating-system/",
+    "target": "https://metaadvisor.eu/hr/news/openai-nick-turley-chatgpt-operativni-sustav/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/hr/news/2025/10/08/openai-nick-turley-chatgpt-operating-system.md",
+      "new_path": "content/hr/news/2025/10/08/openai-nick-turley-chatgpt-operativni-sustav.md",
+      "translation_key": "05303246cb7ff92125de15c3f0548872",
+      "legacy_source": "https://metaadvisor.eu/hr/news/2025/10/08/openai-nick-turley-chatgpt-operating-system/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/price-predictions-108-btc-eth-bnb-xrp-sol-doge-ada-hype-link-sui/",
+    "target": "https://metaadvisor.eu/hr/news/prognoze-cijena-8-listopada-btc-eth-bnb-xrp-sol-doge-ada-hype-link-sui/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/hr/news/2025/10/08/price-predictions-108-btc-eth-bnb-xrp-sol-doge-ada-hype-link-sui.md",
+      "new_path": "content/hr/news/2025/10/08/prognoze-cijena-8-listopada-btc-eth-bnb-xrp-sol-doge-ada-hype-link-sui.md",
+      "translation_key": "903050f891064463eb108607e450c93b",
+      "legacy_source": "https://metaadvisor.eu/hr/news/2025/10/08/price-predictions-108-btc-eth-bnb-xrp-sol-doge-ada-hype-link-sui/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/square-btc-main-street/",
+    "target": "https://metaadvisor.eu/hr/news/square-uvodi-bitcoin-placanja-za-mala-poduzeca-u-sad-u/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/hr/news/2025/10/08/square-btc-main-street.md",
+      "new_path": "content/hr/news/2025/10/08/square-uvodi-bitcoin-placanja-za-mala-poduzeca-u-sad-u.md",
+      "translation_key": "34f95d770c2cefb615c9c0009587cc4c",
+      "legacy_source": "https://metaadvisor.eu/hr/news/2025/10/08/square-btc-main-street/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/monero-privacy-fluorine-fermi/",
+    "target": "https://metaadvisor.eu/hr/news/monero-fluorine-fermi-zastita-od-spijunskih-cvorova/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/hr/news/2025/10/10/monero-privacy-fluorine-fermi.md",
+      "new_path": "content/hr/news/2025/10/10/monero-fluorine-fermi-zastita-od-spijunskih-cvorova.md",
+      "translation_key": "8dd1553cf54afb3c2470edc01ed65e7a",
+      "legacy_source": "https://metaadvisor.eu/hr/news/2025/10/10/monero-privacy-fluorine-fermi/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/china-renaissance-600-mil-usd-bnb-trezor-yzi-labs/",
+    "target": "https://metaadvisor.eu/hr/news/china-renaissance-bnb-trezor-600-milijuna-dolara-yzi-labs/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/hr/news/2025/10/13/china-renaissance-600-mil-usd-bnb-trezor-yzi-labs.md",
+      "new_path": "content/hr/news/2025/10/13/china-renaissance-bnb-trezor-600-milijuna-dolara-yzi-labs.md",
+      "translation_key": "eed4cd599725f076b465b3b486e00f86",
+      "legacy_source": "https://metaadvisor.eu/hr/news/2025/10/13/china-renaissance-600-mil-usd-bnb-trezor-yzi-labs/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/us-bank-pwc-stablecoin-stellar-xlm-test/",
+    "target": "https://metaadvisor.eu/hr/news/us-bank-i-pwc-testiraju-stablecoin-na-stellaru-xlm/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/hr/news/2025/12/07/us-bank-pwc-stablecoin-stellar-xlm-test.md",
+      "new_path": "content/hr/news/2025/12/07/us-bank-i-pwc-testiraju-stablecoin-na-stellaru-xlm.md",
+      "translation_key": "us_bank_pwc_stablecoin_stellar_xlm_07122025",
+      "legacy_source": "https://metaadvisor.eu/hr/news/2025/12/07/us-bank-pwc-stablecoin-stellar-xlm-test/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/bitcoin-up-down-85000-89000/",
+    "target": "https://metaadvisor.eu/hr/news/bitcoin-izmedu-85000-i-89000-dolara/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/hr/news/2025/12/19/bitcoin-up-down-85000-89000.md",
+      "new_path": "content/hr/news/2025/12/19/bitcoin-izmedu-85000-i-89000-dolara.md",
+      "translation_key": "btc_range_85000_89000_19122025",
+      "legacy_source": "https://metaadvisor.eu/hr/news/2025/12/19/bitcoin-up-down-85000-89000/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/tinder-ai-swipe-fatigue-burnout-chemistry/",
+    "target": "https://metaadvisor.eu/hr/news/tinder-ai-chemistry-protiv-zamora-od-listanja-profila/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/hr/news/2026/02/05/tinder-ai-swipe-fatigue-burnout-chemistry.md",
+      "new_path": "content/hr/news/2026/02/05/tinder-ai-chemistry-protiv-zamora-od-listanja-profila.md",
+      "translation_key": "bebee28a72a90f8b0e794232f4e5d83c--2026-02-05",
+      "legacy_source": "https://metaadvisor.eu/hr/news/2026/02/05/tinder-ai-swipe-fatigue-burnout-chemistry/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/trump-coin-t1-phone-mobile-mvno-ecosystem/",
+    "target": "https://metaadvisor.eu/hr/news/trump-coin-i-zlatni-t1-phone-mobilni-ekosustav-mvno/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/hr/news/2026/05/14/trump-coin-t1-phone-mobile-mvno-ecosystem.md",
+      "new_path": "content/hr/news/2026/05/14/trump-coin-i-zlatni-t1-phone-mobilni-ekosustav-mvno.md",
+      "translation_key": "7d1f4b29c84a5f0e3a91cb728de51f22",
+      "legacy_source": "https://metaadvisor.eu/hr/news/2026/05/14/trump-coin-t1-phone-mobile-mvno-ecosystem/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/anthropic-ipo-2026-ai-boom-openai-spacex-stripe/",
+    "target": "https://metaadvisor.eu/hr/news/anthropic-ipo-2026-claude-i-rast-ai-sektora/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/hr/news/2026/06/02/anthropic-ipo-2026-ai-boom-openai-spacex-stripe.md",
+      "new_path": "content/hr/news/2026/06/02/anthropic-ipo-2026-claude-i-rast-ai-sektora.md",
+      "translation_key": "388c0763bb7e3a71aeabb5cc0a0624ac",
+      "legacy_source": "https://metaadvisor.eu/hr/news/2026/06/02/anthropic-ipo-2026-ai-boom-openai-spacex-stripe/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/market-focus-04-06-2026-bitcoin-ether-dow-broadcom/",
+    "target": "https://metaadvisor.eu/hr/news/trzisni-fokus-04-06-2026-bitcoin-ether-dow-nasdaq-broadcom/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/hr/news/2026/06/04/market-focus-04-06-2026-bitcoin-ether-dow-broadcom.md",
+      "new_path": "content/hr/news/2026/06/04/trzisni-fokus-04-06-2026-bitcoin-ether-dow-nasdaq-broadcom.md",
+      "translation_key": "market-focus-2026-06-04-bitcoin-ether-dow-broadcom",
+      "legacy_source": "https://metaadvisor.eu/hr/news/2026/06/04/market-focus-04-06-2026-bitcoin-ether-dow-broadcom/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/bitcoin-80000-coinbase-premium-etf-fed-warsh/",
+    "target": "https://metaadvisor.eu/hr/news/bitcoin-oko-80000-dolara-coinbase-premija-etf-fed-warsh/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/hr/news/2026/08/28/bitcoin-80000-coinbase-premium-etf-fed-warsh.md",
+      "new_path": "content/hr/news/2026/08/28/bitcoin-oko-80000-dolara-coinbase-premija-etf-fed-warsh.md",
+      "translation_key": "bitcoin-80000-coinbase-premium-etf-fed-warsh-2026-08-28",
+      "legacy_source": "https://metaadvisor.eu/hr/news/2026/08/28/bitcoin-80000-coinbase-premium-etf-fed-warsh/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/tesla-roadster-flying-car-musk-demonstration-ai-memes-2026/",
+    "target": "https://metaadvisor.eu/hr/news/tesla-roadster-muskova-demonstracija-i-ai-memovi-2026/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/hr/news/2026/10/17/tesla-roadster-flying-car-musk-demonstration-ai-memes-2026.md",
+      "new_path": "content/hr/news/2026/10/17/tesla-roadster-muskova-demonstracija-i-ai-memovi-2026.md",
+      "translation_key": "tesla-roadster-flying-car-ai-memes-2026-10-17",
+      "legacy_source": "https://metaadvisor.eu/hr/news/2026/10/17/tesla-roadster-flying-car-musk-demonstration-ai-memes-2026/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/hr/news/google-alphabet-stock-decline-ai-spending-2026/",
+    "target": "https://metaadvisor.eu/hr/news/google-alphabet-pad-dionica-uz-rast-i-ulaganja-u-ai-2026/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/hr/news/2026/10/22/google-alphabet-stock-decline-ai-spending-2026.md",
+      "new_path": "content/hr/news/2026/10/22/google-alphabet-pad-dionica-uz-rast-i-ulaganja-u-ai-2026.md",
+      "translation_key": "google-alphabet-stock-decline-ai-spending-2026",
+      "legacy_source": "https://metaadvisor.eu/hr/news/2026/10/22/google-alphabet-stock-decline-ai-spending-2026/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/world-liberty-burns-47m-tokens-in-bid-to-pump-price-as-slide-continues-metaadvisor/",
+    "target": "https://metaadvisor.eu/de/news/world-liberty-verbrennt-47-millionen-token-kurs-faellt/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/de/news/2025-09-03-world-liberty-burns-47m-tokens-in-bid-to-pump-price-as-slide-continues.md",
+      "new_path": "content/de/news/2025/09/03/world-liberty-verbrennt-47-millionen-token-kurs-faellt.md",
+      "translation_key": "b78a5642d1b9c181c89a1874086fd84b",
+      "legacy_source": "https://metaadvisor.eu/de/news/2025-09-03-world-liberty-burns-47m-tokens-in-bid-to-pump-price-as-slide-continues/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/defi-development-corp-grows-solana-treasury-above-400m/",
+    "target": "https://metaadvisor.eu/de/news/defi-development-corp-solana-bestaende-ueber-400-millionen-dollar/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/de/news/2025-09-05-defi-development-corp-grows-solana-treasury-above-400m.md",
+      "new_path": "content/de/news/2025/09/05/defi-development-corp-solana-bestaende-ueber-400-millionen-dollar.md",
+      "translation_key": "886eb61c42ba38bc632475a43efb3af1",
+      "legacy_source": "https://metaadvisor.eu/de/news/2025-09-05-defi-development-corp-grows-solana-treasury-above-400m/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/just-buy-a-bitcoin-etf-btc-treasury-model-faces-reality-check/",
+    "target": "https://metaadvisor.eu/de/news/bitcoin-etf-btc-treasury-modell-auf-dem-pruefstand/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/de/news/2025-09-05-just-buy-a-bitcoin-etf-btc-treasury-model-faces-reality-check.md",
+      "new_path": "content/de/news/2025/09/05/bitcoin-etf-btc-treasury-modell-auf-dem-pruefstand.md",
+      "translation_key": "93c6e7e0fa04ffa3fbbfc0528e292b01",
+      "legacy_source": "https://metaadvisor.eu/de/news/2025-09-05-just-buy-a-bitcoin-etf-btc-treasury-model-faces-reality-check/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/some-crypto-goers-dont-seem-to-fancy-stripes-new-blockchain/",
+    "target": "https://metaadvisor.eu/de/news/krypto-szene-skeptisch-gegenueber-stripes-blockchain/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/de/news/2025-09-05-some-crypto-goers-dont-seem-to-fancy-stripes-new-blockchain.md",
+      "new_path": "content/de/news/2025/09/05/krypto-szene-skeptisch-gegenueber-stripes-blockchain.md",
+      "translation_key": "3a4a3a80e4780afb5cd90dcea92fbff9",
+      "legacy_source": "https://metaadvisor.eu/de/news/2025-09-05-some-crypto-goers-dont-seem-to-fancy-stripes-new-blockchain/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/jupiter-jupusd-launch/",
+    "target": "https://metaadvisor.eu/de/news/jupiter-startet-jupusd-stablecoin-auf-solana/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/de/news/2025/10/09/jupiter-jupusd-launch.md",
+      "new_path": "content/de/news/2025/10/08/jupiter-startet-jupusd-stablecoin-auf-solana.md",
+      "translation_key": "a82e61f7d9c04a0e9f4a9818d2c9jupusd",
+      "legacy_source": "https://metaadvisor.eu/de/news/2025/10/09/jupiter-jupusd-launch/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/north-dakota-coin/",
+    "target": "https://metaadvisor.eu/de/news/staatsbank-von-north-dakota-startet-roughrider-coin/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/de/news/2025/10/08/north-dakota-coin.md",
+      "new_path": "content/de/news/2025/10/08/staatsbank-von-north-dakota-startet-roughrider-coin.md",
+      "translation_key": "b58705a4c72c28b4180d98cf0111e6b5",
+      "legacy_source": "https://metaadvisor.eu/de/news/2025/10/08/north-dakota-coin/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/openai-nick-turley-chatgpt-operating-system/",
+    "target": "https://metaadvisor.eu/de/news/openai-nick-turley-chatgpt-betriebssystem-mit-apps/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/de/news/2025/10/08/openai-nick-turley-chatgpt-operating-system.md",
+      "new_path": "content/de/news/2025/10/08/openai-nick-turley-chatgpt-betriebssystem-mit-apps.md",
+      "translation_key": "05303246cb7ff92125de15c3f0548872",
+      "legacy_source": "https://metaadvisor.eu/de/news/2025/10/08/openai-nick-turley-chatgpt-operating-system/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/price-predictions-108-btc-eth-bnb-xrp-sol-doge-ada-hype-link-sui/",
+    "target": "https://metaadvisor.eu/de/news/kursprognosen-8-oktober-btc-eth-bnb-xrp-sol-doge-ada-hype-link-sui/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/de/news/2025/10/08/price-predictions-108-btc-eth-bnb-xrp-sol-doge-ada-hype-link-sui.md",
+      "new_path": "content/de/news/2025/10/08/kursprognosen-8-oktober-btc-eth-bnb-xrp-sol-doge-ada-hype-link-sui.md",
+      "translation_key": "903050f891064463eb108607e450c93b",
+      "legacy_source": "https://metaadvisor.eu/de/news/2025/10/08/price-predictions-108-btc-eth-bnb-xrp-sol-doge-ada-hype-link-sui/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/square-btc-main-street/",
+    "target": "https://metaadvisor.eu/de/news/square-bringt-bitcoin-zahlungen-zu-kleinen-us-unternehmen/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/de/news/2025/10/08/square-btc-main-street.md",
+      "new_path": "content/de/news/2025/10/08/square-bringt-bitcoin-zahlungen-zu-kleinen-us-unternehmen.md",
+      "translation_key": "34f95d770c2cefb615c9c0009587cc4c",
+      "legacy_source": "https://metaadvisor.eu/de/news/2025/10/08/square-btc-main-street/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/monero-privacy-fluorine-fermi/",
+    "target": "https://metaadvisor.eu/de/news/monero-fluorine-fermi-schutz-vor-spionageknoten/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/de/news/2025/10/10/monero-privacy-fluorine-fermi.md",
+      "new_path": "content/de/news/2025/10/10/monero-fluorine-fermi-schutz-vor-spionageknoten.md",
+      "translation_key": "8dd1553cf54afb3c2470edc01ed65e7a",
+      "legacy_source": "https://metaadvisor.eu/de/news/2025/10/10/monero-privacy-fluorine-fermi/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/og-whale-3600btc-short-hyperliquid/",
+    "target": "https://metaadvisor.eu/de/news/bitcoin-wal-og-3600-btc-short-auf-hyperliquid-vor-marktcrash/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/de/news/2025/10/11/OG-Whale-setzt-3600BTC-Short-vor-Marktcrash.md",
+      "new_path": "content/de/news/2025/10/11/bitcoin-wal-og-3600-btc-short-auf-hyperliquid-vor-marktcrash.md",
+      "translation_key": "33f130122e62116f568bff3fe377a10f",
+      "legacy_source": "https://metaadvisor.eu/de/news/2025/10/11/og-whale-3600btc-short-hyperliquid/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/china-renaissance-600-mil-usd-bnb-trezor-yzi-labs/",
+    "target": "https://metaadvisor.eu/de/news/china-renaissance-bnb-reserve-600-millionen-dollar-yzi-labs/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/de/news/2025/10/13/china-renaissance-600-mil-usd-bnb-trezor-yzi-labs.md",
+      "new_path": "content/de/news/2025/10/13/china-renaissance-bnb-reserve-600-millionen-dollar-yzi-labs.md",
+      "translation_key": "eed4cd599725f076b465b3b486e00f86",
+      "legacy_source": "https://metaadvisor.eu/de/news/2025/10/13/china-renaissance-600-mil-usd-bnb-trezor-yzi-labs/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/bitcoin-whale-long-1957-eth/",
+    "target": "https://metaadvisor.eu/de/news/bitcoin-wal-ethereum-longposition-195-7-millionen-dollar/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/de/news/2025/11/11/bitcoin-whale-long-1957-eth.md",
+      "new_path": "content/de/news/2025/11/11/bitcoin-wal-ethereum-longposition-195-7-millionen-dollar.md",
+      "translation_key": "a3c7e5f7183ab21b25cd98e409a11a73",
+      "legacy_source": "https://metaadvisor.eu/de/news/2025/11/11/bitcoin-whale-long-1957-eth/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/ethereum-glamsterdam-upgrade-mev-fairness/",
+    "target": "https://metaadvisor.eu/de/news/ethereum-glamsterdam-upgrade-fuer-faireren-mev/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/de/news/2025/12/20/ethereum-glamsterdam-upgrade-mev-fairness.md",
+      "new_path": "content/de/news/2025/12/20/ethereum-glamsterdam-upgrade-fuer-faireren-mev.md",
+      "translation_key": "ethereum_glamsterdam_mev_20251220",
+      "legacy_source": "https://metaadvisor.eu/de/news/2025/12/20/ethereum-glamsterdam-upgrade-mev-fairness/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/altcoins-comeback-2026-eth-bnb-xrp-sol-doge/",
+    "target": "https://metaadvisor.eu/de/news/altcoins-2026-rueckkehr-eth-bnb-xrp-sol-doge/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/de/news/2025/12/24/altcoins-comeback-2026-eth-bnb-xrp-sol-doge.md",
+      "new_path": "content/de/news/2025/12/24/altcoins-2026-rueckkehr-eth-bnb-xrp-sol-doge.md",
+      "translation_key": "altcoins_comeback_2026",
+      "legacy_source": "https://metaadvisor.eu/de/news/2025/12/24/altcoins-comeback-2026-eth-bnb-xrp-sol-doge/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/trump-media-djt-crypto-com-cro-token-distribution/",
+    "target": "https://metaadvisor.eu/de/news/trump-media-djt-crypto-com-cro-token-ausschuettung/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/de/news/2026/01/02/trump-media-token-distribution-aktionaere-blockchain.md",
+      "new_path": "content/de/news/2026/01/02/trump-media-djt-crypto-com-cro-token-ausschuettung.md",
+      "translation_key": "trump_media_token_distribution_20260102",
+      "legacy_source": "https://metaadvisor.eu/de/news/2026/01/02/trump-media-djt-crypto-com-cro-token-distribution/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/bitcoin-whales-sharks-fish-accumulation-institutional-capital/",
+    "target": "https://metaadvisor.eu/de/news/bitcoin-wale-haie-fische-stockten-bestaende-auf/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/de/news/2026/01/18/bitcoin-wale-sharks-fish-akkumulation-institutionelles-kapital.md",
+      "new_path": "content/de/news/2026/01/18/bitcoin-wale-haie-fische-stockten-bestaende-auf.md",
+      "translation_key": "btc_whales_etf_accumulation_20260118",
+      "legacy_source": "https://metaadvisor.eu/de/news/2026/01/18/bitcoin-whales-sharks-fish-accumulation-institutional-capital/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/oleary-musk-idiot-ryanair-ticket-promo/",
+    "target": "https://metaadvisor.eu/de/news/oleary-nennt-musk-idioten-ryanair-startet-ticketaktion/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/de/news/2026/01/20/oleary-musk-idiot-ryanair-ticket-promo.md",
+      "new_path": "content/de/news/2026/01/20/oleary-nennt-musk-idioten-ryanair-startet-ticketaktion.md",
+      "translation_key": "oleary_musk_idiot_ryanair_promo_20260120",
+      "legacy_source": "https://metaadvisor.eu/de/news/2026/01/20/oleary-musk-idiot-ryanair-ticket-promo/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/robotaxis-waymo-san-francisco-airport-sfo/",
+    "target": "https://metaadvisor.eu/de/news/waymo-robotaxis-zum-flughafen-san-francisco-sfo/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/de/news/2026/01/29/robotaxis-waymo-san-francisco-airport-sfo.md",
+      "new_path": "content/de/news/2026/01/29/waymo-robotaxis-zum-flughafen-san-francisco-sfo.md",
+      "translation_key": "58fa4f115a555766e7f20595f07a1276",
+      "legacy_source": "https://metaadvisor.eu/de/news/2026/01/29/robotaxis-waymo-san-francisco-airport-sfo/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/moonpay-ai-agent-wallet-agent-economy-blockchain/",
+    "target": "https://metaadvisor.eu/de/news/moonpay-startet-wallet-fuer-ki-agenten-auf-der-blockchain/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/de/news/2026/02/24/moonpay-ai-agent-wallet-agent-economy-blockchain.md",
+      "new_path": "content/de/news/2026/02/24/moonpay-startet-wallet-fuer-ki-agenten-auf-der-blockchain.md",
+      "translation_key": "086b34d6bc0671c3c1d5687df504e01e",
+      "legacy_source": "https://metaadvisor.eu/de/news/2026/02/24/moonpay-ai-agent-wallet-agent-economy-blockchain/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/layerzero-kelpdao-290m-hack-lazarus/",
+    "target": "https://metaadvisor.eu/de/news/layerzero-kelpdao-hack-290-millionen-dollar-lazarus-verdacht/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/de/news/2026/04/20/layerzero-kelpdao-290m-hack-lazarus.md",
+      "new_path": "content/de/news/2026/04/20/layerzero-kelpdao-hack-290-millionen-dollar-lazarus-verdacht.md",
+      "translation_key": "478999bba611acd09744f72c4b1e4477",
+      "legacy_source": "https://metaadvisor.eu/de/news/2026/04/20/layerzero-kelpdao-290m-hack-lazarus/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/bitcoin-hard-fork-ecash-august-paul-sztorc-satoshi-wallets/",
+    "target": "https://metaadvisor.eu/de/news/paul-sztorc-bitcoin-hard-fork-ecash-im-august-satoshi-wallets/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/de/news/2026/04/26/bitcoin-hard-fork-ecash-august-paul-sztorc-satoshi-wallets.md",
+      "new_path": "content/de/news/2026/04/26/paul-sztorc-bitcoin-hard-fork-ecash-im-august-satoshi-wallets.md",
+      "translation_key": "f34cb7e5e99073c90420fa0884e6d0ed",
+      "legacy_source": "https://metaadvisor.eu/de/news/2026/04/26/bitcoin-hard-fork-ecash-august-paul-sztorc-satoshi-wallets/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/anthropic-ipo-2026-ai-boom-openai-spacex-stripe/",
+    "target": "https://metaadvisor.eu/de/news/anthropic-boersengang-2026-claude-und-ki-boom/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/de/news/2026/06/02/anthropic-ipo-2026-ai-boom-openai-spacex-stripe.md",
+      "new_path": "content/de/news/2026/06/02/anthropic-boersengang-2026-claude-und-ki-boom.md",
+      "translation_key": "388c0763bb7e3a71aeabb5cc0a0624ac",
+      "legacy_source": "https://metaadvisor.eu/de/news/2026/06/02/anthropic-ipo-2026-ai-boom-openai-spacex-stripe/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/market-focus-04-06-2026-bitcoin-ether-dow-broadcom/",
+    "target": "https://metaadvisor.eu/de/news/marktfokus-04-06-2026-bitcoin-ether-dow-nasdaq-broadcom/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/de/news/2026/06/04/market-focus-04-06-2026-bitcoin-ether-dow-broadcom.md",
+      "new_path": "content/de/news/2026/06/04/marktfokus-04-06-2026-bitcoin-ether-dow-nasdaq-broadcom.md",
+      "translation_key": "market-focus-2026-06-04-bitcoin-ether-dow-broadcom",
+      "legacy_source": "https://metaadvisor.eu/de/news/2026/06/04/market-focus-04-06-2026-bitcoin-ether-dow-broadcom/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/xstocks-spacex-ipo-bybit-binance-wallet-bitget-kraken-refunds-coinbase-perps/",
+    "target": "https://metaadvisor.eu/de/news/xstocks-spacex-boersengang-erstattungen-bybit-binance-bitget-kraken/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/de/news/2026/06/12/xstocks-spacex-ipo-bybit-binance-wallet-bitget-kraken-refunds-coinbase-perps.md",
+      "new_path": "content/de/news/2026/06/12/xstocks-spacex-boersengang-erstattungen-bybit-binance-bitget-kraken.md",
+      "translation_key": "xstocks-spacex-ipo-refunds-perps-2026-06-12",
+      "legacy_source": "https://metaadvisor.eu/de/news/2026/06/12/xstocks-spacex-ipo-bybit-binance-wallet-bitget-kraken-refunds-coinbase-perps/"
+    }
+  },
+  {
+    "source": "https://metaadvisor.eu/de/news/bitcoin-80000-coinbase-premium-etf-fed-warsh/",
+    "target": "https://metaadvisor.eu/de/news/bitcoin-bei-80000-dollar-coinbase-kursaufschlag-etf-fed-warsh/",
+    "status": 301,
+    "historical": {
+      "old_path": "content/de/news/2026/08/28/bitcoin-80000-coinbase-premium-etf-fed-warsh.md",
+      "new_path": "content/de/news/2026/08/28/bitcoin-bei-80000-dollar-coinbase-kursaufschlag-etf-fed-warsh.md",
+      "translation_key": "bitcoin-80000-coinbase-premium-etf-fed-warsh-2026-08-28",
+      "legacy_source": "https://metaadvisor.eu/de/news/2026/08/28/bitcoin-80000-coinbase-premium-etf-fed-warsh/"
+    }
+  }
+]

@@ -116,7 +116,23 @@ def collect(base, head, public):
         aliases[ref] = json.loads(raw)['aliases'] if raw else {}
     paths = git('diff', '--no-renames', '--name-only', '-z', base, head, '--', 'content').decode().split('\0')
     urls = set()
-    for path in paths:
+    changed = set(paths)
+    raw = blob(head, 'migration/article-slug-redirects.json')
+    previous = blob(base, 'migration/article-slug-redirects.json')
+    if raw and raw != previous:
+        for row in json.loads(raw):
+            record = row.get('historical')
+            if record and {record['old_path'], record['new_path']} <= changed:
+                source, target = row['source'], row['target']
+                pattern = r'https://metaadvisor\.eu/(hr|de)/news/[a-z0-9-]+/'
+                a, b = re.fullmatch(pattern, source), re.fullmatch(pattern, target)
+                if row['status'] != 301 or not a or not b or a[1] != b[1]:
+                    raise ValueError('Invalid historical article redirect for IndexNow')
+                if not is_public(public, target):
+                    raise ValueError('Historical slug migration target missing: ' + target)
+                urls.update((source, target))
+                changed.discard(record['old_path'])
+    for path in sorted(changed):
         if not ARTICLE.fullmatch(path):
             continue
         old = source_url(path, blob(base, path), aliases[base])

@@ -3,6 +3,7 @@ from pathlib import Path
 import argparse,base64,datetime,hashlib,io,json,os,shutil,subprocess,sys,urllib.request,urllib.error,zipfile
 from release_policy import ARTICLE,IMAGE,mode_for_changes,verify_receipt,verify_artifact
 from publication_layout import check_new_paths
+from localization_guard import check_localizations
 from artifact_bundle import create as create_bundle,unpack as unpack_bundle
 HERE=Path(__file__).resolve().parent
 REPOSITORY='Web99-web/metaadvisor.eu'
@@ -85,6 +86,7 @@ def plan(root,base,event,requested,output):
  baseline=latest_full(fingerprint) if event=='push' and requested!='FULL' else {'success':False,'protected_fingerprint_matches':False,'finished_at_utc':'1970-01-01T00:00:00+00:00','age_hours':1e9}
  selected='FULL' if requested=='FULL' or event!='push' else mode_for_changes(changes,baseline)
  layout_checked=check_new_paths(root,changes)
+ check_localizations(root,changes)
  value={'clock':datetime.datetime.now(datetime.timezone.utc).isoformat(),'changes':changes,'full_baseline':baseline,'protected_files':protected,'policy_fingerprint':fingerprint,'production_commit':git(root,'rev-parse','HEAD').decode().strip(),'production_tree':git(root,'rev-parse','HEAD^{tree}').decode().strip(),'application_files':files,'selected_mode':selected,'publish':event=='push','repository':REPOSITORY}
  save(output,value)
  if os.environ.get('GITHUB_OUTPUT'):
@@ -116,6 +118,7 @@ def build(root,source,out,context_file):
  context=json.loads(context_file.read_text(encoding='utf-8'));assert git(root,'rev-parse','HEAD').decode().strip()==context['production_commit']
  subprocess.run([sys.executable,'-B',str(root/'tools/check_release_readiness.py')],cwd=root,check=True)
  work=snapshot(root,source,context)
+ check_localizations(work,context['changes'])
  from editorial_release import execute
  result=execute(work,out,context,context['selected_mode'])
  subprocess.run([sys.executable,'-B',str(work/'tools/check_release_readiness.py')],cwd=work,check=True)

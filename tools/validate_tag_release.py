@@ -12,6 +12,7 @@ import sys
 from urllib.parse import unquote, urljoin, urlsplit
 import xml.etree.ElementTree as ET
 from release_articles import load_release_articles, article_membership_preserved
+from verify_slug_redirects import slug_redirects
 
 ROOT = Path(__file__).resolve().parents[1]
 DOMAIN = 'https://metaadvisor.eu'
@@ -25,7 +26,10 @@ def main():
     # lxml is installed in the local QA runtime; the Linux checklist installs the same dependency.
     from lxml import html
     out = args.output.resolve(); compat = json.loads(args.compat_report.read_text(encoding='utf8'))
+    redirects = slug_redirects(ROOT, out)
     expected = load_release_articles(ROOT, out)
+    if not set(redirects.values()).issubset(row["url"] for row in expected):
+        raise ValueError("Slug redirect destination is missing from the preferred article inventory")
     compatibility_files = {x['file'] for x in compat['files']}
     compat_urls = {x['file']:x['url'] for x in compat['files']}
     route_canon = {unquote(r['url']):r['canonical'] for e in json.loads((ROOT/'migration/tag-compatibility.json').read_text(encoding='utf8')) for r in e['html_routes']}
