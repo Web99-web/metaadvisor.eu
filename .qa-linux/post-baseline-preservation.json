@@ -1,0 +1,202 @@
+[
+  {
+    "main_path": "content/de/news/2026/11/27/apple-account-locked-decision-final-whatsapp-ios-update-2026.md",
+    "candidate_path": "content/de/news/2026/11/27/apple-konto-gesperrt-endgueltige-entscheidung-whatsapp-ios-2026.md",
+    "sha256_before": "f2c7a738e2e5e65586c3f2e015207396413845edaedac9598387434c30cb84a1",
+    "sha256_after": "0d381371b55d232b5c836572d48111be1610c20339eec15838a45e091fec4fee",
+    "preserved": true,
+    "approved_metadata_change": true,
+    "combined_candidate_path": "content/de/news/2026/11/27/apple-konto-gesperrt-endgueltige-entscheidung-whatsapp-ios-2026.md",
+    "combined_sha256": "0d381371b55d232b5c836572d48111be1610c20339eec15838a45e091fec4fee"
+  },
+  {
+    "main_path": "content/de/news/2026/11/27/google-ai-data-centers-finland-deforestation-environmental-cost-2026.md",
+    "candidate_path": "content/de/news/2026/11/27/google-ki-rechenzentren-waldrodung-finnland-2026.md",
+    "sha256_before": "7d2f49a8a1dfec9c517706f45c7ff67dda56d350e98e5184c91e022a45848840",
+    "sha256_after": "e6e7f99e4340f79892186cfb17a6ff489788f2e7da040fd19b00827bf87cd402",
+    "preserved": true,
+    "approved_metadata_change": true,
+    "combined_candidate_path": "content/de/news/2026/11/27/google-ki-rechenzentren-waldrodung-finnland-2026.md",
+    "combined_sha256": "e6e7f99e4340f79892186cfb17a6ff489788f2e7da040fd19b00827bf87cd402"
+  },
+  {
+    "main_path": "content/de/news/2026/11/27/norway-oil-production-equinor-outages-supply-risks-2026.md",
+    "candidate_path": "content/de/news/2026/11/27/norwegen-oelfoerderung-equinor-ausfaelle-versorgung-risiken-2026.md",
+    "sha256_before": "55304ddbc651e10bf2ecf73d4cbd3ab2d64fe4a6ffddaebf339e81f4cb11725a",
+    "sha256_after": "21d0f0aaab6c6a10c89a0703156ae22c39f52f17e390d201007377efbf882080",
+    "preserved": true,
+    "approved_metadata_change": true,
+    "combined_candidate_path": "content/de/news/2026/11/27/norwegen-oelfoerderung-equinor-ausfaelle-versorgung-risiken-2026.md",
+    "combined_sha256": "21d0f0aaab6c6a10c89a0703156ae22c39f52f17e390d201007377efbf882080"
+  },
+  {
+    "main_path": "content/de/news/2026/11/28/bankenpleite-united-fidelity-uebernahme-first-citizens-2026.md",
+    "candidate_path": "content/de/news/2026/11/28/bankenpleite-united-fidelity-uebernahme-first-citizens-2026.md",
+    "sha256_before": "e768094db91420c346be8b02a6f609d03efb9ab88e8d21664af9685647f4b437",
+    "sha256_after": "e768094db91420c346be8b02a6f609d03efb9ab88e8d21664af9685647f4b437",
+    "preserved": true,
+    "approved_metadata_change": false,
+    "combined_candidate_path": "content/de/news/2026/11/28/bankenpleite-united-fidelity-uebernahme-first-citizens-2026.md",
+    "combined_sha256": "e768094db91420c346be8b02a6f609d03efb9ab88e8d21664af9685647f4b437"
+  },
+  {
+    "main_path": "content/de/news/2026/11/28/usd1-verliert-dollarbindung-wlfi-kurseinbruch-2026.md",
+    "candidate_path": "content/de/news/2026/11/28/usd1-verliert-dollarbindung-wlfi-kurseinbruch-2026.md",
+    "sha256_before": "46835fa6934b8deee1ea8a568a227671acdc0afdb53fe3a260743407dcde7088",
+    "sha256_after": "46835fa6934b8deee1ea8a568a227671acdc0afdb53fe3a260743407dcde7088",
+    "preserved": true,
+    "approved_metadata_change": false,
+    "combined_candidate_path": "content/de/news/2026/11/28/usd1-verliert-dollarbindung-wlfi-kurseinbruch-2026.md",
+    "combined_sha256": "46835fa6934b8deee1ea8a568a227671acdc0afdb53fe3a260743407dcde7088"
+  },
+  {
+    "main_path": "content/hr/news/2026/11/27/apple-account-locked-decision-final-whatsapp-ios-update-2026.md",
+    "candidate_path": "content/hr/news/2026/11/27/apple-racun-zakljucan-konacna-odluka-whatsapp-ios-2026.md",
+    "sha256_before": "a2dc72f6792fb8b0135dc688c0ae438c7216cabacc8ec170a52245967a941744",
+    "sha256_after": "ff1bfc2c7fda300b2f96546d4ce8414c8621971de47ee0e91e49bda36cff7cff",
+    "preserved": true,
+    "approved_metadata_change": true,
+    "combined_candidate_path": "content/hr/news/2026/11/27/apple-racun-zakljucan-konacna-odluka-whatsapp-ios-2026.md",
+    "combined_sha256": "ff1bfc2c7fda300b2f96546d4ce8414c8621971de47ee0e91e49bda36cff7cff"
+  },
+  {
+    "main_path": "content/hr/news/2026/11/27/google-ai-data-centers-finland-deforestation-environmental-cost-2026.md",
+    "candidate_path": "content/hr/news/2026/11/27/google-ai-podatkovni-centri-sjeca-suma-finska-2026.md",
+    "sha256_before": "e6fc2c23e367d9443d7f01e0f978a8d90bb4e1e38ebc4ecfad24a3367587cfdd",
+    "sha256_after": "4ed5f820c2c000caaf4e593bca695ed68628d62988311f97ec4a25fae48f09de",
+    "preserved": true,
+    "approved_metadata_change": true,
+    "combined_candidate_path": "content/hr/news/2026/11/27/google-ai-podatkovni-centri-sjeca-suma-finska-2026.md",
+    "combined_sha256": "4ed5f820c2c000caaf4e593bca695ed68628d62988311f97ec4a25fae48f09de"
+  },
+  {
+    "main_path": "content/hr/news/2026/11/27/norway-oil-production-equinor-outages-supply-risks-2026.md",
+    "candidate_path": "content/hr/news/2026/11/27/norveska-proizvodnja-nafte-equinor-zastoji-rizici-opskrbe-2026.md",
+    "sha256_before": "2b8dd268171e2c415f338a0a45a16d067a888e57e6cf63ae73710381f9533228",
+    "sha256_after": "c67c1a0c93dddf0b79cad284d362f821b764f8da76ddce55cf6a228202da35c2",
+    "preserved": true,
+    "approved_metadata_change": true,
+    "combined_candidate_path": "content/hr/news/2026/11/27/norveska-proizvodnja-nafte-equinor-zastoji-rizici-opskrbe-2026.md",
+    "combined_sha256": "c67c1a0c93dddf0b79cad284d362f821b764f8da76ddce55cf6a228202da35c2"
+  },
+  {
+    "main_path": "content/hr/news/2026/11/28/propast-banke-united-fidelity-preuzimanje-first-citizens-2026.md",
+    "candidate_path": "content/hr/news/2026/11/28/propast-banke-united-fidelity-preuzimanje-first-citizens-2026.md",
+    "sha256_before": "8027f3727801fdfa3d119f4454c11ab1443be41b5de359a3d17c142ac1f9db6f",
+    "sha256_after": "8027f3727801fdfa3d119f4454c11ab1443be41b5de359a3d17c142ac1f9db6f",
+    "preserved": true,
+    "approved_metadata_change": false,
+    "combined_candidate_path": "content/hr/news/2026/11/28/propast-banke-united-fidelity-preuzimanje-first-citizens-2026.md",
+    "combined_sha256": "8027f3727801fdfa3d119f4454c11ab1443be41b5de359a3d17c142ac1f9db6f"
+  },
+  {
+    "main_path": "content/hr/news/2026/11/28/usd1-izgubio-dolarski-paritet-pad-wlfi-2026.md",
+    "candidate_path": "content/hr/news/2026/11/28/usd1-izgubio-dolarski-paritet-pad-wlfi-2026.md",
+    "sha256_before": "9a72558687699c1b183f96848a4fa5fa2cb2acfb13d14db66b3143b9cb12c2b8",
+    "sha256_after": "9a72558687699c1b183f96848a4fa5fa2cb2acfb13d14db66b3143b9cb12c2b8",
+    "preserved": true,
+    "approved_metadata_change": false,
+    "combined_candidate_path": "content/hr/news/2026/11/28/usd1-izgubio-dolarski-paritet-pad-wlfi-2026.md",
+    "combined_sha256": "9a72558687699c1b183f96848a4fa5fa2cb2acfb13d14db66b3143b9cb12c2b8"
+  },
+  {
+    "main_path": "content/news/2026/11/27/apple-account-locked-decision-final-whatsapp-ios-update-2026.md",
+    "candidate_path": "content/news/2026/11/27/apple-account-locked-decision-final-whatsapp-ios-update-2026.md",
+    "sha256_before": "620099eb446e99791702de30edc3fb6f6c74f7f6dfd16ed74f8805ddf703dc3a",
+    "sha256_after": "620099eb446e99791702de30edc3fb6f6c74f7f6dfd16ed74f8805ddf703dc3a",
+    "preserved": true,
+    "approved_metadata_change": false,
+    "combined_candidate_path": "content/news/2026/11/27/apple-account-locked-decision-final-whatsapp-ios-update-2026.md",
+    "combined_sha256": "620099eb446e99791702de30edc3fb6f6c74f7f6dfd16ed74f8805ddf703dc3a"
+  },
+  {
+    "main_path": "content/news/2026/11/27/google-ai-data-centers-finland-deforestation-environmental-cost-2026.md",
+    "candidate_path": "content/news/2026/11/27/google-ai-data-centers-finland-deforestation-environmental-cost-2026.md",
+    "sha256_before": "b3c46c767bc071caf4891b7c82db02a76a5d233efa27c827cb53f793ed5a4b01",
+    "sha256_after": "b3c46c767bc071caf4891b7c82db02a76a5d233efa27c827cb53f793ed5a4b01",
+    "preserved": true,
+    "approved_metadata_change": false,
+    "combined_candidate_path": "content/news/2026/11/27/google-ai-data-centers-finland-deforestation-environmental-cost-2026.md",
+    "combined_sha256": "b3c46c767bc071caf4891b7c82db02a76a5d233efa27c827cb53f793ed5a4b01"
+  },
+  {
+    "main_path": "content/news/2026/11/27/norway-oil-production-equinor-outages-supply-risks-2026.md",
+    "candidate_path": "content/news/2026/11/27/norway-oil-production-equinor-outages-supply-risks-2026.md",
+    "sha256_before": "b73322d61f14028adb3482ed0cdb4056605628f54cc41b8b94a100563def14ae",
+    "sha256_after": "b73322d61f14028adb3482ed0cdb4056605628f54cc41b8b94a100563def14ae",
+    "preserved": true,
+    "approved_metadata_change": false,
+    "combined_candidate_path": "content/news/2026/11/27/norway-oil-production-equinor-outages-supply-risks-2026.md",
+    "combined_sha256": "b73322d61f14028adb3482ed0cdb4056605628f54cc41b8b94a100563def14ae"
+  },
+  {
+    "main_path": "content/news/2026/11/28/united-fidelity-bank-failure-first-citizens-acquisition-2026.md",
+    "candidate_path": "content/news/2026/11/28/united-fidelity-bank-failure-first-citizens-acquisition-2026.md",
+    "sha256_before": "383943bc2c344b874068e6d0ea55d39e64301644238e3768f6a59c005decf9c0",
+    "sha256_after": "383943bc2c344b874068e6d0ea55d39e64301644238e3768f6a59c005decf9c0",
+    "preserved": true,
+    "approved_metadata_change": false,
+    "combined_candidate_path": "content/news/2026/11/28/united-fidelity-bank-failure-first-citizens-acquisition-2026.md",
+    "combined_sha256": "383943bc2c344b874068e6d0ea55d39e64301644238e3768f6a59c005decf9c0"
+  },
+  {
+    "main_path": "content/news/2026/11/28/usd1-loses-dollar-peg-wlfi-crash-2026.md",
+    "candidate_path": "content/news/2026/11/28/usd1-loses-dollar-peg-wlfi-crash-2026.md",
+    "sha256_before": "c155860a6c6cc840142bf34e82a669b7e1eac5c9a26c26978b712c2687894a1e",
+    "sha256_after": "c155860a6c6cc840142bf34e82a669b7e1eac5c9a26c26978b712c2687894a1e",
+    "preserved": true,
+    "approved_metadata_change": false,
+    "combined_candidate_path": "content/news/2026/11/28/usd1-loses-dollar-peg-wlfi-crash-2026.md",
+    "combined_sha256": "c155860a6c6cc840142bf34e82a669b7e1eac5c9a26c26978b712c2687894a1e"
+  },
+  {
+    "main_path": "static/images/Apple/Apple-Account-Locked_-Decision-Final.jpg",
+    "candidate_path": "static/images/Apple/Apple-Account-Locked_-Decision-Final.jpg",
+    "sha256_before": "9d18b8a77b8b03285a5665944627028eb8d0e7e5dd392deee6a451944ce1d2a5",
+    "sha256_after": "9d18b8a77b8b03285a5665944627028eb8d0e7e5dd392deee6a451944ce1d2a5",
+    "preserved": true,
+    "approved_metadata_change": false,
+    "combined_candidate_path": "static/images/Apple/Apple-Account-Locked_-Decision-Final.jpg",
+    "combined_sha256": "9d18b8a77b8b03285a5665944627028eb8d0e7e5dd392deee6a451944ce1d2a5"
+  },
+  {
+    "main_path": "static/images/Oil-Gas/Norwegian-Oil-Platform-Supply-Risks.jpg",
+    "candidate_path": "static/images/Oil-Gas/Norwegian-Oil-Platform-Supply-Risks.jpg",
+    "sha256_before": "89308abd164940fa04a322f64393b3d0faa14f4200dd0c2667ecb27c721a75ab",
+    "sha256_after": "89308abd164940fa04a322f64393b3d0faa14f4200dd0c2667ecb27c721a75ab",
+    "preserved": true,
+    "approved_metadata_change": false,
+    "combined_candidate_path": "static/images/Oil-Gas/Norwegian-Oil-Platform-Supply-Risks.jpg",
+    "combined_sha256": "89308abd164940fa04a322f64393b3d0faa14f4200dd0c2667ecb27c721a75ab"
+  },
+  {
+    "main_path": "static/images/banks/United-Fidelity-Bank-Collapse-News-Graphic.jpg",
+    "candidate_path": "static/images/banks/United-Fidelity-Bank-Collapse-News-Graphic.jpg",
+    "sha256_before": "f20c1cb137a2dd200d4ab11ff2a4675e2282f60a2b81a1b3991b981e5fb47e22",
+    "sha256_after": "f20c1cb137a2dd200d4ab11ff2a4675e2282f60a2b81a1b3991b981e5fb47e22",
+    "preserved": true,
+    "approved_metadata_change": false,
+    "combined_candidate_path": "static/images/banks/United-Fidelity-Bank-Collapse-News-Graphic.jpg",
+    "combined_sha256": "f20c1cb137a2dd200d4ab11ff2a4675e2282f60a2b81a1b3991b981e5fb47e22"
+  },
+  {
+    "main_path": "static/images/companies/Google-AI-Data-Centres_-Environmental-Cost-Finland.jpg",
+    "candidate_path": "static/images/companies/Google-AI-Data-Centres_-Environmental-Cost-Finland.jpg",
+    "sha256_before": "69017196fa86234ceb7c0893deb5778828b8ac39ee41b577b6e7dcae83a7507e",
+    "sha256_after": "69017196fa86234ceb7c0893deb5778828b8ac39ee41b577b6e7dcae83a7507e",
+    "preserved": true,
+    "approved_metadata_change": false,
+    "combined_candidate_path": "static/images/companies/Google-AI-Data-Centres_-Environmental-Cost-Finland.jpg",
+    "combined_sha256": "69017196fa86234ceb7c0893deb5778828b8ac39ee41b577b6e7dcae83a7507e"
+  },
+  {
+    "main_path": "static/images/warnings/USD1-Dollar-Peg-Cracks-WLFI.jpg",
+    "candidate_path": "static/images/warnings/USD1-Dollar-Peg-Cracks-WLFI.jpg",
+    "sha256_before": "2897bbfb99c7acb302c0ff6de342b78f379c51cc9ba163351ad0f806c95f251a",
+    "sha256_after": "2897bbfb99c7acb302c0ff6de342b78f379c51cc9ba163351ad0f806c95f251a",
+    "preserved": true,
+    "approved_metadata_change": false,
+    "combined_candidate_path": "static/images/warnings/USD1-Dollar-Peg-Cracks-WLFI.jpg",
+    "combined_sha256": "2897bbfb99c7acb302c0ff6de342b78f379c51cc9ba163351ad0f806c95f251a"
+  }
+]

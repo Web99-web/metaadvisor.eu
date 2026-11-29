@@ -20,3 +20,7 @@ Minimalni Hugo skeleton za automatizirani news sajt (bez osobnih podataka).
 
 ## Napomena
 Ovaj repo ne sadrži RSS agregator. Njega možeš dodati kasnije (GitHub Actions).
+
+## Izolirana Linux FULL provjera
+
+Za izvanredne zahvate koristi odobreni [postupak Linux FULL QA provjere](docs/linux-full-qa.md) na zasebnoj GitHub QA grani.

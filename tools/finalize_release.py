@@ -4,13 +4,18 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit, urlunsplit, urljoin, unquote
 import argparse, json, re, html, concurrent.futures, hashlib, os
 from release_articles import load_release_articles
+from verify_slug_redirects import slug_redirects
 ROOT = Path(__file__).resolve().parents[1]
 DOMAIN = 'https://metaadvisor.eu'
-ATTR = re.compile(r"""(?P<name>[\w:-]+)\s*=\s*(?P<q>["'])(?P<value>.*?)(?P=q)""")
+ATTR = re.compile(
+    r"""(?P<name>[\w:-]+)\s*=\s*(?:(?P<q>["'])(?P<value>.*?)(?P=q)|(?P<bare>[^\s"'=<>\x60]+))"""
+)
 
 
 def load_url_mapping(root):
     mapping = {unquote(urlsplit(u).path): t for u, t in json.loads((root / 'data/article_routes.json').read_text(encoding='utf-8'))['aliases'].items()}
+    mapping.update((unquote(urlsplit(source).path), target)
+                   for source, target in slug_redirects(root).items())
     mime = json.loads((root / 'migration/bundle-mime-migrations.json').read_text(encoding='utf-8'))
     mapping.update((unquote(urlsplit(x['old_url']).path), x['new_url']) for x in mime)
     return mapping, mime
@@ -19,10 +24,12 @@ def load_url_mapping(root):
 def rewrite_attribute(match, policy):
     if match['name'].lower() not in ('href', 'src', 'poster', 'content'):
         return match[0]
-    value = policy.mapped(match['value'])
-    if value == match['value']:
+    original = match['value'] if match['q'] else match['bare']
+    value = policy.mapped(original)
+    if value == original:
         return match[0]
-    return match['name'] + '=' + match['q'] + html.escape(value, quote=True) + match['q']
+    quote = match['q'] or '"'
+    return match['name'] + '=' + quote + html.escape(value, quote=True) + quote
 
 
 def finalize_compatibility_html(raw, relative_path, mapping):
