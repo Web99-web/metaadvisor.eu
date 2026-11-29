@@ -8,6 +8,18 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
+# Hugo 0.128 retains these characters in .Path while removing them from its public URL.
+RESERVED_TERM_KEYS = {
+    "16b-liquidations": "$16b-liquidations",
+    "banca-ditalia": "banca-d’italia",
+    "betriebseffizienz": "betriebs\u00adeffizienz",
+    "dun--bradstreet": "dun-&-bradstreet",
+    "ma": "m&a",
+    "michael-oleary": "michael-o'leary",
+    "toms-hardware": "tom's-hardware",
+    "trump-memecoin": "$trump-memecoin",
+}
+
 def expected_controls():
     policy = json.loads((ROOT / 'data/tag_policy.json').read_text(encoding='utf8'))
     expected = {}
@@ -30,17 +42,26 @@ def protected_tag_cascades():
     routes += list(read("migration/approved-route-resolutions.json")["resolutions"])
     terms = {lang: set() for lang in ("en", "de", "hr")}
     for url in routes:
-        match = re.fullmatch(r"/(?:(de|hr)/)?tags/([^/]+)(?:/.*)?", unquote(urlsplit(url).path))
+        match = re.fullmatch(r"/(?:(de|hr)/)?tags/(.+?)/?", unquote(urlsplit(url).path))
         if match:
             lang, slug = match.groups()
+            slug = re.sub(r"/(?:page/[1-9][0-9]*|index\.(?:html|xml))$", "", slug)
             if re.search(r"[\[\]{}*,?\\\s]", slug):
                 raise ValueError(f"Reserved tag requires explicit glob escaping: {url}")
-            terms[lang or "en"].add("/tags/" + slug.lower())
+            # Hugo can preserve slashes in taxonomy labels (for example AML/CFT).
+            terms[lang or "en"].update(
+                "/tags/" + path.lower() for path in (slug, slug.split("/", 1)[0])
+            )
     policy = read("data/tag_policy.json")
     for lang, aliases in policy["aliases"].items():
         for slug in aliases:
             if not re.search(r"[\[\]{}*,?\\/\s]", slug):
                 terms[lang].add("/tags/" + slug.lower())
+    for paths in terms.values():
+        paths.update(
+            "/tags/" + key for slug, key in RESERVED_TERM_KEYS.items()
+            if "/tags/" + slug in paths
+        )
     return [
         {"_build": {"render": "never", "list": "never"},
          "_target": {"kind": "term", "lang": lang, "path": "{" + ",".join(sorted(paths)) + "}"}}
