@@ -5,6 +5,7 @@ from urllib.parse import urlsplit, urlunsplit, urljoin, unquote
 import argparse, json, re, html, concurrent.futures, hashlib, os
 from release_articles import load_release_articles
 from verify_slug_redirects import slug_redirects
+from seo_index_scope import auxiliary_scope
 ROOT = Path(__file__).resolve().parents[1]
 DOMAIN = 'https://metaadvisor.eu'
 ATTR = re.compile(
@@ -113,6 +114,9 @@ def main():
         return '/'.join(parts)+'/index.html'
     primary_files = {file_key(r['url']) for r in expected}
     primary_files.update(('index.html', 'hr/index.html', 'de/index.html'))
+    auxiliary, pagers = auxiliary_scope(ROOT, out)
+    primary_files.update(path for routes in auxiliary.values() for path in routes.values())
+    primary_files.update(pagers)
     mapping, mime = load_url_mapping(ROOT)
     finalized = set()
     if args.compat_report:

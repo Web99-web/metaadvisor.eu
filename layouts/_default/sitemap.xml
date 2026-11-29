@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 {{ range .Data.Pages }}
   {{ $tag := partialCached "tag-policy.html" . .Lang .Path }}
-  {{ if and (partial "article-policy.html" .).Preferred (not .Sitemap.Disable) }}
+  {{ if and (partial "seo-index-scope.html" .).Base (not .Sitemap.Disable) }}
   {{ $lastmod := .Lastmod }}
   {{ if $tag.IsTag }}
     {{ range partialCached "listing-pages.html" . .Lang .Path }}

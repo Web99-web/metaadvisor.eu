@@ -1,0 +1,15 @@
+{{- $article := (partial "article-policy.html" .).Preferred -}}
+{{- $latest := and (eq .Kind "section") (eq .Path "/news") -}}
+{{- $category := and (eq .Kind "term") (eq .Section "categories") -}}
+{{- $tag := partialCached "tag-policy.html" . .Lang .Path -}}
+{{- $primaryTag := and $tag.IsTag (eq $tag.Primary $tag.Slug) -}}
+{{- $indexArchive := false -}}
+{{- if or $primaryTag (and $category (not (in .Site.Data.seo_index_scope.excluded_category_paths (urls.Parse .Permalink).Path))) -}}
+  {{- range partialCached "listing-pages.html" . .Lang .Path -}}
+    {{- if (partial "article-policy.html" .).Preferred -}}
+      {{- $indexArchive = true -}}
+      {{- break -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return (dict "Base" (or $article .IsHome $latest $indexArchive) "Latest" $latest "Category" $category) -}}

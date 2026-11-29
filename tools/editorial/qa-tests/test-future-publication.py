@@ -40,8 +40,12 @@ for lang,prefix in [('en',''),('de','de/'),('hr','hr/')]:
  assert doc.xpath('//link[@rel="canonical"]/@href')==['https://metaadvisor.eu/'+rel]
  assert not any('noindex' in x for x in doc.xpath('//meta[@name="robots"]/@content'))
  assert len(set(doc.xpath('//link[@hreflang]/@href')))>=3
- assert not (out/prefix/'tags/qa-never-generate-this-tag-20261031/index.html').exists()
- assert not (out/prefix/'tags/qa-never-generate-this-tag-20261031/index.xml').exists()
+ topic_path=prefix+'tags/qa-never-generate-this-tag-20261031/'
+ topic=html.fromstring((out/topic_path/'index.html').read_bytes())
+ topic_url='https://metaadvisor.eu/'+topic_path
+ assert topic.xpath('//meta[@name="robots"]/@content')==['index, follow']
+ assert topic.xpath('//link[@rel="canonical"]/@href')==[topic_url]
+ assert topic_url in (out/lang/'sitemap.xml').read_text(encoding='utf-8')
 for name in ('qa-draft-excluded-fixture','qa-future-excluded-fixture'):assert not (out/'news'/name/'index.html').exists()
-(d/'FUTURE-ARTICLES-LINUX.json').write_text(json.dumps({'PASS':True,'platform':sys.platform,'new_articles':3,'articles':len(expected_source),'baseline_articles':len(base_source),'source_output_URL_sets_equal':True,'draft_future_excluded':True,'unknown_tag_HTML_RSS_absent':True,'validation':v,'fixture_source_outside_release':True,'deployment':False},indent=2))
+(d/'FUTURE-ARTICLES-LINUX.json').write_text(json.dumps({'PASS':True,'platform':sys.platform,'new_articles':3,'articles':len(expected_source),'baseline_articles':len(base_source),'source_output_URL_sets_equal':True,'draft_future_excluded':True,'new_primary_topic_indexable_and_in_sitemap':True,'validation':v,'fixture_source_outside_release':True,'deployment':False},indent=2))
 print('PASS Linux future EN/DE/HR publication; fixture output excluded from production artifact')

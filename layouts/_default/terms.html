@@ -4,7 +4,7 @@
   <ul>
     {{ range .Data.Terms.Alphabetical }}
     {{ $tag := partialCached "tag-policy.html" .Page .Page.Lang .Page.Path }}
-    {{ if $tag.Indexable }}
+    {{ if and .Page.RelPermalink (partial "seo-index-scope.html" .Page).Base }}
     <li><a href="{{ .Page.RelPermalink }}">{{ $tag.Title }}</a> ({{ len (partialCached "listing-pages.html" .Page .Page.Lang .Page.Path) }})</li>
     {{ end }}
     {{ end }}

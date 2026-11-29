@@ -1,0 +1,21 @@
+{{- $tag := partialCached "tag-policy.html" . .Lang .Path -}}
+{{- $translations := slice . -}}
+{{- if $tag.Indexable -}}
+  {{- $translations = slice -}}
+  {{- $topic := index .Site.Data.tag_policy.topics $tag.Entry.topic -}}
+  {{- range .Site.Home.AllTranslations -}}
+    {{- $site := .Site -}}
+    {{- with index $topic $site.Language.Lang -}}
+      {{- with $site.GetPage (printf "/tags/%s" .) -}}
+        {{- $translations = $translations | append . -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $eligible := slice -}}
+{{- range $translations -}}
+  {{- if and (partial "seo-index-scope.html" .).Base (not .Sitemap.Disable) .RelPermalink -}}
+    {{- $eligible = $eligible | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- return $eligible -}}

@@ -13,6 +13,7 @@ from urllib.parse import unquote, urljoin, urlsplit
 import xml.etree.ElementTree as ET
 from release_articles import load_release_articles, article_membership_preserved
 from verify_slug_redirects import slug_redirects
+from seo_index_scope import auxiliary_scope
 
 ROOT = Path(__file__).resolve().parents[1]
 DOMAIN = 'https://metaadvisor.eu'
@@ -52,7 +53,11 @@ def main():
     alias_targets={target_file(u):t for u,t in json.loads((ROOT/'data/article_routes.json').read_text(encoding='utf8'))['aliases'].items()}
     expected_files={target_file(r['url']) for r in expected}
     home_files = {'index.html', 'hr/index.html', 'de/index.html'}
-    for rel in sorted(home_files - present): errors.append(['homepage missing',rel])
+    auxiliary, pagers = auxiliary_scope(ROOT, out)
+    auxiliary_files = {path for routes in auxiliary.values() for path in routes.values()}
+    for rel in sorted((home_files | auxiliary_files) - present): errors.append(['indexable navigation page missing',rel])
+    navigation_files = auxiliary_files | pagers
+    indexable_files = expected_files | home_files | navigation_files
     def json_images(value):
         found=[]
         if isinstance(value,dict):
@@ -91,8 +96,10 @@ def main():
                 if len(canon)!=1 or unquote(canon[0])!=unquote(alias_targets[rel]): errors.append(['article alias canonical incorrect',rel,canon])
                 if not any('noindex' in x for x in robots): errors.append(['article alias must be noindex',rel])
             noindex = any('noindex' in x for x in robots)
-            if rel in home_files and noindex: errors.append(['homepage must be indexable',rel])
-            if rel not in expected_files and rel not in home_files and not noindex: errors.append(['auxiliary HTML must be noindex',rel])
+            if rel in indexable_files and noindex: errors.append(['approved HTML must be indexable',rel])
+            if rel in navigation_files and robots != ['index, follow']:
+                errors.append(['approved navigation needs one index, follow directive',rel,robots])
+            if rel not in indexable_files and not noindex: errors.append(['auxiliary HTML must be noindex',rel])
             if rel in expected_files:
                 if scripts.count('/js/ma-consent.js')!=1: errors.append(['preferred article must have one consent controller',rel,scripts])
                 if any('googletagmanager.com' in x for x in scripts): errors.append(['GA SDK must be consent-controlled, not eagerly loaded',rel])
@@ -150,8 +157,10 @@ def main():
         for lang,target in cluster:
             peers={(l,unquote(u)) for l,u in xml_alts.get(target,[])}
             if (source_lang,source) not in peers: errors.append(['non-reciprocal hreflang',source,target])
-    wanted = {unquote(x['url']) for x in expected}
-    if set(sitemap) != wanted: errors.append(['sitemap scope changed', sorted(set(sitemap)-wanted)[:10], sorted(wanted-set(sitemap))[:10]])
+    wanted = {unquote(x['url']): x['lang'] for x in expected}
+    wanted.update((url, lang) for lang, routes in auxiliary.items() for url in routes)
+    if sitemap != wanted:
+        errors.append(['sitemap scope or language changed', sorted(sitemap.items() - wanted.items())[:10], sorted(wanted.items() - sitemap.items())[:10]])
     for row in expected:
         h = heads.get(target_file(row['url']))
         if not h: errors.append(['missing expected primary', row['url']]); continue
@@ -183,7 +192,7 @@ def main():
     new_links=links-old_links;new_assets=assets-old_assets
     if new_links: errors.append(['unresolved internal anchor pairs',len(new_links)])
     if new_assets: errors.append(['unresolved internal resource pairs',len(new_assets)])
-    result = {'platform':sys.platform,'linux_build_confirmed':sys.platform=='linux' and (args.report.parent/'linux-build.json').is_file(),'html_checked':len(htmlrows),'sitemap_primary_urls':len(sitemap),
+    result = {'platform':sys.platform,'linux_build_confirmed':sys.platform=='linux' and (args.report.parent/'linux-build.json').is_file(),'html_checked':len(htmlrows),'sitemap_primary_urls':len(expected),'sitemap_total_urls':len(sitemap),
         'expected_primary_present':sum(target_file(x['url']) in heads for x in expected),'category_terms':sum(bool(re.fullmatch(r'(?:(?:de|hr)/)?categories/[^/]+/index.html',p)) for p in heads),
         'A_memberships_checked':member_checks,'BC_RSS_generated':0,'compatibility_HTML':len(compatibility_files),
         'unresolved_anchor_pairs':len(links),'unresolved_resource_pairs':len(assets),'new_unresolved_anchor_pairs':len(new_links),'new_unresolved_resource_pairs':len(new_assets),'files':len(manifest),'bytes':sum(x['bytes'] for x in manifest),'errors':errors}

@@ -2,6 +2,8 @@
 import argparse
 import json
 import tomllib
+import re
+from urllib.parse import unquote, urlsplit
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -18,11 +20,41 @@ def expected_controls():
             expected[rel] = '---\ntitle: '+json.dumps(entry['title'],ensure_ascii=False)+'\n_build:\n  render: always\n  list: always\n---\n'
     return expected
 
+def protected_tag_cascades():
+    """Reserve existing compatibility, redirect and retired paths before Hugo renders."""
+    def read(path):
+        return json.loads((ROOT / path).read_text(encoding="utf8"))
+    routes = [x["url"] for x in read("migration/tag-compatibility.json")]
+    routes += [x["url"] for x in read("migration/legacy-route-plan.json")]
+    routes += [x["source"] for x in read("migration/http-redirects.json")]
+    routes += list(read("migration/approved-route-resolutions.json")["resolutions"])
+    terms = {lang: set() for lang in ("en", "de", "hr")}
+    for url in routes:
+        match = re.fullmatch(r"/(?:(de|hr)/)?tags/([^/]+)(?:/.*)?", unquote(urlsplit(url).path))
+        if match:
+            lang, slug = match.groups()
+            if re.search(r"[\[\]{}*,?\\\s]", slug):
+                raise ValueError(f"Reserved tag requires explicit glob escaping: {url}")
+            terms[lang or "en"].add("/tags/" + slug.lower())
+    policy = read("data/tag_policy.json")
+    for lang, aliases in policy["aliases"].items():
+        for slug in aliases:
+            if not re.search(r"[\[\]{}*,?\\/\s]", slug):
+                terms[lang].add("/tags/" + slug.lower())
+    return [
+        {"_build": {"render": "never", "list": "never"},
+         "_target": {"kind": "term", "lang": lang, "path": "{" + ",".join(sorted(paths)) + "}"}}
+        for lang, paths in terms.items()
+    ]
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--check', action='store_true'); args = ap.parse_args()
     config = tomllib.loads((ROOT/'config.toml').read_text(encoding='utf8'))
     if config.get('baseURL') != 'https://metaadvisor.eu/' or config.get('paginate') != 96:
         raise SystemExit('Unexpected root config scope or production URL/pagination; inspect TOML table placement')
+    if config.get('cascade') != protected_tag_cascades():
+        raise SystemExit('Reserved tag routes disagree with the migration inventories')
     base = ROOT / 'generated/topic-content'; expected = expected_controls()
     actual = {p.relative_to(base) for p in base.rglob('_index.md')}
     extras = actual - expected.keys()

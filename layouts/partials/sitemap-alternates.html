@@ -1,7 +1,10 @@
-{{/* Only existing preferred article versions enter sitemap language clusters. */}}
+{{/* Only existing indexable, sitemap-enabled translations enter language clusters. */}}
 {{- $links := slice -}}
-{{- range .AllTranslations -}}
-  {{- $policy := partial "article-policy.html" . -}}
-  {{- if and $policy.Preferred (not .Sitemap.Disable) -}}{{- $links = $links | append (dict "Lang" .Lang "URL" .Permalink) -}}{{- end -}}
+{{- $translations := .AllTranslations -}}
+{{- if (partialCached "tag-policy.html" . .Lang .Path).IsTag -}}
+  {{- $translations = partial "seo-topic-translations.html" . -}}
+{{- end -}}
+{{- range $translations -}}
+  {{- if and (partial "seo-index-scope.html" .).Base (not .Sitemap.Disable) -}}{{- $links = $links | append (dict "Lang" .Lang "URL" .Permalink) -}}{{- end -}}
 {{- end -}}
 {{- return $links -}}

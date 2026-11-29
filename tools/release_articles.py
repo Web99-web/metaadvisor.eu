@@ -11,6 +11,7 @@ from urllib.parse import unquote, urlsplit
 import xml.etree.ElementTree as ET
 
 from migration_gate import key
+from seo_index_scope import auxiliary_scope
 
 DOMAIN = 'https://metaadvisor.eu'
 NS = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9'}
@@ -51,7 +52,7 @@ def article_file(output, url):
 
 
 def load_release_articles(root, output):
-    """Fail closed on aliases, archives, duplicates, missing history or XML drift."""
+    """Verify the article inventory and its exact share of each sitemap."""
     root, output = Path(root), Path(output)
     baseline = json.loads((root / 'migration/expected-primary-pages.json').read_text(encoding='utf-8'))
     historical = {key(r['url']): r for r in baseline}
@@ -59,6 +60,7 @@ def load_release_articles(root, output):
         raise ValueError('Duplicate historical primary URL')
     aliases = {key(u) for u in json.loads((root / 'data/article_routes.json').read_text(encoding='utf-8'))['aliases']}
     articles, sitemap = {}, {}
+    auxiliary, _ = auxiliary_scope(root, output)
     for lang in ('en', 'de', 'hr'):
         index = output / ('' if lang == 'en' else lang) / 'index.json'
         rows = json.loads(index.read_text(encoding='utf-8'))
@@ -82,6 +84,10 @@ def load_release_articles(root, output):
             raise ValueError('Unexpected language sitemap root: ' + lang)
         for node in tree.findall('s:url', NS):
             url = node.findtext('s:loc', namespaces=NS)
+            if url and unquote(url) in auxiliary[lang]:
+                if key(url) in aliases:
+                    raise ValueError("Article alias overlaps the auxiliary sitemap scope: " + url)
+                continue
             k = article_key(url or '', lang, historical)
             if k in sitemap or k in aliases:
                 raise ValueError('Duplicate or migrated alias in sitemap: ' + str(url))
