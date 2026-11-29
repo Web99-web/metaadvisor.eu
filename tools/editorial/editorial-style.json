@@ -1,4 +1,13 @@
 {
+  "publication_localization": {
+    "hr": "Hrvatski naslov i hrvatski slug.",
+    "de": "Njemački naslov i njemački slug.",
+    "en": "Engleski naslov i engleski slug.",
+    "translationKey": "Isti ključ u tri jezične verzije priče.",
+    "approval": "Nakon stvarnog odobrenja naslova i sluga u jezičnom pregledu zapisati localization_review_sha256 iz localization_guard.review_digest. Hash veže odobrene vrijednosti i ne predstavlja odobrenje sam po sebi.",
+    "exception": "HR ili DE slug jednak EN slugu zahtijeva localization_exception_reason i poveznicu localization_exception_approval na izričito odobrenje.",
+    "scope": "Obvezno za priče obuhvaćene promjenama pri FAST i FULL objavi. Netaknute povijesne priče ne blokiraju novu objavu."
+  },
   "version": 10,
   "social_workflow": {
     "rules_file": "social/rules.json",

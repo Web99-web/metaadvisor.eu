@@ -124,8 +124,10 @@ if ('--force-http' in sys.argv or tested.get('local_http_301_to_200') != len(map
  finally:server.shutdown();server.server_close()
 a,b='a'*40,'b'*40
 import subprocess
+production_baseline='30fceec100a23b308f62c269f116e0591c047326'
+subprocess.run(['git','merge-base','--is-ancestor',production_baseline,'HEAD'],check=True)
 def old_bytes(path):
- return subprocess.check_output(['git','show','HEAD^:'+path])
+ return subprocess.check_output(['git','show',production_baseline+':'+path])
 oldfiles={x['old_path']:old_bytes(x['old_path']).decode('utf-8-sig') for x in routes}
 for x in routes:
  assert hashlib.sha256(old_bytes(x['old_path'])).hexdigest()==x['before_sha256']
