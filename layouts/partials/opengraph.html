@@ -54,6 +54,14 @@
 <meta property="og:image" content="{{ $abs }}">
 <meta property="og:image:secure_url" content="{{ $abs }}">
 <meta property="og:image:type" content="{{ $mime }}">
+{{/* Expose reuse only for editorially credited, explicitly selected MetaAdvisor covers. */}}
+{{ $credit := lower (strings.TrimSpace (default "" .Params.image_credit)) }}
+{{ $cover := urls.Parse $abs }}
+{{ if and .IsPage (or (eq .Section "news") (eq .Type "news")) (or .Params.image_url .Params.featured_image .Params.image .Params.thumbnail) }}
+  {{ if and (in (slice "metaadvisor.eu" "metaadvisor") $credit) (eq $cover.Scheme "https") (eq $cover.Host "metaadvisor.eu") (not .Params.image_license) (not .Params.image_source) (not .Params.image_source_url) }}
+<meta property="metaadvisor:network-image" content="{{ $abs }}">
+  {{ end }}
+{{ end }}
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
