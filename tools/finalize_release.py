@@ -168,6 +168,13 @@ def main():
             old.unlink(); removed.append(old.relative_to(out).as_posix())
     # Use the final English sitemap after the existing URL and taxonomy processing.
     (out / 'sitemap-en.xml').write_bytes((out / 'en' / 'sitemap.xml').read_bytes())
+    sitemap_index = out / 'sitemap.xml'
+    index_bytes = sitemap_index.read_bytes()
+    old_english_location = b'<loc>https://metaadvisor.eu/en/sitemap.xml</loc>'
+    new_english_location = b'<loc>https://metaadvisor.eu/sitemap-en.xml</loc>'
+    if index_bytes.count(old_english_location) != 1 or new_english_location in index_bytes:
+        raise ValueError('Expected exactly one existing English location in the sitemap index')
+    sitemap_index.write_bytes(index_bytes.replace(old_english_location, new_english_location, 1))
     result = {'files_scanned': len(files), 'HTML_JSON_changed': len(changed), 'changed_files': changed, 'generated_wrong_extension_copies_removed': removed, 'original_source_images_removed': 0, 'source_files_written': 0, 'redirects_activated': 0}
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding='utf-8')
