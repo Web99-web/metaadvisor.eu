@@ -131,6 +131,11 @@ def main():
             if len(other['canonical'])!=1 or unquote(other['canonical'][0])!=unquote(target):
                 errors.append(['HTML hreflang target not canonical',rel,target])
     ns = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9', 'x': 'http://www.w3.org/1999/xhtml'}
+    english_root_sitemap = out / 'sitemap-en.xml'
+    if not english_root_sitemap.is_file():
+        errors.append(['missing root English sitemap', 'sitemap-en.xml'])
+    elif english_root_sitemap.read_bytes() != (out / 'en' / 'sitemap.xml').read_bytes():
+        errors.append(['English sitemap bytes differ', 'sitemap-en.xml', 'en/sitemap.xml'])
     sitemap = {}; xml_alts = {}
     for lang in ('en', 'de', 'hr'):
         for node in ET.parse(out / lang / 'sitemap.xml').getroot():

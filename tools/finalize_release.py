@@ -166,6 +166,8 @@ def main():
         if old.exists():
             assert hashlib.sha256(old.read_bytes()).hexdigest() == x['sha256']
             old.unlink(); removed.append(old.relative_to(out).as_posix())
+    # Use the final English sitemap after the existing URL and taxonomy processing.
+    (out / 'sitemap-en.xml').write_bytes((out / 'en' / 'sitemap.xml').read_bytes())
     result = {'files_scanned': len(files), 'HTML_JSON_changed': len(changed), 'changed_files': changed, 'generated_wrong_extension_copies_removed': removed, 'original_source_images_removed': 0, 'source_files_written': 0, 'redirects_activated': 0}
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding='utf-8')
