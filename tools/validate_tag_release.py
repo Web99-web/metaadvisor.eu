@@ -17,6 +17,49 @@ from seo_index_scope import auxiliary_scope
 
 ROOT = Path(__file__).resolve().parents[1]
 DOMAIN = 'https://metaadvisor.eu'
+HOME_URLS = {'en': DOMAIN + '/', 'hr': DOMAIN + '/hr/', 'de': DOMAIN + '/de/'}
+
+
+def blocks_indexing(directive):
+    return bool(re.search(r'\b(?:noindex|none)\b', directive, flags=re.IGNORECASE))
+
+
+def blocking_header_rules(path):
+    if not path.is_file():
+        return []
+    routes = []
+    route = None
+    for line in path.read_text(encoding='utf-8-sig').splitlines():
+        value = line.strip()
+        if not value or value.startswith('#'):
+            continue
+        if not line[0].isspace():
+            route = value
+        elif route and re.match(r'^X-Robots-Tag\s*:', value, flags=re.IGNORECASE) and blocks_indexing(value):
+            pattern = re.escape(route).replace(r'\*', '.*')
+            pattern = re.sub(r':[a-zA-Z_][a-zA-Z_0-9]*', '[^/]+', pattern)
+            routes.append((route, re.compile(pattern)))
+    return routes
+
+
+def protected_index_errors(protected, target_file, heads, sitemap, header_rules):
+    errors = []
+    for url, lang in protected.items():
+        page = heads.get(target_file(url))
+        if not page:
+            errors.append(['protected page missing', url])
+        else:
+            if any(map(blocks_indexing, page['robots'] + page['googlebot'])):
+                errors.append(['protected page blocks indexing', url])
+            if page['alias'] or [unquote(value) for value in page['canonical']] != [unquote(url)]:
+                errors.append(['protected page canonical or redirect incorrect', url, page['canonical']])
+        if sitemap.get(unquote(url)) != lang:
+            errors.append(['protected page missing from its language sitemap', url, lang])
+        path = urlsplit(url).path
+        for route, pattern in header_rules:
+            if any(pattern.fullmatch(value) for value in (url, path, unquote(url), unquote(path))):
+                errors.append(['protected page blocked by artifact X-Robots-Tag', url, route])
+    return errors
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--output', type=Path, required=True)
@@ -82,15 +125,16 @@ def main():
             except (ValueError,TypeError): pass
         return (rel, xpath('//head/link[@rel="canonical"]/@href'),
             [(x.get('hreflang'), x.get('href')) for x in d.xpath('//head/link[@hreflang]')],
-            xpath('//head/meta[@name="robots"]/@content'), d.get('lang'),
+            xpath('//head/meta[translate(@name,"ROBTS","robts")="robots"]/@content'),
+            xpath('//head/meta[translate(@name,"GOLEBT","golebt")="googlebot"]/@content'), d.get('lang'),
             xpath('//a[@href]/@href'), resources,
             bool(xpath('//meta[translate(@http-equiv,"REFSH","refsh")="refresh"]')),
             xpath('//h3[contains(concat(" ",normalize-space(@class)," ")," card-title ")]/a/@href'), [x.text_content().strip() for x in d.xpath('//time[@datetime]')], xpath('//script[@src]/@src'))
     htmlrows = [r for r in manifest if r['path'].endswith('.html')]
     with concurrent.futures.ThreadPoolExecutor(max_workers=16) as pool:
         for i, result in enumerate(pool.map(parse, htmlrows), 1):
-            rel, canon, alts, robots, lang, anchors, resource_links, alias, member_cards, visible_dates, scripts = result
-            heads[rel] = {'canonical': canon, 'alternates': alts, 'robots': robots, 'lang': lang, 'alias': alias}
+            rel, canon, alts, robots, googlebot, lang, anchors, resource_links, alias, member_cards, visible_dates, scripts = result
+            heads[rel] = {'canonical': canon, 'alternates': alts, 'robots': robots, 'googlebot': googlebot, 'lang': lang, 'alias': alias}
             if member_cards: cards[rel] = member_cards
             if rel in alias_targets:
                 if len(canon)!=1 or unquote(canon[0])!=unquote(alias_targets[rel]): errors.append(['article alias canonical incorrect',rel,canon])
@@ -162,14 +206,13 @@ def main():
         for lang,target in cluster:
             peers={(l,unquote(u)) for l,u in xml_alts.get(target,[])}
             if (source_lang,source) not in peers: errors.append(['non-reciprocal hreflang',source,target])
-    wanted = {unquote(x['url']): x['lang'] for x in expected}
+    protected = {x['url']: x['lang'] for x in expected}
+    protected.update((url, lang) for lang, url in HOME_URLS.items())
+    errors.extend(protected_index_errors(protected, target_file, heads, sitemap, blocking_header_rules(out / '_headers')))
+    wanted = {unquote(url): lang for url, lang in protected.items()}
     wanted.update((url, lang) for lang, routes in auxiliary.items() for url in routes)
     if sitemap != wanted:
         errors.append(['sitemap scope or language changed', sorted(sitemap.items() - wanted.items())[:10], sorted(wanted.items() - sitemap.items())[:10]])
-    for row in expected:
-        h = heads.get(target_file(row['url']))
-        if not h: errors.append(['missing expected primary', row['url']]); continue
-        if any('noindex' in x for x in h['robots']): errors.append(['primary unexpectedly noindex', row['url']])
     robots = (out / 'robots.txt').read_text(encoding='utf8')
     if 'Disallow: /tags' in robots or 'Allow: /' not in robots: errors.append(['robots prevents noindex crawling'])
     feeds = [p for p in present if re.match(r'^(?:(?:de|hr)/)?tags/', p) and p.endswith('index.xml')]
@@ -198,6 +241,7 @@ def main():
     if new_links: errors.append(['unresolved internal anchor pairs',len(new_links)])
     if new_assets: errors.append(['unresolved internal resource pairs',len(new_assets)])
     result = {'platform':sys.platform,'linux_build_confirmed':sys.platform=='linux' and (args.report.parent/'linux-build.json').is_file(),'html_checked':len(htmlrows),'sitemap_primary_urls':len(expected),'sitemap_total_urls':len(sitemap),
+        'protected_indexability': {'homepages': HOME_URLS, 'canonical_articles': len(expected)},
         'expected_primary_present':sum(target_file(x['url']) in heads for x in expected),'category_terms':sum(bool(re.fullmatch(r'(?:(?:de|hr)/)?categories/[^/]+/index.html',p)) for p in heads),
         'A_memberships_checked':member_checks,'BC_RSS_generated':0,'compatibility_HTML':len(compatibility_files),
         'unresolved_anchor_pairs':len(links),'unresolved_resource_pairs':len(assets),'new_unresolved_anchor_pairs':len(new_links),'new_unresolved_resource_pairs':len(new_assets),'files':len(manifest),'bytes':sum(x['bytes'] for x in manifest),'errors':errors}
