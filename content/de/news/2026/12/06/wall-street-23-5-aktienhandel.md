@@ -13,7 +13,7 @@ image: "/images/Wall-Street-goes-23-5.jpg"
 thumbnail: "/images/Wall-Street-goes-23-5.jpg"
 image_alt: "Wall Street führt den Aktienhandel an 23 Stunden täglich ein"
 image_credit: "Metaadvisor.eu"
-tags: ["Wall Street", "Nasdaq", "Stock Market", "23/5", "Trading"]
+tags: ["Wall Street"]
 description: "US-Börsen verlängern ihre Handelszeiten nach dem 23/5-Modell und nähern die traditionellen Finanzmärkte einem nahezu ununterbrochenen Handel an."
 summary: "US-Börsen verlängern ihre Handelszeiten nach dem 23/5-Modell und nähern die traditionellen Finanzmärkte einem nahezu ununterbrochenen Handel an."
 categories: ["finance"]

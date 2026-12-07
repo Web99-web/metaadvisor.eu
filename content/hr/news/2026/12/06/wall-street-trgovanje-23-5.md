@@ -13,7 +13,7 @@ image: "/images/Wall-Street-goes-23-5.jpg"
 thumbnail: "/images/Wall-Street-goes-23-5.jpg"
 image_alt: "Wall Street uvodi trgovanje 23 sata dnevno"
 image_credit: "Metaadvisor.eu"
-tags: ["Wall Street", "Nasdaq", "Stock Market", "23/5", "Trading"]
+tags: ["Wall Street"]
 description: "Američke burze proširuju vrijeme trgovanja prema modelu 23/5, približavajući tradicionalna financijska tržišta gotovo neprekidnom trgovanju."
 summary: "Američke burze proširuju vrijeme trgovanja prema modelu 23/5, približavajući tradicionalna financijska tržišta gotovo neprekidnom trgovanju."
 categories: ["finance"]

@@ -13,7 +13,7 @@ image: "/images/Wall-Street-goes-23-5.jpg"
 thumbnail: "/images/Wall-Street-goes-23-5.jpg"
 image_alt: "Wall Street introduces 23-hour stock trading"
 image_credit: "Metaadvisor.eu"
-tags: ["Wall Street", "Nasdaq", "Stock Market", "23/5", "Trading"]
+tags: ["Wall Street"]
 description: "US exchanges are extending trading hours under the 23/5 model, bringing traditional financial markets closer to continuous trading."
 summary: "US exchanges are extending trading hours under the 23/5 model, bringing traditional financial markets closer to continuous trading."
 categories: ["finance"]
