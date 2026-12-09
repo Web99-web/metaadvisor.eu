@@ -11,7 +11,7 @@ import re
 import sys
 from urllib.parse import unquote, urljoin, urlsplit
 import xml.etree.ElementTree as ET
-from release_articles import load_release_articles, article_membership_preserved
+from release_articles import load_release_articles
 from verify_slug_redirects import slug_redirects
 from seo_index_scope import auxiliary_scope
 
@@ -61,22 +61,40 @@ def protected_index_errors(protected, target_file, heads, sitemap, header_rules)
                 errors.append(['protected page blocked by artifact X-Robots-Tag', url, route])
     return errors
 
+TAG_ROUTE = re.compile(r'^/?(?:(?:en|de|hr)/)?tags(?:/|$)', re.IGNORECASE)
+
+def retired_tag_inventory(output, paths):
+    tag_paths = {path for path in paths if TAG_ROUTE.match(unquote(path))}
+    tag_urls = set()
+    for path in paths:
+        if not re.fullmatch(r'sitemap[^/]*\.xml|[^/]+/sitemap[^/]*\.xml', path):
+            continue
+        for node in ET.parse(output / path).iter():
+            for value in (node.text if node.tag.rsplit('}', 1)[-1] == 'loc' else None,
+                          node.get('href')):
+                if value and TAG_ROUTE.match(unquote(urlsplit(value.strip()).path)):
+                    tag_urls.add(value.strip())
+    return tag_paths, tag_urls
+
+def require_no_retired_tags(output):
+    paths = [path.relative_to(output).as_posix() for path in output.rglob('*') if path.is_file()]
+    files, urls = retired_tag_inventory(output, paths)
+    if files or urls:
+        raise ValueError(f'Tag retirement gate failed: {len(files)} files and {len(urls)} sitemap URLs')
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--output', type=Path, required=True)
-    ap.add_argument('--compat-report', type=Path, required=True); ap.add_argument('--report', type=Path, required=True)
+    ap.add_argument('--report', type=Path, required=True)
     ap.add_argument('--require-linux', action='store_true')
     ap.add_argument('--baseline-unresolved', type=Path, help='Explicit saved unresolved pairs; only these exact pre-existing pairs are allowed')
     args = ap.parse_args()
     # lxml is installed in the local QA runtime; the Linux checklist installs the same dependency.
     from lxml import html
-    out = args.output.resolve(); compat = json.loads(args.compat_report.read_text(encoding='utf8'))
+    out = args.output.resolve()
     redirects = slug_redirects(ROOT, out)
     expected = load_release_articles(ROOT, out)
     if not set(redirects.values()).issubset(row["url"] for row in expected):
         raise ValueError("Slug redirect destination is missing from the preferred article inventory")
-    compatibility_files = {x['file'] for x in compat['files']}
-    compat_urls = {x['file']:x['url'] for x in compat['files']}
-    route_canon = {unquote(r['url']):r['canonical'] for e in json.loads((ROOT/'migration/tag-compatibility.json').read_text(encoding='utf8')) for r in e['html_routes']}
     # Reuse directory-entry metadata instead of issuing two extra file stats per path.
     def inventory(directory):
         with os.scandir(directory) as entries:
@@ -135,7 +153,6 @@ def main():
         for i, result in enumerate(pool.map(parse, htmlrows), 1):
             rel, canon, alts, robots, googlebot, lang, anchors, resource_links, alias, member_cards, visible_dates, scripts = result
             heads[rel] = {'canonical': canon, 'alternates': alts, 'robots': robots, 'googlebot': googlebot, 'lang': lang, 'alias': alias}
-            if member_cards: cards[rel] = member_cards
             if rel in alias_targets:
                 if len(canon)!=1 or unquote(canon[0])!=unquote(alias_targets[rel]): errors.append(['article alias canonical incorrect',rel,canon])
                 if not any('noindex' in x for x in robots): errors.append(['article alias must be noindex',rel])
@@ -150,12 +167,7 @@ def main():
             for value in visible_dates:
                 if value and not re.fullmatch(r'\d{2}\.\d{2}\.\d{4}\.',value): errors.append(['reader date is not European format',rel,value])
 
-            if rel in compatibility_files:
-                if not any('noindex' in x for x in robots): errors.append(['compat missing noindex', rel])
-                if alts: errors.append(['compat must not enter hreflang cluster', rel])
-                planned = route_canon.get(unquote(compat_urls[rel]), compat_urls[rel])
-                if len(canon)!=1 or unquote(canon[0])!=unquote(planned): errors.append(['compat canonical differs from route plan',rel])
-            if not alias and rel != '_backup/index.static.html' and rel not in compatibility_files and rel not in alias_targets:
+            if not alias and rel != '_backup/index.static.html' and rel not in alias_targets:
                 if len(canon) != 1 or target_file(canon[0]) != rel:
                     errors.append(['canonical does not identify its page', rel, canon])
             base = canon[0] if canon else DOMAIN + '/' + rel.removesuffix('index.html')
@@ -164,6 +176,8 @@ def main():
                     if not href or href.startswith(('#', 'mailto:', 'tel:', 'javascript:', 'data:')): continue
                     dest = DOMAIN + href if href.startswith('/') and not href.startswith('//') else href if href.startswith(('http://', 'https://')) else urljoin(base, href)
                     parsed = urlsplit(dest)
+                    if bucket is links and parsed.hostname in ('metaadvisor.eu', 'www.metaadvisor.eu') and re.match(r'^/(?:(?:en|de|hr)/)?tags(?:/|$)', unquote(parsed.path)):
+                        errors.append(['internal link to retired tag route', rel, href])
                     if parsed.netloc != 'metaadvisor.eu': continue
                     if target_file(dest) not in present: bucket.add((rel, DOMAIN + parsed.path))
             if i % 3000 == 0: print('Checked HTML', i, flush=True)
@@ -215,22 +229,9 @@ def main():
         errors.append(['sitemap scope or language changed', sorted(sitemap.items() - wanted.items())[:10], sorted(wanted.items() - sitemap.items())[:10]])
     robots = (out / 'robots.txt').read_text(encoding='utf8')
     if 'Disallow: /tags' in robots or 'Allow: /' not in robots: errors.append(['robots prevents noindex crawling'])
-    feeds = [p for p in present if re.match(r'^(?:(?:de|hr)/)?tags/', p) and p.endswith('index.xml')]
-    bc = {unquote(x['url']) for x in json.loads((ROOT/'migration/tag-compatibility.json').read_text(encoding='utf8'))}
-    for p in feeds:
-        if unquote(DOMAIN+'/'+p.removesuffix('index.xml')) in bc: errors.append(['BC feed emitted', p])
-    # Check complete A membership, including synonym unions and pagination, against the saved release model.
-    inventory = ROOT/'migration/expected-A-memberships.json'
-    historical_articles = {unquote(r['url']) for r in json.loads((ROOT/'migration/expected-primary-pages.json').read_text(encoding='utf8'))}
-    new_articles = {unquote(r['url']) for r in expected} - historical_articles
-    member_checks = 0
-    for row in json.loads(inventory.read_text(encoding='utf8')):
-        stem = target_file(row['url']).removesuffix('index.html'); got = set()
-        for path, urls in cards.items():
-            if path == stem+'index.html' or re.fullmatch(re.escape(stem)+r'page/\d+/index.html',path): got.update(unquote(urljoin(DOMAIN+'/',u)) for u in urls)
-        want = set(map(unquote,row['shown_members']))
-        if not article_membership_preserved(got, want, new_articles): errors.append(['A membership changed',row['url'],len(got),len(want)])
-        member_checks += 1
+    tag_paths, tag_sitemap = retired_tag_inventory(out, present)
+    if tag_paths or tag_sitemap:
+        errors.append(['retired tag output', sorted(tag_paths)[:10], sorted(tag_sitemap)[:10]])
     args.report.parent.mkdir(parents=True,exist_ok=True)
     for name, values in [('unresolved-anchors.csv',links),('unresolved-resources.csv',assets)]:
         with (args.report.parent/name).open('w',encoding='utf-8-sig',newline='') as f:
@@ -243,7 +244,7 @@ def main():
     result = {'platform':sys.platform,'linux_build_confirmed':sys.platform=='linux' and (args.report.parent/'linux-build.json').is_file(),'html_checked':len(htmlrows),'sitemap_primary_urls':len(expected),'sitemap_total_urls':len(sitemap),
         'protected_indexability': {'homepages': HOME_URLS, 'canonical_articles': len(expected)},
         'expected_primary_present':sum(target_file(x['url']) in heads for x in expected),'category_terms':sum(bool(re.fullmatch(r'(?:(?:de|hr)/)?categories/[^/]+/index.html',p)) for p in heads),
-        'A_memberships_checked':member_checks,'BC_RSS_generated':0,'compatibility_HTML':len(compatibility_files),
+        'tag_output_files':len(tag_paths),'tag_sitemap_urls':len(tag_sitemap),
         'unresolved_anchor_pairs':len(links),'unresolved_resource_pairs':len(assets),'new_unresolved_anchor_pairs':len(new_links),'new_unresolved_resource_pairs':len(new_assets),'files':len(manifest),'bytes':sum(x['bytes'] for x in manifest),'errors':errors}
     args.report.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf8')
     (args.report.parent/'file-manifest.json').write_text(json.dumps(manifest,ensure_ascii=False),encoding='utf8')
@@ -253,3 +254,4 @@ def main():
     if args.require_linux and sys.platform != 'linux': raise SystemExit('Linux QA required; Windows result cannot satisfy it')
 
 if __name__ == '__main__': main()
+
