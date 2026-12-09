@@ -2,7 +2,7 @@ name: Isolated MetaAdvisor Linux QA
 on:
   push:
     branches: [qa/tag-retirement-20261209]
-    paths: [tools/editorial/qa-tests/test_dec09_public_articles.py]
+    paths: [tools/editorial/qa-tests/test_regular_publication.py]
 permissions:
   contents: read
 jobs:
@@ -28,10 +28,14 @@ jobs:
           python3 -c 'import json,sys; p=json.load(open(sys.argv[1])); assert p["selected_mode"] == "FULL" and not p["publish"]' "$RUNNER_TEMP/qa.json"
           python3 -B tools/editorial/workflow_driver.py build --context "$RUNNER_TEMP/qa.json" --source "$RUNNER_TEMP/qa-source" --output "$RUNNER_TEMP/qa-build"
           python3 -B tools/editorial/qa-tests/test_dec09_public_articles.py "$RUNNER_TEMP/qa-build/public"
+      - name: Test five translated articles through FULL and warm-cache FAST
+        run: python3 -B tools/editorial/qa-tests/test_regular_publication.py
       - name: Show limited diagnostics
         if: always()
         run: |
-          for f in qa-state.json validate.log exact-paths.log future-article-publication.log; do
-            p="$RUNNER_TEMP/qa-build/$f"
+          for dir in qa-build publication-full-build publication-fast-build; do
+          for f in qa-state.json validate.log validation.json exact-paths.log future-article-publication.log; do
+            p="$RUNNER_TEMP/$dir/$f"
             if test -f "$p"; then tail -c 6000 "$p"; fi
+          done
           done
