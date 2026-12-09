@@ -71,7 +71,14 @@
     });
     return result.sort((a, b) => b.score - a.score || String(b.row.date).localeCompare(String(a.row.date)) || a.order - b.order);
   }
-  const engine = { normalize, tokens, prepare, search };
+  const tagKey = value => String(value).normalize('NFC').trim().toLowerCase();
+  function filterTag(docs, tag) {
+    const key = tagKey(tag);
+    if (!key) return [];
+    return docs.filter(doc => (doc.row.tags || []).some(value => tagKey(value) === key))
+      .sort((a, b) => String(b.row.date).localeCompare(String(a.row.date)) || a.order - b.order);
+  }
+  const engine = { normalize, tokens, prepare, search, filterTag };
   if (typeof module !== 'undefined' && module.exports) { module.exports = engine; return; }
   if (typeof document === 'undefined') {
     let data;
@@ -79,7 +86,8 @@
       const m = event.data;
       try {
         if (!data) data = fetch(m.path, { credentials: 'omit' }).then(r => { if (!r.ok) throw Error('Index HTTP ' + r.status); return r.json(); }).then(prepare).catch(e => { data = null; throw e; });
-        const ranked = search(await data, m.query);
+        const docs = await data;
+        const ranked = m.tag ? filterTag(docs, m.tag) : search(docs, m.query);
         const page = Math.max(0, Math.min(m.page || 0, Math.max(0, Math.ceil(ranked.length / 30) - 1)));
         self.postMessage({ id: m.id, total: ranked.length, page, rows: ranked.slice(page * 30, (page + 1) * 30).map(x => {
           const { title, url, date, summary, image } = x.row; return { title, url, date, summary, image };
@@ -115,15 +123,25 @@
       const position = document.createElement('span'); position.textContent = ' ' + (page + 1) + ' / ' + Math.ceil(m.total / 30); pager.append(position);
     }
   }
-  function request(next) {
+  function request(next, tag = selectedTag) {
     serial++;
-    if (!input.value.trim()) { count.textContent = ''; grid.replaceChildren(); pager.replaceChildren(); return; }
+    if (!tag && !input.value.trim()) { count.textContent = ''; grid.replaceChildren(); pager.replaceChildren(); return; }
     count.textContent = words[3];
     try {
       if (!worker) { worker = new Worker('/js/article-search.js'); worker.onmessage = e => render(e.data); worker.onerror = () => { count.textContent = words[4]; worker.terminate(); worker = null; }; }
-      worker.postMessage({ id: serial, query: input.value, page: next, path });
+      worker.postMessage({ id: serial, query: input.value, tag, page: next, path });
     } catch (_) { count.textContent = words[4]; }
   }
+  let selectedTag = '';
+  function openTag() {
+    clearTimeout(timer);
+    selectedTag = new URLSearchParams(location.hash.slice(1)).get('tag') || '';
+    if (selectedTag) input.value = selectedTag;
+    request(0);
+  }
+  window.addEventListener('hashchange', openTag);
+  if (location.hash.startsWith('#tag=')) openTag();
   form.addEventListener('submit', e => { e.preventDefault(); clearTimeout(timer); request(0); });
-  input.addEventListener('input', () => { serial++; clearTimeout(timer); timer = setTimeout(() => request(0), 180); });
+  input.addEventListener('input', () => { if (selectedTag) { selectedTag = ''; history.replaceState(null, '', location.pathname + location.search); } serial++; clearTimeout(timer); timer = setTimeout(() => request(0), 180); });
 })();
+
