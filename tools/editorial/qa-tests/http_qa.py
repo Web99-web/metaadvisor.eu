@@ -2,7 +2,7 @@ from pathlib import Path
 import json,threading,http.server,functools,urllib.request,urllib.parse,hashlib,collections
 from PIL import Image
 from lxml import html
-import os
+import os,re,urllib.error
 w=Path.cwd();o=Path(os.environ['MA_QA_OUTPUT']);p=o/'public';v=json.loads((o/'validation.json').read_text());assert not v['errors']
 class Quiet(http.server.SimpleHTTPRequestHandler):
  extensions_map={**http.server.SimpleHTTPRequestHandler.extensions_map,".webp":"image/webp"}
@@ -12,6 +12,14 @@ prim=json.loads((w/'migration/expected-primary-pages.json').read_text());urls=['
 for lang in ['en','de','hr']:urls += [urllib.parse.urlsplit(x['url']).path for x in prim if x['lang']==lang][:4]
 urls += [urllib.parse.urlsplit(x).path for x in json.loads((w/'.qa-linux/special-urls.json').read_text())]
 for url in urls:
+ if re.match(r'^/(?:(?:en|de|hr)/)?tags(?:/|$)',url):
+  try:
+   with opener.open(base+urllib.parse.quote(urllib.parse.unquote(url),safe='/'),timeout=15) as res:
+    raise AssertionError(('retired tag must be absent at static origin',url,res.status))
+  except urllib.error.HTTPError as error:
+   assert error.code==404,(url,error.code)
+   tests.append({'url':url,'status':404,'scope':'static origin'})
+  continue
  with opener.open(base+urllib.parse.quote(urllib.parse.unquote(url),safe='/'),timeout=15) as res:
   b=res.read();assert res.status==200 and 'text/html' in res.headers['Content-Type'];doc=html.fromstring(b)
   if '/tags/' not in url:

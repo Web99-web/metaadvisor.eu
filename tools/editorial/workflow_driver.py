@@ -114,6 +114,13 @@ def snapshot(root,target,context):
  (qa/'source-approval.json').write_bytes((target/'migration/release-approvals.json').read_bytes())
  context['full_reference_runner_sha256']=digest(qa/'bench/full_reference_runner.py')
  return target
+def require_clean_tag_output(root, output):
+ subprocess.run([sys.executable,'-B','-c',
+                 'import sys; sys.path.insert(0,sys.argv[1]); '
+                 'from pathlib import Path; from validate_tag_release import require_no_retired_tags; '
+                 'require_no_retired_tags(Path(sys.argv[2]))',
+                 str(root/'tools'),str(output)],check=True)
+
 def build(root,source,out,context_file):
  context=json.loads(context_file.read_text(encoding='utf-8'));assert git(root,'rev-parse','HEAD').decode().strip()==context['production_commit']
  subprocess.run([sys.executable,'-B',str(root/'tools/check_release_readiness.py')],cwd=root,check=True)
@@ -126,6 +133,7 @@ def build(root,source,out,context_file):
   assert json.loads((out/'FUTURE-ARTICLES-LINUX.json').read_text())['PASS']
   assert not json.loads((out/'validation.json').read_text())['errors']
   result={'status':'PASS','linux':True,'mode':'FULL','commit':context['production_commit'],'tree':context['production_tree'],'policy_fingerprint':context['policy_fingerprint'],'all_critical_checks_passed':True,'source_changed':False}
+ require_clean_tag_output(work,out/'public')
  rows=[]
  for p in sorted((out/'public').rglob('*')):
   if p.is_symlink():raise ValueError('Artifact symlink')
@@ -147,6 +155,7 @@ def verify_bundle(root,bundle,context_file,receipt_hash):
  current=api('/git/ref/heads/main')['object']['sha'];assert current==context['production_commit'],'Main advanced; refuse stale deployment'
  rows=json.loads(manifest.read_text(encoding='utf-8'))
  unpack_bundle(bundle/'qa-site.tar.gz',bundle/'public',rows,receipt['site_archive_sha256'])
+ require_clean_tag_output(root,bundle/'public')
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('command',choices=('plan','build','verify-bundle'));p.add_argument('--root',type=Path,default=Path.cwd());p.add_argument('--base',default='');p.add_argument('--event',default='push');p.add_argument('--requested',default='AUTO',choices=('AUTO','FULL'));p.add_argument('--context',type=Path,required=True);p.add_argument('--source',type=Path);p.add_argument('--output',type=Path);p.add_argument('--bundle',type=Path);p.add_argument('--receipt-hash');a=p.parse_args()
  if a.command=='plan':plan(a.root,a.base,a.event,a.requested,a.context)

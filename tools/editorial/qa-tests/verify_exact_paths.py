@@ -9,10 +9,14 @@ primary=json.loads((r/'migration/expected-primary-pages.json').read_text(encodin
 for x in primary:
  if not exists(x['url']):errors.append(['exact primary path missing',x['url']])
 routes=json.loads((r/'migration/http-redirects.json').read_text(encoding='utf-8'))
+def tag_path(url):
+ return bool(__import__('re').match(r'^/(?:(?:en|de|hr)/)?tags(?:/|$)',unquote(urlsplit(url).path)))
 for x in routes:
+ if tag_path(x['source']) and tag_path(x['target']) and x.get('activated') is False:
+  continue  # Historical drafts deliberately not deployed by this candidate.
  if not exists(x['target']):errors.append(['exact redirect target missing',x['source'],x['target']])
 legacy=['/de/tags/eu-inc./','/hr/tags/%C4%8Dlanak-50./','/hr/tags/eu-inc./','/tags/eu-inc./','/tags/%C4%8Dlanak-50./']
 for path in legacy:
- if not exists('https://metaadvisor.eu'+path):errors.append(['exact legacy trailing-dot route missing',path])
+ if exists('https://metaadvisor.eu'+path):errors.append(['retired trailing-dot tag rendered',path])
 if a.require_linux and sys.platform!='linux':errors.append(['actual Linux execution required',sys.platform])
-result={'platform':sys.platform,'primary_checked':len(primary),'redirect_targets_checked':len(routes),'specific_legacy_paths_checked':len(legacy),'errors':errors,'exceptions':[],'production_changes':0};(d/'exact-url-validation.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8');print(json.dumps(result,ensure_ascii=False));raise SystemExit(2 if errors else 0)
+result={'platform':sys.platform,'primary_checked':len(primary),'redirect_targets_checked':sum(not (tag_path(x['source']) and tag_path(x['target']) and x.get('activated') is False) for x in routes),'specific_legacy_paths_checked':len(legacy),'errors':errors,'exceptions':[],'production_changes':0};(d/'exact-url-validation.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8');print(json.dumps(result,ensure_ascii=False));raise SystemExit(2 if errors else 0)
