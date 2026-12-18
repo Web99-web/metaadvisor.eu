@@ -1,5 +1,5 @@
 ---
-title: 'EU sanctions KuCoin Global: what Croatian and other EU users need to know before 7 January 2027'
+title: 'EU sanctions KuCoin Global: what EU users need to know before 7 January 2027'
 slug: kucoin-global-eu-sanctions-withdrawal-deadline-january-7-2027
 date: "2026-12-18T00:00:00Z"
 category: exchanges
@@ -12,13 +12,12 @@ tags:
 - KuCoin Global
 - KuCoin EU
 - EU Sanctions
-- Croatia
 - Crypto Exchanges
 - MiCA
 - FMA
 - Crypto Regulation
 - Withdrawals
-description: The EU transaction ban on KuCoin Global applies from 18 December 2026. What does the 7 January 2027 wind-down deadline mean for Croatian and other EU users?
+description: The EU transaction ban on KuCoin Global applies from 18 December 2026. What does the 7 January 2027 wind-down deadline mean for EU users?
 summary: KuCoin Global is listed in the EU’s 22nd sanctions package against Russia. We examine the legal basis, wind-down period, individual withdrawal authorisations and separate status of KuCoin EU.
 categories:
 - exchanges
@@ -28,12 +27,12 @@ image: "/images/exchanges/kucoin-global-eu-transaction-ban.jpg"
 thumbnail: "/images/exchanges/kucoin-global-eu-transaction-ban.jpg"
 image_alt: "Illustration of the EU transaction ban on KuCoin Global."
 image_credit: "Metaadvisor.eu"
-localization_review_sha256: "fcbbdd1b7ae825c953d9335be59d4c5fcbdc2fbf8f1c2ced2752027c41612e25"
+localization_review_sha256: "3e053d9067de3a67d8667a8dfb57bc20f8cf9dbd0c125ff0e03ffcafe3d0eb72"
 ---
 
 ---
 
-**The European Union included KuCoin Global, operated by Peken Global Limited, in its 22nd sanctions package against Russia adopted on 17 December 2026. The transaction ban applies from 18 December, with a transitional period until 7 January 2027 for transactions necessary to terminate existing relationships with the exchange. KuCoin Global urged affected users to withdraw their assets before that date. Croatian and other EU nationals are directly affected, even when they are outside the Union.**
+**The European Union included KuCoin Global, operated by Peken Global Limited, in its 22nd sanctions package against Russia adopted on 17 December 2026. The transaction ban applies from 18 December, with a transitional period until 7 January 2027 for transactions necessary to terminate existing relationships with the exchange. KuCoin Global urged affected users to withdraw their assets before that date. EU nationals are directly affected, even when they are outside the Union.**
 
 KuCoin Global disputes the grounds for its listing and plans a legal challenge. The global exchange must be distinguished from Austrian company KuCoin EU Exchange GmbH, which is not individually named in the new sanctions package but is already subject to separate restrictions imposed by Austria's regulator.
 
@@ -55,13 +54,27 @@ The transitional provision does not generally authorise normal trading until 7 J
 
 {{< support1 >}}
 
-## What does the ban mean for Croatian and other EU users?
+## What does the ban mean for users in the European Union?
 
-The regulation is directly applicable in all member states. Article 13 defines its territorial and personal scope. It covers EU nationals and entities incorporated under member-state law, wherever they are located, as well as activities within the Union under the article's other provisions.
+The regulation is directly applicable in all member states. Article 13 defines its territorial and personal scope, covering nationals of member states and companies incorporated under their laws, wherever they are located.
 
-Croatian nationals do not leave the scope of the regulation simply by travelling outside the EU or using an overseas internet connection. Croatian companies are also covered, including those operating abroad. Non-EU nationals who are within the Union must likewise determine whether the ban applies to them.
+The ban may therefore also apply to EU nationals residing outside the Union and European companies operating in international markets.
 
-According to KuCoin, the measure encompasses deposits and withdrawals and may affect transfers involving European exchanges, banks and payment-service providers. The technical ability to submit an order or the continued availability of an app feature does not determine whether a transaction is permitted. The transition should not be confused with authorisation to continue normal trading.
+According to KuCoin, the measure encompasses deposits and withdrawals and may affect transfers involving European crypto exchanges, banks and payment-service providers. The transitional period allows existing business relationships with the exchange to be terminated.
+
+## Will KuCoin allow users to withdraw their funds?
+
+Although KuCoin Global has urged affected users to withdraw their assets before 7 January 2027, initial information indicates that withdrawing certain cryptocurrencies is already encountering difficulties.
+
+MetaAdvisor has information about a case in which an Avalanche (AVAX) withdrawal was completed successfully, while an attempt to withdraw AAVE tokens was rejected on grounds related to MiCA regulatory compliance.
+
+**It is particularly concerning that one transaction succeeded while another was rejected on the same user account.**
+
+It remains unclear whether restrictions depend on the cryptocurrency, blockchain network, destination platform or other regulatory criteria.
+
+This raises the question of how users will withdraw their assets within the prescribed period if individual transactions can already be rejected.
+
+Source: [KuCoin Global's official statement](https://www.kucoin.com/announcement/en-kucoin-global-statement-on-the-eu-transaction-ban-we-disagree-with-the-decision).
 
 ## A transaction ban is not the same as an asset freeze
 
@@ -85,7 +98,7 @@ The prescribed conditions include demonstrating the necessity of the transaction
 
 The regulation of 17 December, Article 1, point 12(f), also broadened the categories of permitted recipients under Article 5ad(4)(c), including crypto-asset service providers meeting the requirements of Article 59(1) of MiCA. This does not mean that transfers to every exchange or personal wallet are automatically authorised.
 
-Users experiencing login or withdrawal difficulties can document unsuccessful attempts, dates, error messages and official support ticket numbers. In Croatia, HANFA publishes a contact point for sanctions questions falling within its remit: sankcije@hanfa.hr. It can be used to ask about jurisdiction and the applicable procedure; HANFA's competence to decide every individual KuCoin-related application has not been confirmed.
+Users experiencing login or withdrawal difficulties can document unsuccessful attempts, dates, error messages and official support ticket numbers. For questions about the applicable procedure, they can contact the competent authority in their member state. The authority responsible for an individual application should be checked under the applicable rules.
 
 KuCoin Global's official support form is available at [kucoin.com/support/requests](https://www.kucoin.com/support/requests). With increased communications and withdrawal requests, it is especially important to distinguish official support from phishing attempts. Passwords, two-factor authentication codes and private keys should never be sent to unknown parties.
 
@@ -122,7 +135,7 @@ It is essential to distinguish ownership or claims against a platform from the i
 
 The most pressing practical issues are the short transitional period and the possibility that users who rarely log in may not receive or notice the notification in time. Exchanges need to explain procedures for customers with inaccessible accounts, outstanding positions or withdrawal difficulties. Authorities should likewise make information about individual authorisations readily available.
 
-**For Croatian and other EU users, the key distinction is that the ban applies from 18 December. The 7 January date is not its starting date but the end of the special transitional period for terminating existing relationships.**
+**For EU users, the key distinction is that the ban applies from 18 December. The 7 January date is not its starting date but the end of the special transitional period for terminating existing relationships.**
 
 **Follow Metaadvisor.eu for independent news and analysis of cryptocurrency markets, digital assets and European regulation.**
 

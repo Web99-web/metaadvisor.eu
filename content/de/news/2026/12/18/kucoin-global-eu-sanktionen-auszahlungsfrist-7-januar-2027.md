@@ -1,5 +1,5 @@
 ---
-title: 'EU-Sanktionen gegen KuCoin Global: Was Nutzer in Kroatien und der EU vor dem 7. Januar 2027 wissen müssen'
+title: 'EU-Sanktionen gegen KuCoin Global: Was Nutzer in der EU vor dem 7. Januar 2027 wissen müssen'
 slug: kucoin-global-eu-sanktionen-auszahlungsfrist-7-januar-2027
 date: "2026-12-18T00:00:00Z"
 category: exchanges
@@ -12,13 +12,12 @@ tags:
 - KuCoin Global
 - KuCoin EU
 - EU Sanctions
-- Croatia
 - Crypto Exchanges
 - MiCA
 - FMA
 - Crypto Regulation
 - Withdrawals
-description: Das EU-Transaktionsverbot gegen KuCoin Global gilt ab dem 18. Dezember 2026. Was bedeutet die Übergangsfrist bis zum 7. Januar 2027 für Nutzer in Kroatien und der EU?
+description: Das EU-Transaktionsverbot gegen KuCoin Global gilt ab dem 18. Dezember 2026. Was bedeutet die Übergangsfrist bis zum 7. Januar 2027 für Nutzer in der EU?
 summary: KuCoin Global steht im 22. EU-Sanktionspaket gegen Russland. Wir erläutern Rechtsgrundlage, Übergangsfrist, individuelle Auszahlungsgenehmigungen und den gesonderten Status von KuCoin EU.
 categories:
 - exchanges
@@ -28,12 +27,12 @@ image: "/images/exchanges/kucoin-global-eu-transaction-ban.jpg"
 thumbnail: "/images/exchanges/kucoin-global-eu-transaction-ban.jpg"
 image_alt: "Illustration zum EU-Transaktionsverbot gegen KuCoin Global."
 image_credit: "Metaadvisor.eu"
-localization_review_sha256: "90e21a8de31ea3dcf077bffe4c18822b7e00f085d94a69c72a1356a9a73541e7"
+localization_review_sha256: "1ce7eaeedee46b51a93324f0118b73a2774b6a365ad94a1b6bf196f0b7f21f8b"
 ---
 
 ---
 
-**Die Europäische Union hat KuCoin Global, betrieben von Peken Global Limited, in ihr am 17. Dezember 2026 beschlossenes 22. Sanktionspaket gegen Russland aufgenommen. Das Transaktionsverbot gilt ab dem 18. Dezember. Bis zum 7. Januar 2027 besteht eine Übergangsfrist für Transaktionen, die zur Beendigung bestehender Beziehungen mit der Börse erforderlich sind. KuCoin Global forderte betroffene Nutzer auf, ihre Vermögenswerte vor diesem Datum abzuheben. Kroatische und andere EU-Staatsangehörige sind unmittelbar betroffen, auch wenn sie sich außerhalb der Union aufhalten.**
+**Die Europäische Union hat KuCoin Global, betrieben von Peken Global Limited, in ihr am 17. Dezember 2026 beschlossenes 22. Sanktionspaket gegen Russland aufgenommen. Das Transaktionsverbot gilt ab dem 18. Dezember. Bis zum 7. Januar 2027 besteht eine Übergangsfrist für Transaktionen, die zur Beendigung bestehender Beziehungen mit der Börse erforderlich sind. KuCoin Global forderte betroffene Nutzer auf, ihre Vermögenswerte vor diesem Datum abzuheben. EU-Staatsangehörige sind unmittelbar betroffen, auch wenn sie sich außerhalb der Union aufhalten.**
 
 KuCoin Global weist die Gründe für seine Aufnahme in die Sanktionsliste zurück und kündigte rechtliche Schritte an. Die globale Börse ist von der österreichischen KuCoin EU Exchange GmbH zu unterscheiden. Diese wird im neuen Sanktionspaket nicht ausdrücklich genannt, unterliegt jedoch bereits eigenständigen Beschränkungen der österreichischen Aufsicht.
 
@@ -55,13 +54,27 @@ Die Übergangsregelung stellt keine allgemeine Erlaubnis zum regulären Handel b
 
 {{< support1 >}}
 
-## Was bedeutet das Verbot für kroatische und andere EU-Nutzer?
+## Was bedeutet das Verbot für Nutzer in der Europäischen Union?
 
-Die Verordnung gilt unmittelbar in allen Mitgliedstaaten. Artikel 13 bestimmt ihren räumlichen und persönlichen Anwendungsbereich. Er erfasst Staatsangehörige der Mitgliedstaaten und nach deren Recht gegründete Unternehmen unabhängig von ihrem Aufenthaltsort sowie gemäß weiteren Bestimmungen des Artikels Tätigkeiten innerhalb der Union.
+Die Verordnung gilt unmittelbar in allen Mitgliedstaaten. Artikel 13 bestimmt ihren räumlichen und persönlichen Anwendungsbereich. Er erfasst Staatsangehörige der Mitgliedstaaten und nach deren Recht gegründete Unternehmen, unabhängig von ihrem Aufenthaltsort.
 
-Kroatische Staatsangehörige entziehen sich dem Anwendungsbereich nicht allein durch eine Reise in ein Drittland oder die Nutzung eines ausländischen Internetzugangs. Auch kroatische Unternehmen sind erfasst, einschließlich solcher, die im Ausland tätig sind. Drittstaatsangehörige innerhalb der EU müssen ebenfalls prüfen, ob das Verbot auf sie anwendbar ist.
+Das Verbot kann daher auch EU-Staatsangehörige erfassen, die sich außerhalb der Union aufhalten, sowie europäische Unternehmen, die auf internationalen Märkten tätig sind.
 
-Nach Angaben KuCoins betrifft die Maßnahme Ein- und Auszahlungen und kann Transfers unter Beteiligung europäischer Kryptobörsen, Banken und Zahlungsdienstleister beeinflussen. Die technische Möglichkeit, einen Auftrag einzugeben, oder die Verfügbarkeit einer App-Funktion bestimmen für sich genommen nicht, ob eine Transaktion zulässig ist. Die Übergangsfrist darf nicht mit einer Erlaubnis zur Fortsetzung des regulären Handels verwechselt werden.
+Nach Angaben KuCoins betrifft die Maßnahme Ein- und Auszahlungen und kann Transfers unter Beteiligung europäischer Kryptobörsen, Banken und Zahlungsdienstleister beeinflussen. Die Übergangsfrist ermöglicht die Beendigung bestehender Geschäftsbeziehungen mit der Börse.
+
+## Wird KuCoin den Nutzern die Auszahlung ihrer Vermögenswerte ermöglichen?
+
+Obwohl KuCoin Global betroffene Nutzer aufgefordert hat, ihre Vermögenswerte vor dem 7. Januar 2027 abzuheben, deuten erste Informationen darauf hin, dass bei der Auszahlung einzelner Kryptowährungen bereits Schwierigkeiten auftreten.
+
+MetaAdvisor verfügt über Informationen zu einem Fall, in dem eine Auszahlung von Avalanche (AVAX) erfolgreich abgeschlossen wurde, während der Versuch, AAVE-Token abzuheben, mit einem Hinweis auf die Einhaltung der MiCA-Regulierung abgelehnt wurde.
+
+**Besonders besorgniserregend ist, dass eine Transaktion erfolgreich war, während eine andere auf demselben Nutzerkonto abgelehnt wurde.**
+
+Bislang ist unklar, ob die Beschränkungen von der Kryptowährung, dem Blockchain-Netzwerk, der Zielplattform oder anderen regulatorischen Kriterien abhängen.
+
+Damit stellt sich die Frage, wie Nutzer ihre Vermögenswerte innerhalb der vorgesehenen Frist abheben sollen, wenn einzelne Transaktionen bereits jetzt abgelehnt werden können.
+
+Quelle: [Offizielle Stellungnahme von KuCoin Global](https://www.kucoin.com/announcement/en-kucoin-global-statement-on-the-eu-transaction-ban-we-disagree-with-the-decision).
 
 ## Ein Transaktionsverbot ist keine Vermögenssperre
 
@@ -85,7 +98,7 @@ Zu den Voraussetzungen gehört unter anderem, dass die Notwendigkeit der Transak
 
 Mit Artikel 1 Nummer 12 Buchstabe f der Verordnung vom 17. Dezember wurde außerdem der Kreis zulässiger Empfänger nach Artikel 5ad Absatz 4 Buchstabe c erweitert, darunter Anbieter von Kryptowerte-Dienstleistungen, die die Voraussetzungen des Artikels 59 Absatz 1 der MiCA-Verordnung erfüllen. Dies bedeutet nicht, dass Transfers zu jeder Kryptobörse oder privaten Wallet automatisch genehmigt sind.
 
-Nutzer mit Anmelde- oder Auszahlungsproblemen können fehlgeschlagene Versuche, Datum, Fehlermeldung und Nummer des offiziellen Supporttickets dokumentieren. In Kroatien hat die Finanzaufsicht HANFA für Sanktionsfragen in ihrem Zuständigkeitsbereich die Kontaktadresse sankcije@hanfa.hr veröffentlicht. Sie kann als Anlaufstelle für Fragen zur Zuständigkeit und zum Verfahren dienen; es ist nicht bestätigt, dass HANFA über jeden individuellen KuCoin-Antrag entscheidet.
+Nutzer mit Anmelde- oder Auszahlungsproblemen können fehlgeschlagene Versuche, Datum, Fehlermeldung und Nummer des offiziellen Supporttickets dokumentieren. Bei Fragen zum einschlägigen Verfahren können sie sich an die zuständige Behörde ihres Mitgliedstaats wenden. Die Zuständigkeit für einen individuellen Antrag ist anhand der geltenden Vorschriften zu prüfen.
 
 Das offizielle Supportformular von KuCoin Global ist unter [kucoin.com/support/requests](https://www.kucoin.com/support/requests) erreichbar. Bei einer erhöhten Zahl von Mitteilungen und Auszahlungsanträgen ist es besonders wichtig, offiziellen Support von Phishing-Versuchen zu unterscheiden. Passwörter, Zwei-Faktor-Codes und private Schlüssel dürfen niemals an unbekannte Personen weitergegeben werden.
 
@@ -122,7 +135,7 @@ Entscheidend ist die Unterscheidung zwischen Eigentum beziehungsweise Ansprüche
 
 Bei KuCoin sind die kurze Übergangsfrist und das Risiko, dass selten aktive Nutzer die Mitteilung nicht rechtzeitig erhalten oder bemerken, besonders problematisch. Die Börse muss transparent erklären, welche Verfahren für Kunden mit nicht zugänglichen Konten, offenen Positionen oder Auszahlungsproblemen gelten. Ebenso wichtig sind leicht zugängliche Informationen der Behörden über individuelle Genehmigungen.
 
-**Für kroatische und andere EU-Nutzer ist entscheidend, dass das Verbot bereits ab dem 18. Dezember gilt. Der 7. Januar markiert nicht seinen Beginn, sondern das Ende der besonderen Übergangsfrist zur Beendigung bestehender Beziehungen.**
+**Für EU-Nutzer ist entscheidend, dass das Verbot bereits ab dem 18. Dezember gilt. Der 7. Januar markiert nicht seinen Beginn, sondern das Ende der besonderen Übergangsfrist zur Beendigung bestehender Beziehungen.**
 
 **Folgen Sie Metaadvisor.eu für unabhängige Nachrichten und Analysen zu Kryptomärkten, digitalen Vermögenswerten und europäischer Regulierung.**
 

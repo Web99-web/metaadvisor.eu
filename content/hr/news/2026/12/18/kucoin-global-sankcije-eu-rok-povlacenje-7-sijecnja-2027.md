@@ -1,5 +1,5 @@
 ---
-title: "EU uveo sankcije protiv KuCoin Globala: što hrvatski i ostali europski korisnici moraju znati prije 7. siječnja 2027.?"
+title: "EU uveo sankcije protiv KuCoin Globala: što korisnici u EU-u moraju znati prije 7. siječnja 2027.?"
 slug: "kucoin-global-sankcije-eu-rok-povlacenje-7-sijecnja-2027"
 date: "2026-12-18T00:00:00Z"
 category: "exchanges"
@@ -7,8 +7,8 @@ translationKey: "kucoin-global-eu-sanctions-withdrawal-deadline-2027-01-07"
 editorial_source: "Council of the European Union; Council Regulations (EU) 2026/2846, 2026/1848 and 833/2014; KuCoin Global; KuCoin EU Exchange GmbH; Austrian FMA; HANFA; The Block; KuCoin CEO community letter"
 source_url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846"
 author: "Metaadvisor.eu"
-tags: ["KuCoin", "KuCoin Global", "KuCoin EU", "EU Sanctions", "Croatia", "Crypto Exchanges", "MiCA", "FMA", "Crypto Regulation", "Withdrawals"]
-description: "EU od 18. prosinca 2026. zabranjuje transakcije s KuCoin Globalom. Rok za prestanak postojećih odnosa je 7. siječnja 2027. Što uredba znači za hrvatske i ostale EU korisnike?"
+tags: ["KuCoin", "KuCoin Global", "KuCoin EU", "EU Sanctions", "Crypto Exchanges", "MiCA", "FMA", "Crypto Regulation", "Withdrawals"]
+description: "EU od 18. prosinca 2026. zabranjuje transakcije s KuCoin Globalom. Rok za prestanak postojećih odnosa je 7. siječnja 2027. Što uredba znači za korisnike u EU-u?"
 summary: "KuCoin Global obuhvaćen je 22. paketom sankcija EU-a protiv Rusije. Provjerili smo pravnu osnovu zabrane, prijelazni rok, mogućnost pojedinačnog odobrenja za povlačenje i zaseban status austrijskog KuCoin EU-a."
 categories: ["exchanges"]
 image_url: "/images/exchanges/kucoin-global-eu-transaction-ban.jpg"
@@ -17,12 +17,12 @@ image: "/images/exchanges/kucoin-global-eu-transaction-ban.jpg"
 thumbnail: "/images/exchanges/kucoin-global-eu-transaction-ban.jpg"
 image_alt: "Ilustracija zabrane transakcija s KuCoin Globalom u EU-u."
 image_credit: "Metaadvisor.eu"
-localization_review_sha256: "b75aa6847a4d21f378b61dac025524bdf3f2e427b07618e54c924fe46f230d73"
+localization_review_sha256: "7f8be7ee9c4528656b84ccb963b1bd04c73ecca2e10684929b0d55637f2ec5e6"
 ---
 
 ---
 
-**Europska unija uvrstila je KuCoin Global, kojim upravlja Peken Global Limited, u 22. paket sankcija protiv Rusije, donesen 17. prosinca 2026. Zabrana transakcija počinje se primjenjivati 18. prosinca, a pogođeni korisnici imaju prijelazni rok do 7. siječnja 2027. za transakcije potrebne za prestanak postojećih odnosa s burzom. KuCoin Global pozvao ih je da povuku sredstva prije tog datuma. Mjera izravno obuhvaća hrvatske državljane i druge državljane EU-a, čak i kada borave izvan teritorija Unije.**
+**Europska unija uvrstila je KuCoin Global, kojim upravlja Peken Global Limited, u 22. paket sankcija protiv Rusije, donesen 17. prosinca 2026. Zabrana transakcija počinje se primjenjivati 18. prosinca, a pogođeni korisnici imaju prijelazni rok do 7. siječnja 2027. za transakcije potrebne za prestanak postojećih odnosa s burzom. KuCoin Global pozvao ih je da povuku sredstva prije tog datuma. Mjera izravno obuhvaća državljane EU-a, čak i kada borave izvan teritorija Unije.**
 
 KuCoin Global odbacuje navode na temelju kojih je uvršten na popis i najavljuje pravno osporavanje odluke. Posebno je važno razlikovati globalnu burzu od austrijskog društva KuCoin EU Exchange GmbH, koje nije poimenično navedeno u tom paketu sankcija, ali se već nalazi pod zasebnim ograničenjima austrijskog regulatora.
 
@@ -44,13 +44,27 @@ Prijelazna odredba nije opće dopuštenje za redovno trgovanje do 7. siječnja. 
 
 {{< support1 >}}
 
-## Što zabrana znači za hrvatske i ostale EU korisnike?
+## Što zabrana znači za korisnike u Europskoj uniji?
 
-Uredba je izravno primjenjiva u svim državama članicama. Člankom 13. utvrđen je njezin teritorijalni i osobni doseg. Obuhvaćeni su državljani država članica i društva osnovana prema njihovom pravu, neovisno o tome gdje se nalaze, ali i aktivnosti unutar Unije prema drugim odredbama istog članka.
+Uredba je izravno primjenjiva u svim državama članicama. Člankom 13. utvrđen je njezin teritorijalni i osobni doseg, koji obuhvaća državljane država članica i poduzeća osnovana prema njihovom pravu, neovisno o tome gdje se nalaze.
 
-Hrvatski državljanin ne izlazi iz područja primjene uredbe samim putovanjem u državu izvan EU-a ili uporabom inozemnog internetskog pristupa. Hrvatska poduzeća također su obuhvaćena, uključujući ona koja posluju izvan Unije. Osobe koje nisu državljani EU-a, ali se nalaze na teritoriju Unije, također trebaju utvrditi primjenjuje li se zabrana na njihov slučaj.
+Zabrana se stoga može primjenjivati i na državljane EU-a koji borave izvan Unije te na europska poduzeća koja posluju na međunarodnim tržištima.
 
-Prema KuCoinovu priopćenju, mjera uključuje uplate i isplate te može utjecati na prijenose u kojima sudjeluju europske kriptoburze, banke i pružatelji platnih usluga. To znači da tehnička mogućnost zadavanja naloga ili činjenica da je neka funkcionalnost još dostupna u aplikaciji ne određuju same po sebi je li transakcija dopuštena. Prijelazno razdoblje treba razlikovati od odobrenja za nastavak redovnog trgovanja.
+Prema KuCoinovu priopćenju, mjera uključuje uplate i isplate te može utjecati na prijenose u kojima sudjeluju europske kriptoburze, banke i pružatelji platnih usluga. Prijelazno razdoblje omogućuje prestanak postojećih poslovnih odnosa s burzom.
+
+## Hoće li KuCoin korisnicima omogućiti povlačenje sredstava?
+
+Iako je KuCoin Global pozvao pogođene korisnike da povuku sredstva prije 7. siječnja 2027., prve informacije pokazuju da povlačenje pojedinih kriptovaluta već nailazi na poteškoće.
+
+MetaAdvisor ima informaciju o slučaju u kojem je povlačenje Avalanchea (AVAX) uspješno izvršeno, dok je pokušaj povlačenja AAVE tokena odbijen uz obrazloženje povezano s regulatornom usklađenošću prema MiCA-i.
+
+**Posebno zabrinjava činjenica da je jedna transakcija uspješno izvršena, dok je druga odbijena na istom korisničkom računu.**
+
+Zasad nije poznato primjenjuju li se ograničenja ovisno o kriptovaluti, blockchain mreži, odredišnoj platformi ili drugim regulatornim kriterijima.
+
+Postavlja se pitanje kako će korisnici povući svoja sredstva unutar predviđenog roka ako im pojedine transakcije već sada mogu biti odbijene.
+
+Izvor: [službeno priopćenje KuCoin Globala](https://www.kucoin.com/announcement/en-kucoin-global-statement-on-the-eu-transaction-ban-we-disagree-with-the-decision).
 
 ## Zabrana transakcija nije isto što i zamrzavanje imovine
 
@@ -74,7 +88,7 @@ Za takvo odobrenje potrebno je ispuniti propisane uvjete, među ostalim opravdat
 
 Uredbom od 17. prosinca, člankom 1. točkom 12. podtočkom (f), proširen je i krug dopuštenih primatelja sredstava iz članka 5ad stavka 4. točke (c), uključujući pružatelje usluga povezanih s kriptoimovinom koji ispunjavaju uvjete iz članka 59. stavka 1. MiCA-e. To ne znači da su prijenosi na bilo koju burzu ili privatni novčanik automatski odobreni.
 
-Korisnici s problemom prijave ili isplate mogu evidentirati neuspjele pokušaje, datum, prikazanu poruku i broj zahtjeva službenoj korisničkoj podršci. U Hrvatskoj je HANFA objavila kontakt-točku za pitanja sankcijskih režima iz svojeg djelokruga: sankcije@hanfa.hr. Ona može poslužiti kao mjesto za upit o nadležnosti i primjenjivom postupku; nije potvrđeno da će upravo HANFA biti tijelo koje odlučuje o svakom pojedinačnom zahtjevu povezanom s KuCoinom.
+Korisnici s problemom prijave ili isplate mogu evidentirati neuspjele pokušaje, datum, prikazanu poruku i broj zahtjeva službenoj korisničkoj podršci. Za pitanja o primjenjivom postupku mogu se obratiti nadležnom tijelu svoje države članice. Nadležnost za pojedinačni zahtjev treba provjeriti prema primjenjivim pravilima.
 
 Službeni obrazac za podršku KuCoin Globalu dostupan je na [kucoin.com/support/requests](https://www.kucoin.com/support/requests). U slučaju povećanog broja obavijesti i zahtjeva za povlačenje sredstava, posebno je važno razlikovati službenu podršku od pokušaja krađe podataka. Lozinke, kodove za dvofaktorsku autentifikaciju i privatne ključeve ne treba slati nepoznatim osobama.
 
@@ -111,7 +125,7 @@ Posebno je važno prepoznati razliku između vlasništva odnosno potraživanja p
 
 U slučaju KuCoina najveći su praktični problem kratak prijelazni rok i mogućnost da korisnici koji rijetko pristupaju računima ne prime ili ne uoče obavijest na vrijeme. Upravo zato je važno da burza jasno objasni postupak za korisnike koji imaju nedostupne račune, nenamirene pozicije ili poteškoće s povlačenjem. Jednako je važno da nadležna tijela daju dostupne upute o mogućnosti pojedinačnih odobrenja.
 
-**Za hrvatske i ostale europske korisnike najvažnije je razumjeti da se zabrana počinje primjenjivati već 18. prosinca, a 7. siječnja nije datum početka zabrane nego kraj posebnog prijelaznog roka za okončanje postojećih odnosa.**
+**Za korisnike u EU-u najvažnije je razumjeti da se zabrana počinje primjenjivati već 18. prosinca, a 7. siječnja nije datum početka zabrane nego kraj posebnog prijelaznog roka za okončanje postojećih odnosa.**
 
 **Pratite Metaadvisor.eu za neovisne vijesti i analize kriptotržišta, digitalne imovine i europske regulative.**
 
