@@ -1,32 +1,34 @@
 ---
-title: "SpaceX und Broadcom entwickeln einen eigenen KI-Chip: Neue Herausforderung für Nvidia?"
+title: "Entwickeln SpaceX und Broadcom einen KI-Chip? Elon Musk dementiert Reuters-Bericht"
 slug: "spacex-broadcom-ki-chip-herausforderung-fuer-nvidia"
 date: "2026-12-17T17:00:00Z"
 category: "ai"
 translationKey: "spacex-broadcom-custom-ai-chip-2026-12"
-editorial_source: "Reuters, December 16, 2026; Broadcom investor relations, September 2, October 26 and December 9, 2026"
+editorial_source: "Reuters, December 16, 2026; Broadcom investor relations, September 2, October 26 and December 9, 2026; Reuters updated report, Musk denial on X"
 source_url: "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/"
 author: "Metaadvisor.eu"
 image_url: "/images/AI-general/spacex-broadcom-ai-chip.jpg"
 featured_image: "/images/AI-general/spacex-broadcom-ai-chip.jpg"
 image: "/images/AI-general/spacex-broadcom-ai-chip.jpg"
 thumbnail: "/images/AI-general/spacex-broadcom-ai-chip.jpg"
-image_alt: "Illustration der Zusammenarbeit von SpaceX und Broadcom bei der Entwicklung eines KI-Prozessors."
+image_alt: "Illustration zur Frage eines möglichen KI-Chips von SpaceX und Broadcom."
 image_credit: "Metaadvisor.eu"
 tags: ["SpaceX", "Broadcom", "AVGO", "Nvidia", "TSMC", "AI Chips", "Semiconductors", "Artificial Intelligence"]
-description: "Nach Informationen mit dem Projekt vertrauter Quellen entwickeln SpaceX und Broadcom einen spezialisierten KI-Prozessor, der die Abhängigkeit von Nvidia verringern könnte. Eine Fertigung wird für 2028 oder später erwogen."
-summary: "Nach Informationen mit dem Projekt vertrauter Quellen entwickeln SpaceX und Broadcom einen spezialisierten KI-Prozessor, der die Abhängigkeit von Nvidia verringern könnte. Eine Fertigung wird für 2028 oder später erwogen."
+description: "Reuters berichtete am 16. Dezember über ein mögliches KI-Chip-Projekt von SpaceX und Broadcom. Elon Musk dementierte den Bericht auf X; die Zusammenarbeit bleibt unbestätigt."
+summary: "Reuters berichtete am 16. Dezember über ein mögliches KI-Chip-Projekt von SpaceX und Broadcom. Elon Musk dementierte den Bericht auf X; die Zusammenarbeit bleibt unbestätigt."
 categories: ["ai"]
-localization_review_sha256: "2c38f5bb1a58b6158bf861593c6572820c596402d39422cb3118e1bc40b703ac"
+localization_review_sha256: "b53f1c467ce07b873e008ae6a7b43ef40f9cb53f14594c6ae42f4b9911c4eb27"
 ---
 
 *Das Titelbild dient der Illustration.*
 
-**SpaceX, das Unternehmen von Elon Musk, arbeitet nach Informationen mit dem Projekt vertrauter Quellen gemeinsam mit Broadcom an der Entwicklung eines eigenen Prozessors für künstliche Intelligenz. Das Projekt könnte die Abhängigkeit von SpaceX von Nvidia verringern und die Kräfteverhältnisse auf dem weltweiten Markt für KI-Chips weiter verändern.**
+**Reuters berichtete am 16. Dezember unter Berufung auf zwei mit den Plänen vertraute Personen, SpaceX könne gemeinsam mit Broadcom einen eigenen KI-Chip entwickeln. Elon Musk dementierte den Bericht kurz darauf auf X mit den Worten „not true“, ohne weitere Erläuterung. Falls das Projekt realisiert würde, könnte es die Abhängigkeit von Nvidia verringern und den weltweiten KI-Chip-Markt verändern. Die Zusammenarbeit bleibt unbestätigt.**
 
-Nach den vorliegenden Informationen könnte die Produktion frühestens Mitte 2028 beginnen, während das Prozessordesign möglicherweise erst 2029 fertiggestellt sein wird. Als potenzieller Hersteller wird der taiwanische Konzern TSMC genannt, nicht Terafab, das gemeinsame Fertigungsprojekt von Tesla und SpaceX. Die Unternehmen haben die Zusammenarbeit bislang nicht offiziell bestätigt, TSMC lehnte eine Stellungnahme ab.
+Den von Reuters zitierten Quellen zufolge könnte die Produktion bei einer Realisierung des Projekts frühestens Mitte 2028 beginnen, während das Design möglicherweise erst 2029 fertig wäre. Als möglicher Hersteller wurde der taiwanische Konzern TSMC genannt, statt Terafab, dem gemeinsamen Fertigungsprojekt von Tesla und SpaceX. Laut Reuters reagierten SpaceX, Broadcom und Nvidia zunächst nicht auf Anfragen; TSMC lehnte eine Stellungnahme ab. Die berichteten Pläne könnten sich noch ändern. Bei der Überprüfung am 18. Dezember wurde keine weitere offizielle Bestätigung der Zusammenarbeit gefunden.
 
-## Warum möchte SpaceX einen eigenen KI-Chip?
+**Redaktioneller Hinweis — 18.12.2026:** Dieser Artikel wurde um Musks Dementi des Reuters-Berichts ergänzt. Die ursprüngliche Fassung enthielt das Dementi nicht.
+
+## Warum könnte SpaceX einen eigenen KI-Chip wollen?
 
 Die Entwicklung künstlicher Intelligenz ist längst nicht mehr nur ein Wettbewerb um die Qualität von Sprachmodellen. Die Verfügbarkeit von Recheninfrastruktur, Stromverbrauch, Prozessorpreise und die Kontrolle über Lieferketten spielen eine immer größere Rolle. Ein Unternehmen, das ausschließlich Prozessoren eines externen Anbieters einsetzt, ist von dessen Fertigungskapazitäten, Preisen und Entwicklungstempo bei neuen Chipgenerationen abhängig.
 
@@ -77,11 +79,12 @@ Langfristig könnte der Markt deutlich vielfältiger werden, ohne dass ein Herst
 ## Unsere Einschätzung (Metaadvisor)
 
 * **Der größte technologische Wettbewerb findet nicht mehr nur zwischen KI-Modellen statt, sondern zunehmend zwischen den Infrastrukturen, auf denen sie laufen.**
+* **Der Reuters-Bericht ist zusammen mit Musks ausdrücklichem Dementi zu betrachten; das mögliche Projekt bleibt unbestätigt.**
 * Broadcom ist im Bereich spezialisierter KI-Prozessoren und Netzwerklösungen strategisch positioniert, wie seine Geschäftszahlen zeigen.
 * Die Entwicklung eigener Chips kann die Abhängigkeit von einzelnen Anbietern verringern, garantiert aber keine niedrigeren Gesamtkosten.
 * Ein eigenes Chipdesign bedeutet nicht zwangsläufig eine eigene Fertigung.
-* Die möglichen Zeitpläne für 2028 und 2029 verdeutlichen, wie langwierig und anspruchsvoll die Entwicklung fortschrittlicher Halbleiter ist.
-* Der Projektwert, die Prozessorleistung und die konkreten Einsatzgebiete wurden noch nicht bekannt gegeben.
+* Die von Reuters genannten möglichen Zeitpläne für 2028 und 2029 verdeutlichen, wie lange die Entwicklung fortschrittlicher Halbleiter dauern könnte.
+* Sollte das Projekt zustande kommen, müssten sein Wert, die Prozessorleistung und die konkreten Einsatzgebiete noch bestätigt werden.
 
 In den kommenden Jahren könnten sich Technologieunternehmen zunehmend dadurch unterscheiden, wie viel ihrer Recheninfrastruktur sie selbst kontrollieren. Die tatsächlichen wirtschaftlichen Auswirkungen eines eigenen KI-Chips lassen sich jedoch erst beurteilen, wenn seine Kosten, technischen Eigenschaften und die Bedingungen für den kommerziellen Einsatz bekannt sind.
 
@@ -89,7 +92,7 @@ In den kommenden Jahren könnten sich Technologieunternehmen zunehmend dadurch u
 
 <small style="color:#757575; font-size:12px; font-weight:400; font-style:normal;">In collaboration with AI.</small>
 
-**Hinweis:** Die Informationen zur Zusammenarbeit beruhen auf dem Reuters-Bericht vom 16. Dezember und nicht auf einer offiziellen Bestätigung der Unternehmen. Die Finanzzahlen stammen aus veröffentlichten Berichten Broadcoms. Der Inhalt dient der Information und stellt keine Anlageberatung dar.
+**Hinweis:** Der Reuters-Bericht vom 16. Dezember wurde nachträglich um Musks Dementi ergänzt. Die Analyse des möglichen Projekts ist bedingt. Die Finanzzahlen stammen aus veröffentlichten Berichten Broadcoms. Der Inhalt dient der Information und stellt keine Anlageberatung dar.
 
 <!-- Redaktionelle Quellen (im Artikel nicht sichtbar):
 https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/

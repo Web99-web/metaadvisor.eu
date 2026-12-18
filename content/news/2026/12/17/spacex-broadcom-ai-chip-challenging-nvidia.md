@@ -1,32 +1,34 @@
 ---
-title: "SpaceX and Broadcom are developing their own AI chip: a new challenge for Nvidia?"
+title: "SpaceX and Broadcom Developing an AI Chip? Elon Musk Denies Reuters Report"
 slug: "spacex-broadcom-ai-chip-challenging-nvidia"
 date: "2026-12-17T17:00:00Z"
 category: "ai"
 translationKey: "spacex-broadcom-custom-ai-chip-2026-12"
-editorial_source: "Reuters, December 16, 2026; Broadcom investor relations, September 2, October 26 and December 9, 2026"
+editorial_source: "Reuters, December 16, 2026; Broadcom investor relations, September 2, October 26 and December 9, 2026; Reuters updated report, Musk denial on X"
 source_url: "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/"
 author: "Metaadvisor.eu"
 image_url: "/images/AI-general/spacex-broadcom-ai-chip.jpg"
 featured_image: "/images/AI-general/spacex-broadcom-ai-chip.jpg"
 image: "/images/AI-general/spacex-broadcom-ai-chip.jpg"
 thumbnail: "/images/AI-general/spacex-broadcom-ai-chip.jpg"
-image_alt: "Illustration of the collaboration between SpaceX and Broadcom on an AI processor."
+image_alt: "Illustration of the question of a possible SpaceX and Broadcom AI chip."
 image_credit: "Metaadvisor.eu"
 tags: ["SpaceX", "Broadcom", "AVGO", "Nvidia", "TSMC", "AI Chips", "Semiconductors", "Artificial Intelligence"]
-description: "According to sources familiar with the project, SpaceX and Broadcom are developing a specialised AI processor that could reduce SpaceX’s dependence on Nvidia. Production is being considered for 2028 or later."
-summary: "According to sources familiar with the project, SpaceX and Broadcom are developing a specialised AI processor that could reduce SpaceX’s dependence on Nvidia. Production is being considered for 2028 or later."
+description: "Reuters reported a possible SpaceX–Broadcom AI chip project on December 16. Elon Musk denied the report on X; the collaboration remains unconfirmed."
+summary: "Reuters reported a possible SpaceX–Broadcom AI chip project on December 16. Elon Musk denied the report on X; the collaboration remains unconfirmed."
 categories: ["ai"]
-localization_review_sha256: "3a548b67d98d7586dfc9a565c7b084202778b8fe5d764ace5dc57393a7794561"
+localization_review_sha256: "4c5fbb77299e325d0c74693ed948295c4c2862673a69f2f55af49d75630ccc15"
 ---
 
 *The cover image is illustrative.*
 
-**SpaceX, Elon Musk’s company, is working with Broadcom on the development of its own artificial intelligence processor, according to sources familiar with the project. The project could reduce SpaceX’s dependence on Nvidia and further reshape the balance of power in the global AI chip market.**
+**Reuters reported on December 16, citing two people familiar with the plans, that SpaceX might be developing its own AI chip with Broadcom. Elon Musk subsequently denied the report on X, writing “not true” without further explanation. If realised, such a project could reduce SpaceX’s reliance on Nvidia and reshape the global AI chip market. The collaboration remains unconfirmed.**
 
-According to available information, production could start in mid-2028 at the earliest, while the processor design might not be ready until 2029. Taiwan’s TSMC has been mentioned as a potential manufacturer, rather than Terafab, the joint manufacturing project between Tesla and SpaceX. The companies have not officially confirmed the collaboration, and TSMC declined to comment.
+According to the sources cited by Reuters, if the project proceeds, production could start in mid-2028 at the earliest, while the design might not be ready until 2029. Taiwan’s TSMC was mentioned as a possible manufacturer rather than Terafab, the joint Tesla and SpaceX manufacturing project. Reuters reported that SpaceX, Broadcom and Nvidia did not immediately respond to requests for comment; TSMC declined to comment. The reported plans could still change. As of the December 18 review, no additional official confirmation of the collaboration was located.
 
-## Why does SpaceX want its own AI chip?
+**Editorial update — December 18, 2026:** This article has been updated to include Musk’s denial of the Reuters report. The initial version omitted the denial.
+
+## Why might SpaceX want its own AI chip?
 
 The development of artificial intelligence is no longer merely a competition over the quality of language models. Access to computing infrastructure, electricity consumption, processor prices and control over supply chains are becoming increasingly important. A company that relies exclusively on processors from an external supplier depends on its production capacity, pricing and the pace at which new generations of chips are developed.
 
@@ -77,11 +79,12 @@ In the longer term, the market could become considerably more diverse without on
 ## Our perspective (Metaadvisor)
 
 * **The biggest technological battle is no longer confined to AI models, but increasingly concerns the infrastructure on which they run.**
+* **Reuters’ report must be considered alongside Musk’s explicit denial; the possible project remains unconfirmed.**
 * Broadcom is strategically positioned in specialised AI processors and networking solutions, as demonstrated by its financial results.
 * Developing proprietary chips can reduce reliance on individual suppliers, but does not guarantee lower overall costs.
 * Proprietary chip design does not necessarily mean proprietary manufacturing.
-* The possible 2028 and 2029 timelines illustrate how lengthy and demanding advanced semiconductor development is.
-* The project’s value, processor performance and specific applications have yet to be disclosed.
+* The possible 2028 and 2029 timelines cited by Reuters illustrate how long advanced semiconductor development could take.
+* If the project materialises, its value, processor performance and specific applications will still need confirmation.
 
 In the coming years, technology companies may increasingly differentiate themselves by how much of their computing infrastructure they control. However, the actual economic impact of developing a proprietary AI chip can only be assessed when its costs, technical specifications and commercial deployment conditions become known.
 
@@ -89,7 +92,7 @@ In the coming years, technology companies may increasingly differentiate themsel
 
 <small style="color:#757575; font-size:12px; font-weight:400; font-style:normal;">In collaboration with AI.</small>
 
-**Note:** Information about the collaboration is based on Reuters’ report of 16 December, rather than official confirmation by the companies. The financial figures come from Broadcom’s published reports. The content is for informational purposes and does not constitute investment advice.
+**Note:** Reuters’ December 16 report was subsequently updated with Musk’s denial. The analysis of the possible project is conditional. The financial figures come from Broadcom’s published reports. The content is for informational purposes and does not constitute investment advice.
 
 <!-- Editorial sources (not displayed in the article):
 https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/

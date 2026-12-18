@@ -1,32 +1,34 @@
 ---
-title: "SpaceX i Broadcom razvijaju vlastiti AI čip: novi izazov za Nvidiju?"
+title: "SpaceX i Broadcom razvijaju AI čip? Elon Musk demantirao Reutersove navode"
 slug: "spacex-broadcom-razvoj-ai-cipa-konkurencija-nvidiji"
 date: "2026-12-17T17:00:00Z"
 category: "ai"
 translationKey: "spacex-broadcom-custom-ai-chip-2026-12"
-editorial_source: "Reuters, December 16, 2026; Broadcom investor relations, September 2, October 26 and December 9, 2026"
+editorial_source: "Reuters, December 16, 2026; Broadcom investor relations, September 2, October 26 and December 9, 2026; Reuters updated report, Musk denial on X"
 source_url: "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/"
 author: "Metaadvisor.eu"
 image_url: "/images/AI-general/spacex-broadcom-ai-chip.jpg"
 featured_image: "/images/AI-general/spacex-broadcom-ai-chip.jpg"
 image: "/images/AI-general/spacex-broadcom-ai-chip.jpg"
 thumbnail: "/images/AI-general/spacex-broadcom-ai-chip.jpg"
-image_alt: "Ilustracija suradnje SpaceX-a i Broadcoma na razvoju AI procesora."
+image_alt: "Ilustracija pitanja o mogućem AI čipu SpaceX-a i Broadcoma."
 image_credit: "Metaadvisor.eu"
 tags: ["SpaceX", "Broadcom", "AVGO", "Nvidia", "TSMC", "AI Chips", "Semiconductors", "Artificial Intelligence"]
-description: "Prema izvorima upoznatima s projektom, SpaceX i Broadcom razvijaju specijalizirani AI procesor koji bi mogao smanjiti ovisnost SpaceX-a o Nvidiji. Proizvodnja se razmatra za 2028. ili kasnije."
-summary: "Prema izvorima upoznatima s projektom, SpaceX i Broadcom razvijaju specijalizirani AI procesor koji bi mogao smanjiti ovisnost SpaceX-a o Nvidiji. Proizvodnja se razmatra za 2028. ili kasnije."
+description: "Reuters je 16. prosinca izvijestio o mogućem razvoju AI čipa SpaceX-a i Broadcoma. Elon Musk demantirao je navode na X-u; suradnja ostaje nepotvrđena."
+summary: "Reuters je 16. prosinca izvijestio o mogućem razvoju AI čipa SpaceX-a i Broadcoma. Elon Musk demantirao je navode na X-u; suradnja ostaje nepotvrđena."
 categories: ["ai"]
-localization_review_sha256: "c2baba82980464c70b5b62badf7084d88a11f6fcc78fc4a163e4036761ead512"
+localization_review_sha256: "5d1e62b9eb73f987f534e8c0b8a7954e51a9c49a91ae1b1bf812d9b82e0bbe45"
 ---
 
 *Naslovna slika je ilustrativna.*
 
-**SpaceX, kompanija Elona Muska, prema informacijama izvora upoznatih s projektom, surađuje s Broadcomom na razvoju vlastitog procesora za umjetnu inteligenciju. Projekt bi mogao smanjiti ovisnost SpaceX-a o Nvidiji i dodatno promijeniti odnose snaga na globalnom tržištu AI čipova.**
+**Reuters je 16. prosinca, pozivajući se na dva izvora upoznata s planovima, izvijestio o mogućem razvoju vlastitog AI čipa SpaceX-a u suradnji s Broadcomom. Elon Musk ubrzo je na X-u demantirao navode riječima „not true”, bez dodatnog obrazloženja. Ako bi projekt bio realiziran, mogao bi smanjiti ovisnost SpaceX-a o Nvidiji i utjecati na globalno tržište AI čipova. Suradnja ostaje nepotvrđena.**
 
-Prema dostupnim informacijama, proizvodnja bi mogla započeti najranije sredinom 2028. godine, dok bi dizajn procesora mogao biti spreman tek 2029. Kao potencijalni proizvođač navodi se tajvanski TSMC, a ne Terafab, zajednički projekt Tesle i SpaceX-a. Kompanije zasad nisu službeno potvrdile suradnju, a TSMC je odbio komentirati.
+Prema izvorima koje citira Reuters, proizvodnja bi u slučaju realizacije projekta mogla započeti najranije sredinom 2028., dok bi dizajn mogao biti spreman tek 2029. Kao mogući proizvođač spominje se tajvanski TSMC, a ne Terafab, zajednički projekt Tesle i SpaceX-a. Reuters navodi da SpaceX, Broadcom i Nvidia nisu odmah odgovorili na upite, a TSMC je odbio komentirati. Planovi bi još mogli biti izmijenjeni. Do provjere 18. prosinca nije pronađena dodatna službena potvrda suradnje.
 
-## Zašto SpaceX želi vlastiti AI čip?
+**Urednička napomena — 18.12.2026.:** Članak je ažuriran informacijom o Muskovu demantiju Reutersovih navoda. Prethodna verzija nije sadržavala demanti.
+
+## Zašto bi SpaceX mogao željeti vlastiti AI čip?
 
 Razvoj umjetne inteligencije više nije samo natjecanje u kvaliteti jezičnih modela. Sve veću ulogu imaju dostupnost računalne infrastrukture, potrošnja električne energije, cijene procesora i kontrola nad dobavljačkim lancima. Kompanija koja koristi isključivo procesore vanjskog dobavljača ovisi o njegovim proizvodnim kapacitetima, cijenama i dinamici razvoja novih generacija čipova.
 
@@ -77,11 +79,12 @@ Dugoročno bi tržište moglo postati znatno raznovrsnije, bez potrebe da jedan 
 ## Naš osvrt (Metaadvisor)
 
 * **Najveća tehnološka bitka više se ne vodi samo između AI modela, nego između infrastruktura na kojima oni rade.**
+* **Reutersove navode treba promatrati uz Muskovo izričito poricanje; mogući projekt nije potvrđen.**
 * Broadcom je strateški pozicioniran u segmentu specijaliziranih AI procesora i mrežnih rješenja, što potvrđuju njegovi financijski rezultati.
 * Razvoj vlastitih čipova može smanjiti ovisnost o pojedinim dobavljačima, ali ne jamči niže ukupne troškove.
 * Vlastiti dizajn čipa ne znači nužno vlastitu proizvodnju.
-* Mogući rokovi 2028. i 2029. pokazuju koliko je dugotrajan i zahtjevan razvoj naprednih poluvodiča.
-* Vrijednost projekta, performanse procesora i njegove konkretne namjene još nisu objavljeni.
+* Rokovi 2028. i 2029. koje navode Reutersovi izvori ilustriraju koliko bi razvoj takvog čipa mogao trajati.
+* Ako se projekt ostvari, njegova vrijednost, performanse i konkretne namjene tek će trebati biti potvrđene.
 
 U sljedećim godinama tehnološke kompanije mogle bi se sve više razlikovati prema tome koliko vlastite računalne infrastrukture kontroliraju. Međutim, stvarni gospodarski učinak razvoja vlastitog AI čipa moći će se procijeniti tek kada budu poznati njegovi troškovi, tehničke karakteristike i uvjeti komercijalne primjene.
 
@@ -89,7 +92,7 @@ U sljedećim godinama tehnološke kompanije mogle bi se sve više razlikovati pr
 
 <small style="color:#757575; font-size:12px; font-weight:400; font-style:normal;">In collaboration with AI.</small>
 
-**Napomena:** Informacija o suradnji temelji se na Reutersovu izvještaju od 16. prosinca, a ne na službenoj potvrdi kompanija. Financijske brojke potječu iz objavljenih izvještaja Broadcoma. Sadržaj je informativan i ne predstavlja investicijski savjet.
+**Napomena:** Reutersov izvještaj od 16. prosinca naknadno je dopunjen Muskovim demantijem. Analiza mogućeg projekta uvjetna je. Financijske brojke potječu iz objavljenih izvještaja Broadcoma. Sadržaj je informativan i ne predstavlja investicijski savjet.
 
 <!-- Urednički izvori (ne prikazuju se u tekstu):
 https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/
