@@ -133,7 +133,7 @@ Meta je za određene postupke procjene dobi na Instagramu potvrdila suradnju s b
 
 Procjena dobi nije isto što i prepoznavanje identiteta ili uspoređivanje lica pri oporavku računa. Nije utvrđeno da Yoti obrađuje sve Metine videoselfieje niti da se snimke koriste za druge svrhe ili da su kompromitirane.
 
-O tome smo detaljno pisali u članku [Što Meta, Facebook i Instagram rade sa snimkama naših lica?](/hr/news/sto-meta-faceook-instagram-radi-sa-snimkom-vaseg-lica/).
+O tome smo detaljno pisali u članku [Što Meta, Facebook i Instagram rade sa snimkama naših lica?](/hr/news/sto-meta-facebook-instagram-radi-sa-snimkom-vaseg-lica/).
 
 Primjer pokazuje zašto korisnik treba znati ne samo koja platforma traži snimku lica, nego i tko sve sudjeluje u obradi, gdje i koliko dugo se podaci čuvaju te što se događa s izvedenim podacima. Kada je uključena vanjska kompanija, zaštita mora obuhvatiti cijeli lanac obrade.
 
