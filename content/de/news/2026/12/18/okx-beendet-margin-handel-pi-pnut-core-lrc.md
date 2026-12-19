@@ -26,6 +26,8 @@ localization_review_sha256: "c81983686848b6d8fa5418ac586b74231d2675c1d0479b0f229
 
 Die Börse veröffentlichte ihre Mitteilung am 16. Dezember und begründete die Anpassung ihres Angebots mit einer Verbesserung der Liquidität und des Nutzererlebnisses. Für Pi Network ist dies eine ungünstige Veränderung bei der Verfügbarkeit von Finanzprodukten. Aus der Entscheidung allein lässt sich jedoch nicht ableiten, dass OKX die Unterstützung von PI vollständig einstellen will.
 
+Die Geschichte der Netzwerköffnung und des Spot-Marktes erläutern wir in [unserer Pi-Network-Analyse](/de/news/pi-network-seit-6-jahren-ohne-markt/).
+
 ## Welche Handelspaare sind betroffen?
 
 Änderungen an der Möglichkeit, Mittel für den Margin-Handel zu leihen, waren bereits für den 16. Dezember vorgesehen. Die Einstellung des Margin-Handels selbst ist für den 18. Dezember zwischen 08:00 und 10:00 Uhr UTC beziehungsweise zwischen 09:00 und 11:00 Uhr MEZ geplant.

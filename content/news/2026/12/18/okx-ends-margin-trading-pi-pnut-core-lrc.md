@@ -26,6 +26,8 @@ localization_review_sha256: "2310a41456f307f1828772f798597711149dc1fa15330f4f043
 
 The exchange published its notice on December 16, citing improved liquidity and user experience as the reasons for restructuring its offering. For Pi Network, this is an unfavourable change in the availability of financial products, but the decision alone does not establish that OKX intends to discontinue supporting PI altogether.
 
+For the history of the Pi Network opening and its spot market, see [our Pi Network analysis](/news/pi-network-6-years-without-market/).
+
 ## Which trading pairs are affected?
 
 Changes to the ability to borrow funds for margin trading were scheduled as early as December 16. The discontinuation of margin trading itself is scheduled for December 18 between 08:00 and 10:00 UTC, or 09:00 and 11:00 CET.

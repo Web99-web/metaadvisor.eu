@@ -26,6 +26,8 @@ localization_review_sha256: "945ef0e881de312b3096b114d2156b01fef3c1f4c8826b1616e
 
 Burza je obavijest objavila 16. prosinca, navodeći poboljšanje likvidnosti i korisničkog iskustva kao razlog reorganizacije ponude. Za Pi Network ovo je nepovoljna promjena dostupnosti financijskih proizvoda, no iz same odluke nije moguće zaključiti da OKX namjerava u potpunosti prestati podržavati PI.
 
+Povijest otvaranja Pi Networka i njegova spot tržišta detaljnije objašnjavamo u [našoj analizi Pi Networka](/hr/news/pi-network-vec-6-godina-bez-trzista/).
+
 ## Koji su trgovački parovi pogođeni?
 
 U mogućnosti posuđivanja sredstava za margin trgovanje izmjene su predviđene još 16. prosinca. Ukidanje samog margin trgovanja zakazano je za 18. prosinca od 08:00 do 10:00 UTC, odnosno od 09:00 do 11:00 CET.
