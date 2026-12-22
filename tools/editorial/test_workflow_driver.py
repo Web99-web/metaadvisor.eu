@@ -35,6 +35,38 @@ class DriverTests(unittest.TestCase):
   subprocess.run([sys.executable,'-B',str(snapshot/'.qa-linux/verify_snapshot.py'),'--repo',str(snapshot),'--report',str(self.temp/'snapshot-check.json')],check=True,capture_output=True)
   self.assertFalse((self.root/'.qa-linux').exists());self.assertEqual(d.git(snapshot,'rev-parse','HEAD'),d.git(self.root,'rev-parse','HEAD'))
   self.assertTrue((snapshot/'.qa-linux/future-fixtures.json').exists());self.assertTrue((snapshot/'.qa-linux/special-urls.json').exists())
+ def test_existing_article_edit_uses_actual_git_trees(self):
+  self.base=d.git(self.root,'rev-parse','HEAD').decode().strip()
+  path=self.root/'content/news/2026/11/01/new-report.md'
+  path.write_text(path.read_text(encoding='utf-8').replace('Article','Corrected article'),encoding='utf-8')
+  self.commit()
+  c=self.plan()
+  self.assertEqual(c['selected_mode'],'FAST')
+  self.assertTrue(c['changes'][0]['editorial_edit_verified'])
+  d.recheck_edits(self.root,c)
+  c['changes'][0]['editorial_edit_verified']=False
+  with self.assertRaises(AssertionError):d.recheck_edits(self.root,c)
+ def test_existing_article_date_change_requires_full(self):
+  self.base=d.git(self.root,'rev-parse','HEAD').decode().strip()
+  path=self.root/'content/news/2026/11/01/new-report.md'
+  path.write_text(path.read_text(encoding='utf-8').replace('2026-11-01T07:00:00Z','2026-11-01T08:00:00Z'),encoding='utf-8')
+  self.commit()
+  self.assertEqual(self.plan()['selected_mode'],'FULL')
+ def test_edited_article_cannot_skip_peer_validation(self):
+  self.base=d.git(self.root,'rev-parse','HEAD').decode().strip()
+  path=self.root/'content/news/2026/11/01/new-report.md'
+  path.write_text(path.read_text(encoding='utf-8').replace('Article','Corrected article'),encoding='utf-8')
+  peer=self.root/'content/hr/news/2026/11/01/novo-izvjesce.md'
+  peer.write_text(peer.read_text(encoding='utf-8').replace('Novo izvjesce','Unreviewed title'),encoding='utf-8')
+  self.commit()
+  with self.assertRaises(ValueError):self.plan()
+ def test_protected_file_overrides_verified_edit(self):
+  self.base=d.git(self.root,'rev-parse','HEAD').decode().strip()
+  path=self.root/'content/news/2026/11/01/new-report.md'
+  path.write_text(path.read_text(encoding='utf-8').replace('Article','Corrected article'),encoding='utf-8')
+  (self.root/'config.toml').write_text('baseURL="https://metaadvisor.eu/"\n# structural change',encoding='utf-8')
+  self.commit()
+  self.assertEqual(self.plan()['selected_mode'],'FULL')
  def test_changed_source_rejected(self):
   (self.root/'config.toml').write_text('unreviewed',encoding='utf-8')
   with self.assertRaises(AssertionError):d.application_files(self.root)
